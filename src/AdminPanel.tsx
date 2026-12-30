@@ -125,7 +125,7 @@ export default function AdminPanel({ characters, ships, teams, counters, onSave,
   };
   const teamName = (id: string) => teams.find(x => x.id === id)?.name ?? "Unknown team";
   const teamMembers = (team: Team) => team.characterIds.map(id => characters.find(character => character.id === id)?.name).filter((name): name is string => Boolean(name)).join(" · ");
-  const factionOptions = [...new Set([...factionPresets, ...characters.flatMap(character => character.factions ?? [])])].sort();
+  const factionOptions = [...new Set([...factionPresets, ...characters.flatMap(character => character.factions ?? []), ...ships.flatMap(ship => ship.factions ?? [])])].sort();
   const filteredCatalogCharacters = catalogCharacterSearch.trim() ? characters.filter(character => normalizeSearch(character.name).includes(normalizeSearch(catalogCharacterSearch))) : [];
   const filteredShips = shipSearch.trim() ? ships.filter(ship => normalizeSearch(ship.name).includes(normalizeSearch(shipSearch))) : [];
   const filteredTeams = teamSearch.trim() ? teams.filter(team => normalizeSearch(`${teamMembers(team)} ${team.mode} ${team.format}`).includes(normalizeSearch(teamSearch))) : [];
