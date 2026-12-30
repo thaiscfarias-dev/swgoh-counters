@@ -152,3 +152,14 @@ footer b { color: var(--red); }
 .admin-footnote { margin-top: 16px; color: #818990; font: 9px/1.6 'DM Mono', monospace; }
 @media (max-width: 850px) { .admin-shell { padding: 24px 28px 45px; } .admin-content { grid-template-columns: 1fr; } .admin-warning { position: static; display: inline-block; margin-top: 12px; } }
 @media (max-width: 600px) { .admin-shell { padding: 18px 16px 35px; } .admin-title h1 { font-size: 48px; } .admin-stats { gap: 6px; } .admin-stats > div { min-width: 0; flex: 1; padding: 9px; } .admin-tabs button { flex: 1; padding: 12px 5px; font-size: 8px; } .admin-list, .admin-form { padding: 13px; } .member-picker > div { grid-template-columns: 1fr; } }
+
+.member-filters { display: grid; grid-template-columns: minmax(0, 1fr) minmax(130px, .8fr); gap: 8px; margin: 10px 0; }
+.member-search { min-width: 0; min-height: 36px; display: flex; align-items: center; gap: 7px; padding: 0 9px; border: 1px solid #414950; color: #92999f; background: #22272b; }
+.member-search input { width: 100%; min-width: 0; border: 0 !important; outline: 0; color: #e9ebec; background: transparent !important; font: 10px Inter, sans-serif; }
+.member-filters select { min-width: 0; min-height: 36px; padding: 7px; border: 1px solid #414950; color: #e9ebec; background: #22272b; font: 10px Inter, sans-serif; }
+.member-results { max-height: 260px; overflow-y: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding: 8px 0 12px; }
+.member-option { align-items: flex-start; }
+.member-option span { display: grid; gap: 3px; }
+.member-option small { color: #7f8990; font: 8px 'DM Mono', monospace; line-height: 1.4; }
+.form-fields > label > small { color: #7f8990; font: 8px/1.5 'DM Mono', monospace; letter-spacing: 0; }
+@media (max-width: 600px) { .member-filters { grid-template-columns: 1fr; } .member-results { grid-template-columns: 1fr; } }
