@@ -2,6 +2,7 @@ import { useMemo, useState } from "react";
 import type { ReactNode } from "react";
 import { Search, Shield, Crosshair, Database, SlidersHorizontal, Swords, X } from "lucide-react";
 import { characters as initialCharacters, counters as initialCounters, teams as initialTeams, ships as initialShips } from "./data";
+import { catalogCharacters } from "./catalog";
 import type { Character, Counter, Team, Ship } from "./types";
 import AdminPanel from "./AdminPanel";
 import CharacterTooltip from "./components/CharacterTooltip";
@@ -23,7 +24,7 @@ function Portrait({ character, leader = false }: { character: Character; leader?
   const border = character.galacticLegend ? "legend" : character.alignment;
   return <CharacterTooltip character={character} leader={leader}>
     <div className={`portrait ${border} ${leader ? "leader" : ""}`}>
-      {character.image ? <img src={character.image} alt="" loading="lazy" /> : <span>{character.short}</span>}
+      {(() => { const image = character.image || catalogCharacters.find(item => normalizeSearch(item.name) === normalizeSearch(character.name))?.image; return image ? <img src={image} alt="" loading="lazy" /> : <span>{character.short}</span>; })()}
     </div>
     {leader && <span className="leader-tag">L</span>}
     <span className="portrait-name">{character.name}</span>
