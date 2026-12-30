@@ -250,5 +250,3 @@ footer b { color: var(--red); }
   .tooltip-name { font-size: 20px; }
   .tooltip-role { font-size: 12px; }
 }
-
-.counter-evidence { display: block; margin-top: 4px; color: #a6afb5; font: 9px 'DM Mono', monospace; }
