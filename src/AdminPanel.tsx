@@ -48,7 +48,7 @@ export default function AdminPanel({ characters, ships, teams, counters, onSave,
   const [teamSearch, setTeamSearch] = useState("");
   const [counterSearch, setCounterSearch] = useState("");
   const [factionFilter, setFactionFilter] = useState("All");
-  const [teamForm, setTeamForm] = useState<Team>({ id: "", name: "", mode: "GAC", format: "5v5", characterIds: [] });
+  const [teamForm, setTeamForm] = useState<Team>({ id: "", mode: "GAC", format: "5v5", characterIds: [] });
   const [counterForm, setCounterForm] = useState<Counter>({ id: "", defensiveTeamId: "", attackingTeamId: "", category: "Recommended" });
   const [shipForm, setShipForm] = useState<Ship>({ id: "", name: "", short: "", capitalShip: false, alignment: "unknown", role: "Unclassified", factions: [] });
   const [shipFactionsInput, setShipFactionsInput] = useState<string[]>([]);
@@ -63,7 +63,7 @@ export default function AdminPanel({ characters, ships, teams, counters, onSave,
     setTeamSearch("");
     setCounterSearch("");
     setFactionFilter("All");
-    setTeamForm({ id: "", name: "", mode: "GAC", format: "5v5", characterIds: [] });
+    setTeamForm({ id: "", mode: "GAC", format: "5v5", characterIds: [] });
     setCounterForm({ id: "", defensiveTeamId: teams[0]?.id ?? "", attackingTeamId: teams[1]?.id ?? teams[0]?.id ?? "", category: "Recommended" });
     setShipForm({ id: "", name: "", short: "", capitalShip: false, alignment: "unknown", role: "Unclassified", factions: [] });
     setShipFactionsInput([]);
@@ -94,9 +94,8 @@ export default function AdminPanel({ characters, ships, teams, counters, onSave,
       window.alert("This exact team composition already exists for this game mode and format.");
       return;
     }
-    const leader = characters.find(character => character.id === teamForm.characterIds[0]);
-    const generatedName = leader ? `${leader.name} (${teamForm.mode} ${format})` : `${teamForm.mode} ${format} team`;
-    const item = { ...teamForm, id: editingId || makeId("team"), name: generatedName, format };
+    const rosterId = [teamForm.characterIds[0], ...teamForm.characterIds.slice(1).sort()].join("-");
+    const item = { ...teamForm, id: editingId || `team-${rosterId}`, format };
     onSave({ characters, teams: editingId ? teams.map(x => x.id === editingId ? item : x) : [...teams, item], counters, ships });
     resetForms();
   };
@@ -143,7 +142,6 @@ export default function AdminPanel({ characters, ships, teams, counters, onSave,
     onSave({ characters, teams, counters: counters.filter(x => x.id !== id), ships });
     if (editingId === id) resetForms();
   };
-  const teamName = (id: string) => teams.find(x => x.id === id)?.name ?? "Unknown team";
   const teamMembers = (team: Team) => team.characterIds.map(id => characters.find(character => character.id === id)?.name).filter((name): name is string => Boolean(name)).join(" · ");
   const factionOptions = [...new Set([...factionPresets, ...characters.flatMap(character => character.factions ?? []), ...ships.flatMap(ship => ship.factions ?? [])])].sort();
   const filteredCatalogCharacters = catalogCharacterSearch.trim() ? characters.filter(character => normalizeSearch(character.name).includes(normalizeSearch(catalogCharacterSearch))) : [];
@@ -229,8 +227,8 @@ export default function AdminPanel({ characters, ships, teams, counters, onSave,
           <button className="save-button" disabled={teamForm.characterIds.length < 3 || teamForm.characterIds.length > 5} onClick={saveTeam}><Plus size={16}/>{editingId ? "SAVE TEAM" : "ADD TEAM"}</button>
         </div>}
         {tab === "counters" && <div className="form-fields">
-          <label>DEFENDING TEAM<select value={counterForm.defensiveTeamId} onChange={e=>setCounterForm({...counterForm,defensiveTeamId:e.target.value})}><option value="">Select a defensive team</option>{teams.map(t=><option key={t.id} value={t.id}>{t.name} ({t.mode} {t.format})</option>)}</select></label>
-          <label>ATTACKING TEAM<select value={counterForm.attackingTeamId} onChange={e=>setCounterForm({...counterForm,attackingTeamId:e.target.value})}><option value="">Select an attacking team</option>{teams.map(t=><option key={t.id} value={t.id}>{t.name} ({t.mode} {t.format})</option>)}</select></label>
+          <label>DEFENDING TEAM<select value={counterForm.defensiveTeamId} onChange={e=>setCounterForm({...counterForm,defensiveTeamId:e.target.value})}><option value="">Select a defensive team</option>{teams.map(t=><option key={t.id} value={t.id}>{teamMembers(t)} ({t.mode} {t.format})</option>)}</select></label>
+          <label>ATTACKING TEAM<select value={counterForm.attackingTeamId} onChange={e=>setCounterForm({...counterForm,attackingTeamId:e.target.value})}><option value="">Select an attacking team</option>{teams.map(t=><option key={t.id} value={t.id}>{teamMembers(t)} ({t.mode} {t.format})</option>)}</select></label>
           <label>CATEGORY<select value={counterForm.category} onChange={e=>setCounterForm({...counterForm,category:e.target.value as CounterCategory})}><option value="Recommended">Recommended</option><option value="Avoid">Avoid</option></select></label>
           <button className="save-button" disabled={!counterForm.defensiveTeamId || !counterForm.attackingTeamId || counterForm.defensiveTeamId === counterForm.attackingTeamId} onClick={saveCounter}><Plus size={16}/>{editingId ? "SAVE COUNTER" : "ADD COUNTER"}</button>
         </div>}
