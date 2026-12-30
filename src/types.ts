@@ -28,7 +28,6 @@ export interface Ship {
 
 export interface Team {
   id: string;
-  name: string;
   mode: GameMode;
   format: TeamFormat;
   /** Character IDs ordered by squad position. The first character is the leader. */
