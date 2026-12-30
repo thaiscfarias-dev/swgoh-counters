@@ -40,9 +40,4 @@ export interface Counter {
   defensiveTeamId: string;
   attackingTeamId: string;
   category: CounterCategory;
-  /** Observed SWGOH.GG win rate for the recorded GAC matchup. */
-  winRate?: number;
-  battles?: number;
-  season?: string;
-  source?: string;
 }
