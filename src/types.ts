@@ -11,6 +11,7 @@ export interface Character {
   alignment: Alignment;
   role: Role;
   galacticLegend?: boolean;
+  factions?: string[];
 }
 
 export interface Team {
