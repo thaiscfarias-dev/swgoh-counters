@@ -17,7 +17,7 @@ const alignmentLabels: Record<Character["alignment"], string> = {
 
 export default function CharacterTooltip({ character, leader = false, children }: CharacterTooltipProps) {
   const [pinned, setPinned] = useState(false);
-  const image = character.image || catalogCharacters.find(item => item.name.normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "") === character.name.normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, ""))?.image;
+  const image = character.image || catalogCharacters.find(item => item.name.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "") === character.name.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, ""))?.image;
 
   function handleKeyDown(event: KeyboardEvent<HTMLDivElement>) {
     if (event.key === "Enter" || event.key === " ") {
