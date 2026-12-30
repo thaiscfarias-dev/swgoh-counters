@@ -5,6 +5,10 @@ import { characters as initialCharacters, counters as initialCounters, teams as 
 import type { Character, Counter, Team } from "./types";
 import AdminPanel from "./AdminPanel";
 
+function normalizeSearch(value: string): string {
+  return value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLocaleLowerCase().trim();
+}
+
 function getTeamCharacters(team: Team, characters: Character[]): Character[] {
   const byId = Object.fromEntries(characters.map(character => [character.id, character]));
   return team.characterIds.map(id => byId[id]).filter((item): item is Character => Boolean(item));
@@ -34,8 +38,11 @@ function App() {
   const teamsById = useMemo(() => Object.fromEntries(teams.map(team => [team.id, team])), [teams]);
 
   const results = useMemo(() => teams.filter(team => {
-    const lowerQuery = query.trim().toLowerCase();
-    const matchesName = team.characterIds.some(id => characters.find(c => c.id === id)?.name.toLowerCase().includes(lowerQuery));
+    const normalizedQuery = normalizeSearch(query);
+    const matchesName = team.characterIds.some(id => {
+      const character = characters.find(c => c.id === id);
+      return character ? normalizeSearch(character.name).includes(normalizedQuery) : false;
+    });
     return matchesName && (mode === "All" || team.mode === mode) && (format === "All" || team.format === format);
   }), [teams, characters, query, mode, format]);
   const selectedTeam = results.find(team => team.id === selectedTeamId) ?? results[0];
