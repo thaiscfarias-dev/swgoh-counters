@@ -1744,7 +1744,7 @@ export const catalogCharacters: Character[] = [
     "name": "Luke Skywalker (Farmboy)",
     "short": "LSF",
     "alignment": "light",
-    "role": "Support",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_luke_ep4"
   },
@@ -2064,7 +2064,7 @@ export const catalogCharacters: Character[] = [
     "name": "Plo Koon",
     "short": "PK",
     "alignment": "light",
-    "role": "Support",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_plokoon"
   },
@@ -2418,7 +2418,7 @@ export const catalogCharacters: Character[] = [
     "name": "Sith Marauder",
     "short": "SM",
     "alignment": "dark",
-    "role": "Support",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_sithmarauder"
   },
