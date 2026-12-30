@@ -1,8 +1,8 @@
 import { useMemo, useState } from "react";
 import type { ReactNode } from "react";
 import { Search, Shield, Crosshair, Database, SlidersHorizontal, Swords, X } from "lucide-react";
-import { characters as initialCharacters, counters as initialCounters, teams as initialTeams } from "./data";
-import type { Character, Counter, Team } from "./types";
+import { characters as initialCharacters, counters as initialCounters, teams as initialTeams, ships as initialShips } from "./data";
+import type { Character, Counter, Team, Ship } from "./types";
 import AdminPanel from "./AdminPanel";
 
 function normalizeSearch(value: string): string {
@@ -20,10 +20,10 @@ function getTeamCharacters(team: Team, characters: Character[]): Character[] {
 
 function Portrait({ character, leader = false }: { character: Character; leader?: boolean }) {
   const border = character.galacticLegend ? "legend" : character.alignment;
-  return <div className={`portrait-wrap ${leader ? "leader-wrap" : ""}`} title={`${character.name} · ${character.role}`}>
+  return <div className={`portrait-wrap ${leader ? "leader-wrap" : ""}`} title={`${character.name} · ${character.role ?? "Unclassified"}`}>
     <div className={`portrait ${border} ${leader ? "leader" : ""}`}><span>{character.short}</span></div>
     {leader && <span className="leader-tag">L</span>}
-    <span className="portrait-name">{character.name}</span><span className="portrait-role">{character.role}</span>
+    <span className="portrait-name">{character.name}</span><span className="portrait-role">{character.role ?? "Unclassified"}</span>
   </div>;
 }
 function TeamStrip({ team, characters }: { team: Team; characters: Character[] }) {
@@ -34,6 +34,7 @@ function App() {
   const [characters, setCharacters] = useState<Character[]>(initialCharacters);
   const [teams, setTeams] = useState<Team[]>(initialTeams);
   const [counters, setCounters] = useState<Counter[]>(initialCounters);
+  const [ships, setShips] = useState<Ship[]>(initialShips);
   const [adminOpen, setAdminOpen] = useState(false);
   const [query, setQuery] = useState("Padme");
   const [mode, setMode] = useState<"All" | "GAC" | "TW">("All");
@@ -54,7 +55,7 @@ function App() {
   const recommendedCounters = selectedCounters.filter(counter => counter.category === "Recommended");
   const avoidedCounters = selectedCounters.filter(counter => counter.category === "Avoid");
 
-  if (adminOpen) return <AdminPanel characters={characters} teams={teams} counters={counters} onBack={() => setAdminOpen(false)} onSave={data => { setCharacters(data.characters); setTeams(data.teams); setCounters(data.counters); }}/>;
+  if (adminOpen) return <AdminPanel characters={characters} teams={teams} counters={counters} onBack={() => setAdminOpen(false)} onSave={data => { setCharacters(data.characters); setTeams(data.teams); setCounters(data.counters); setShips(data.ships); }}/>;
 
   return <main className="app-shell">
     <header className="topbar">
