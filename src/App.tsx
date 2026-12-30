@@ -6,7 +6,11 @@ import type { Character, Counter, Team } from "./types";
 import AdminPanel from "./AdminPanel";
 
 function normalizeSearch(value: string): string {
-  return value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLocaleLowerCase().trim();
+  return value
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLocaleLowerCase()
+    .replace(/[^a-z0-9]/g, "");
 }
 
 function getTeamCharacters(team: Team, characters: Character[]): Character[] {
