@@ -1,12 +1,12 @@
 # SWGOH Counter Intel
 
-A serverless web application to find and manage Star Wars: Galaxy of Heroes team counters.
+A simple reference tool for Star Wars: Galaxy of Heroes squad counters.
 
-The interface is built in English and uses a tactical visual theme inspired by the charcoal, grey, red, and white palette of **Star Wars: The Bad Batch**.
+The interface is in English and uses a tactical visual theme inspired by the charcoal, grey, red, and white palette of **Star Wars: The Bad Batch**.
 
 ## Current status
 
-**Phase 1: frontend foundation**
+**Phase 1: frontend foundation and separated data model**
 
 - React + TypeScript + Vite.
 - Responsive squad search interface.
@@ -15,7 +15,8 @@ The interface is built in English and uses a tactical visual theme inspired by t
 - Squad thumbnails with leader emphasis.
 - Character alignment borders: blue (Light Side), red (Dark Side), white (Neutral), yellow (Galactic Legend).
 - Character name and role shown on hover.
-- Counter sections: High Confidence and Avoid.
+- Counter categories: **Recommended** and **Avoid**.
+- Character, team, and counter data are separated from the UI in `src/data.ts`, with shared types in `src/types.ts`.
 
 The current squad and counter records are **illustrative preview data only**. They are not verified counter recommendations and are not connected to a backend yet.
 
@@ -37,6 +38,36 @@ npm run build
 npm run preview
 ```
 
+## Data model
+
+The application uses three simple entities:
+
+### Character
+
+- `id`
+- `name`
+- `short` (thumbnail abbreviation)
+- `alignment` (`light`, `dark`, `neutral`)
+- `role` (`Support`, `Tank`, `Attacker`, `Healer`)
+- `galacticLegend` (optional boolean)
+
+### Team
+
+- `id`
+- `name`
+- `mode` (`GAC` or `TW`)
+- `format` (`3v3` or `5v5`)
+- `characterIds`: ordered character IDs; the first character is the leader.
+
+### Counter
+
+- `id`
+- `defensiveTeamId`
+- `attackingTeamId`
+- `category` (`Recommended` or `Avoid`)
+
+A counter record simply connects one attacking team to one defensive team and assigns a manually curated category. **Recommended does not mean guaranteed victory.** There is no battle history, win/loss tracking, probability, or performance statistics.
+
 ## Planned architecture
 
 - Frontend: React + TypeScript + Vite.
@@ -45,22 +76,23 @@ npm run preview
 - Backend: AWS Lambda with Python.
 - Database: Amazon DynamoDB.
 - Admin secret: AWS Systems Manager Parameter Store Standard.
-- Admin-only write operations; public read-only counter search.
+- Public read-only counter lookup; restricted admin-only create, edit, and delete operations.
 - GitHub for source control and project documentation.
 
 No AWS resources or credentials are included in this repository at this stage.
 
 ## Product decisions
 
+- The application is a simple counter reference, not a battle tracker or statistics platform.
 - Public read-only counter lookup; no public user accounts.
-- Separate restricted admin area for maintaining characters, squads, counters, and battle outcomes.
-- Search for a character and list every registered squad containing that character, regardless of its position in the squad.
+- A separate restricted admin area will maintain characters, teams, and counters.
+- Search for a character and list every registered team containing that character, regardless of its position in the team.
 - Modes: Grand Arena Championship (GAC) and Territory Wars (TW).
 - Formats: GAC 3v3 and 5v5; TW 5v5.
-- Counter labels: **High Confidence** and **Avoid**.
-- Squad members are stored individually, preserving the leader in slot one.
+- Counter categories: **Recommended** and **Avoid**.
+- Teams preserve character positions, with the leader in slot one.
 - No relic levels, Omicrons, Zetas, or Datacrons in the initial data model.
-- Battle outcomes are recorded as wins or losses, without dates or notes.
+- No battle outcomes, dates, notes, win/loss counts, probabilities, or performance metrics.
 
 ## Visual identity
 
