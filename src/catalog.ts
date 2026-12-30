@@ -111,7 +111,7 @@ export const catalogCharacters: Character[] = [
       "Spectre",
       "Unaligned Force User"
     ],
-    "image": "/images/icons/65px-Unit-Character-Ahsoka_Tano_(Fulcrum)-portrait.png"
+    "image": "/images/icons/65px-Unit-Character-Ahsoka_Tano_%2528Fulcrum%2529-portrait.png"
   },
   {
     "id": "swgoh-ahsokatano",
@@ -124,7 +124,7 @@ export const catalogCharacters: Character[] = [
       "Galactic Republic",
       "Jedi"
     ],
-    "image": "/images/icons/65px-Unit-Character-Ahsoka_Tano_(Snips)-portrait.png"
+    "image": "/images/icons/65px-Unit-Character-Ahsoka_Tano_%2528Snips%2529-portrait.png"
   },
   {
     "id": "swgoh-amilynholdo",
@@ -236,7 +236,7 @@ export const catalogCharacters: Character[] = [
       "Sith",
       "Sith Empire"
     ],
-    "image": "/images/icons/65px-Unit-Character-Bastila_Shan_(Fallen)-portrait.png"
+    "image": "/images/icons/65px-Unit-Character-Bastila_Shan_%2528Fallen%2529-portrait.png"
   },
   {
     "id": "swgoh-batchers3",
@@ -320,7 +320,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Mandalorian"
     ],
-    "image": "/images/icons/65px-Unit-Character-Bo-Katan_(Mand'alor)-portrait.png"
+    "image": "/images/icons/65px-Unit-Character-Bo-Katan_%2528Mand%2527alor%2529-portrait.png"
   },
   {
     "id": "swgoh-bokatan",
@@ -358,7 +358,7 @@ export const catalogCharacters: Character[] = [
       "Mercenary",
       "Scoundrel"
     ],
-    "image": "/images/icons/65px-Unit-Character-Boba_Fett,_Scion_of_Jango-portrait.png"
+    "image": "/images/icons/65px-Unit-Character-Boba_Fett%252C_Scion_of_Jango-portrait.png"
   },
   {
     "id": "swgoh-bodhirook",
@@ -407,7 +407,7 @@ export const catalogCharacters: Character[] = [
       "Hutt Cartel",
       "Scoundrel"
     ],
-    "image": "/images/icons/65px-Unit-Character-Boushh_(Leia_Organa)-portrait.png"
+    "image": "/images/icons/65px-Unit-Character-Boushh_%2528Leia_Organa%2529-portrait.png"
   },
   {
     "id": "swgoh-brutus",
@@ -658,7 +658,7 @@ export const catalogCharacters: Character[] = [
       "Clone Trooper",
       "Galactic Republic"
     ],
-    "image": "/images/icons/65px-Unit-Character-CC-2224_\"Cody\"-portrait.png"
+    "image": "/images/icons/65px-Unit-Character-CC-2224_%2522Cody%2522-portrait.png"Cody\"-portrait.png"
   },
   {
     "id": "swgoh-cerejunda",
@@ -889,7 +889,7 @@ export const catalogCharacters: Character[] = [
       "Clone Trooper",
       "Galactic Republic"
     ],
-    "image": "/images/icons/65px-Unit-Character-CT-21-0408_\"Echo\"-portrait.png"
+    "image": "/images/icons/65px-Unit-Character-CT-21-0408_%2522Echo%2522-portrait.png"Echo\"-portrait.png"
   },
   {
     "id": "swgoh-ct5555",
@@ -902,7 +902,7 @@ export const catalogCharacters: Character[] = [
       "Clone Trooper",
       "Galactic Republic"
     ],
-    "image": "/images/icons/65px-Unit-Character-CT-5555_\"Fives\"-portrait.png"
+    "image": "/images/icons/65px-Unit-Character-CT-5555_%2522Fives%2522-portrait.png"Fives\"-portrait.png"
   },
   {
     "id": "swgoh-ct7567",
@@ -915,7 +915,7 @@ export const catalogCharacters: Character[] = [
       "Clone Trooper",
       "Galactic Republic"
     ],
-    "image": "/images/icons/65px-Unit-Character-CT-7567_\"Rex\"-portrait.png"
+    "image": "/images/icons/65px-Unit-Character-CT-7567_%2522Rex%2522-portrait.png"Rex\"-portrait.png"
   },
   {
     "id": "swgoh-operative",
@@ -1445,7 +1445,7 @@ export const catalogCharacters: Character[] = [
       "Rebel",
       "Phoenix"
     ],
-    "image": "/images/icons/65px-Unit-Character-Garazeb_\"Zeb\"_Orrelios-portrait.png"
+    "image": "/images/icons/65px-Unit-Character-Garazeb_%2522Zeb%2522_Orrelios-portrait.png"Zeb\"_Orrelios-portrait.png"
   },
   {
     "id": "swgoh-grievous",
@@ -1482,7 +1482,7 @@ export const catalogCharacters: Character[] = [
       "New Republic",
       "Spectre"
     ],
-    "image": ""
+    "image": "/images/icons/65px-Unit-Character-Hera_Syndulla-portrait.png"
   },
   {
     "id": "swgoh-veers",
@@ -1809,7 +1809,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Mandalorian"
     ],
-    "image": "/images/icons/65px-Unit-Character-IG-12_&_Grogu-portrait.png"
+    "image": "/images/icons/65px-Unit-Character-IG-12_%2526_Grogu-portrait.png"
   },
   {
     "id": "swgoh-ig86sentineldroid",
@@ -2370,7 +2370,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Rebel"
     ],
-    "image": "/images/icons/65px-Unit-Character-Luke_Skywalker_(Farmboy)-portrait.png"
+    "image": "/images/icons/65px-Unit-Character-Luke_Skywalker_%2528Farmboy%2529-portrait.png"
   },
   {
     "id": "swgoh-luminaraunduli",
@@ -2432,7 +2432,7 @@ export const catalogCharacters: Character[] = [
       "Empire",
       "Unaligned Force User"
     ],
-    "image": "/images/icons/65px-Unit-Character-Mara_Jade,_The_Emperor's_Hand-portrait.png"
+    "image": "/images/icons/65px-Unit-Character-Mara_Jade%252C_The_Emperor%2527s_Hand-portrait.png"
   },
   {
     "id": "swgoh-marrok",
@@ -2671,7 +2671,7 @@ export const catalogCharacters: Character[] = [
       "Jedi",
       "Rebel"
     ],
-    "image": "/images/icons/65px-Unit-Character-Obi-Wan_Kenobi_(Old_Ben)-portrait.png"
+    "image": "/images/icons/65px-Unit-Character-Obi-Wan_Kenobi_%2528Old_Ben%2529-portrait.png"
   },
   {
     "id": "swgoh-daka",
@@ -2851,7 +2851,7 @@ export const catalogCharacters: Character[] = [
       "Scoundrel",
       "Smuggler"
     ],
-    "image": "/images/icons/65px-Unit-Character-Qi'ra-portrait.png"
+    "image": "/images/icons/65px-Unit-Character-Qi%2527ra-portrait.png"
   },
   {
     "id": "swgoh-queenamidala",
@@ -3019,7 +3019,7 @@ export const catalogCharacters: Character[] = [
       "Resistance",
       "Unaligned Force User"
     ],
-    "image": "/images/icons/65px-Unit-Character-Rey_(Jedi_Training)-portrait.png"
+    "image": "/images/icons/65px-Unit-Character-Rey_%2528Jedi_Training%2529-portrait.png"
   },
   {
     "id": "swgoh-rey",
@@ -3031,7 +3031,7 @@ export const catalogCharacters: Character[] = [
       "Resistance",
       "Unaligned Force User"
     ],
-    "image": "/images/icons/65px-Unit-Character-Rey_(Scavenger)-portrait.png"
+    "image": "/images/icons/65px-Unit-Character-Rey_%2528Scavenger%2529-portrait.png"
   },
   {
     "id": "swgoh-rosetico",
@@ -3290,7 +3290,7 @@ export const catalogCharacters: Character[] = [
       "Scoundrel",
       "Smuggler"
     ],
-    "image": "/images/icons/65px-Unit-Character-Skiff_Guard_(Lando_Calrissian)-portrait.png"
+    "image": "/images/icons/65px-Unit-Character-Skiff_Guard_%2528Lando_Calrissian%2529-portrait.png"
   },
   {
     "id": "swgoh-sm33",
@@ -3535,7 +3535,7 @@ export const catalogCharacters: Character[] = [
       "Mercenary",
       "Scoundrel"
     ],
-    "image": "/images/icons/65px-Unit-Character-The_Mandalorian_(Beskar_Armor)-portrait.png"
+    "image": "/images/icons/65px-Unit-Character-The_Mandalorian_%2528Beskar_Armor%2529-portrait.png"
   },
   {
     "id": "swgoh-stranger",
@@ -3572,7 +3572,7 @@ export const catalogCharacters: Character[] = [
       "Rebel",
       "Wookiee"
     ],
-    "image": "/images/icons/65px-Unit-Character-Threepio_&_Chewie-portrait.png"
+    "image": "/images/icons/65px-Unit-Character-Threepio_%2526_Chewie-portrait.png"
   },
   {
     "id": "swgoh-tiefighterpilot",
@@ -3648,7 +3648,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Tusken"
     ],
-    "image": "/images/icons/65px-Unit-Character-URoRRuR'R'R-portrait.png"
+    "image": "/images/icons/65px-Unit-Character-URoRRuR%2527R%2527R-portrait.png"
   },
   {
     "id": "swgoh-youngchewbacca",
@@ -3941,7 +3941,7 @@ export const ships: Ship[] = [
     "id": "swgoh-jedistarfighterahsokatano",
     "name": "Ahsoka Tano's Jedi Starfighter",
     "short": "ATS",
-    "image": "/images/icons/50px-Unit-Ship-Ahsoka_Tano's_Jedi_Starfighter-portrait.png",
+    "image": "/images/icons/50px-Unit-Ship-Ahsoka_Tano%2527s_Jedi_Starfighter-portrait.png",
     "capitalShip": false,
     "alignment": "light",
     "factions": []
@@ -3950,7 +3950,7 @@ export const ships: Ship[] = [
     "id": "swgoh-jedistarfighteranakin",
     "name": "Anakin's Eta-2 Starfighter",
     "short": "ASE",
-    "image": "/images/icons/50px-Unit-Ship-Anakin's_Eta-2_Starfighter-portrait.png",
+    "image": "/images/icons/50px-Unit-Ship-Anakin%2527s_Eta-2_Starfighter-portrait.png",
     "capitalShip": false,
     "alignment": "light",
     "factions": []
@@ -3968,7 +3968,7 @@ export const ships: Ship[] = [
     "id": "swgoh-xwingred3",
     "name": "Biggs Darklighter's X-wing",
     "short": "BDS",
-    "image": "/images/icons/50px-Unit-Ship-Biggs_Darklighter's_X-wing-portrait.png",
+    "image": "/images/icons/50px-Unit-Ship-Biggs_Darklighter%2527s_X-wing-portrait.png",
     "capitalShip": false,
     "alignment": "light",
     "factions": []
@@ -3977,7 +3977,7 @@ export const ships: Ship[] = [
     "id": "swgoh-uwingscarif",
     "name": "Bistan's U-wing",
     "short": "BSU",
-    "image": "/images/icons/50px-Unit-Ship-Bistan's_U-wing-portrait.png",
+    "image": "/images/icons/50px-Unit-Ship-Bistan%2527s_U-wing-portrait.png",
     "capitalShip": false,
     "alignment": "light",
     "factions": []
@@ -3995,7 +3995,7 @@ export const ships: Ship[] = [
     "id": "swgoh-uwingrogueone",
     "name": "Cassian's U-wing",
     "short": "CSU",
-    "image": "/images/icons/50px-Unit-Ship-Cassian's_U-wing-portrait.png",
+    "image": "/images/icons/50px-Unit-Ship-Cassian%2527s_U-wing-portrait.png",
     "capitalShip": false,
     "alignment": "light",
     "factions": []
@@ -4013,7 +4013,7 @@ export const ships: Ship[] = [
     "id": "swgoh-arc170clonesergeant",
     "name": "Clone Sergeant's ARC-170",
     "short": "CSS",
-    "image": "/images/icons/50px-Unit-Ship-Clone_Sergeant's_ARC-170-portrait.png",
+    "image": "/images/icons/50px-Unit-Ship-Clone_Sergeant%2527s_ARC-170-portrait.png",
     "capitalShip": false,
     "alignment": "light",
     "factions": []
@@ -4049,7 +4049,7 @@ export const ships: Ship[] = [
     "id": "swgoh-emperorsshuttle",
     "name": "Emperor's Shuttle",
     "short": "ESS",
-    "image": "/images/icons/50px-Unit-Ship-Emperor's_Shuttle-portrait.png",
+    "image": "/images/icons/50px-Unit-Ship-Emperor%2527s_Shuttle-portrait.png",
     "capitalShip": false,
     "alignment": "dark",
     "factions": []
@@ -4130,7 +4130,7 @@ export const ships: Ship[] = [
     "id": "swgoh-geonosianstarfighter2",
     "name": "Geonosian Soldier's Starfighter",
     "short": "GSS",
-    "image": "/images/icons/50px-Unit-Ship-Geonosian_Soldier's_Starfighter-portrait.png",
+    "image": "/images/icons/50px-Unit-Ship-Geonosian_Soldier%2527s_Starfighter-portrait.png",
     "capitalShip": false,
     "alignment": "dark",
     "factions": []
@@ -4139,7 +4139,7 @@ export const ships: Ship[] = [
     "id": "swgoh-geonosianstarfighter3",
     "name": "Geonosian Spy's Starfighter",
     "short": "GSS",
-    "image": "/images/icons/50px-Unit-Ship-Geonosian_Spy's_Starfighter-portrait.png",
+    "image": "/images/icons/50px-Unit-Ship-Geonosian_Spy%2527s_Starfighter-portrait.png",
     "capitalShip": false,
     "alignment": "dark",
     "factions": []
@@ -4166,7 +4166,7 @@ export const ships: Ship[] = [
     "id": "swgoh-millenniumfalcon",
     "name": "Han's Millennium Falcon",
     "short": "HSM",
-    "image": "/images/icons/50px-Unit-Ship-Han's_Millennium_Falcon-portrait.png",
+    "image": "/images/icons/50px-Unit-Ship-Han%2527s_Millennium_Falcon-portrait.png",
     "capitalShip": false,
     "alignment": "light",
     "factions": []
@@ -4184,7 +4184,7 @@ export const ships: Ship[] = [
     "id": "swgoh-houndstooth",
     "name": "Hound's Tooth",
     "short": "HST",
-    "image": "/images/icons/50px-Unit-Ship-Hound's_Tooth-portrait.png",
+    "image": "/images/icons/50px-Unit-Ship-Hound%2527s_Tooth-portrait.png",
     "capitalShip": false,
     "alignment": "dark",
     "factions": []
@@ -4229,7 +4229,7 @@ export const ships: Ship[] = [
     "id": "swgoh-jedistarfighterconsular",
     "name": "Jedi Consular's Starfighter",
     "short": "JCS",
-    "image": "/images/icons/50px-Unit-Ship-Jedi_Consular's_Starfighter-portrait.png",
+    "image": "/images/icons/50px-Unit-Ship-Jedi_Consular%2527s_Starfighter-portrait.png",
     "capitalShip": false,
     "alignment": "light",
     "factions": []
@@ -4238,7 +4238,7 @@ export const ships: Ship[] = [
     "id": "swgoh-commandshuttle",
     "name": "Kylo Ren's Command Shuttle",
     "short": "KRS",
-    "image": "/images/icons/50px-Unit-Ship-Kylo_Ren's_Command_Shuttle-portrait.png",
+    "image": "/images/icons/50px-Unit-Ship-Kylo_Ren%2527s_Command_Shuttle-portrait.png",
     "capitalShip": false,
     "alignment": "dark",
     "factions": []
@@ -4247,7 +4247,7 @@ export const ships: Ship[] = [
     "id": "swgoh-millenniumfalconpristine",
     "name": "Lando's Millennium Falcon",
     "short": "LSM",
-    "image": "/images/icons/50px-Unit-Ship-Lando's_Millennium_Falcon-portrait.png",
+    "image": "/images/icons/50px-Unit-Ship-Lando%2527s_Millennium_Falcon-portrait.png",
     "capitalShip": false,
     "alignment": "light",
     "factions": []
@@ -4328,7 +4328,7 @@ export const ships: Ship[] = [
     "id": "swgoh-bladeofdorin",
     "name": "Plo Koon's Jedi Starfighter",
     "short": "PKS",
-    "image": "/images/icons/50px-Unit-Ship-Plo_Koon's_Jedi_Starfighter-portrait.png",
+    "image": "/images/icons/50px-Unit-Ship-Plo_Koon%2527s_Jedi_Starfighter-portrait.png",
     "capitalShip": false,
     "alignment": "light",
     "factions": []
@@ -4337,7 +4337,7 @@ export const ships: Ship[] = [
     "id": "swgoh-xwingblackone",
     "name": "Poe Dameron's X-wing",
     "short": "PDS",
-    "image": "/images/icons/50px-Unit-Ship-Poe_Dameron's_X-wing-portrait.png",
+    "image": "/images/icons/50px-Unit-Ship-Poe_Dameron%2527s_X-wing-portrait.png",
     "capitalShip": false,
     "alignment": "light",
     "factions": []
@@ -4373,7 +4373,7 @@ export const ships: Ship[] = [
     "id": "swgoh-ravensclaw",
     "name": "Raven's Claw",
     "short": "RSC",
-    "image": "/images/icons/50px-Unit-Ship-Raven's_Claw-portrait.png",
+    "image": "/images/icons/50px-Unit-Ship-Raven%2527s_Claw-portrait.png",
     "capitalShip": false,
     "alignment": "light",
     "factions": []
@@ -4418,7 +4418,7 @@ export const ships: Ship[] = [
     "id": "swgoh-arc170rex",
     "name": "Rex's ARC-170",
     "short": "RSA",
-    "image": "/images/icons/50px-Unit-Ship-Rex's_ARC-170-portrait.png",
+    "image": "/images/icons/50px-Unit-Ship-Rex%2527s_ARC-170-portrait.png",
     "capitalShip": false,
     "alignment": "light",
     "factions": []
@@ -4427,7 +4427,7 @@ export const ships: Ship[] = [
     "id": "swgoh-millenniumfalconep7",
     "name": "Rey's Millennium Falcon",
     "short": "RSM",
-    "image": "/images/icons/50px-Unit-Ship-Rey's_Millennium_Falcon-portrait.png",
+    "image": "/images/icons/50px-Unit-Ship-Rey%2527s_Millennium_Falcon-portrait.png",
     "capitalShip": false,
     "alignment": "light",
     "factions": []
@@ -4481,7 +4481,7 @@ export const ships: Ship[] = [
     "id": "swgoh-geonosianstarfighter1",
     "name": "Sun Fac's Geonosian Starfighter",
     "short": "SFS",
-    "image": "/images/icons/50px-Unit-Ship-Sun_Fac's_Geonosian_Starfighter-portrait.png",
+    "image": "/images/icons/50px-Unit-Ship-Sun_Fac%2527s_Geonosian_Starfighter-portrait.png",
     "capitalShip": false,
     "alignment": "dark",
     "factions": []
@@ -4571,7 +4571,7 @@ export const ships: Ship[] = [
     "id": "swgoh-xwingred2",
     "name": "Wedge Antilles's X-wing",
     "short": "WAS",
-    "image": "/images/icons/50px-Unit-Ship-Wedge_Antilles's_X-wing-portrait.png",
+    "image": "/images/icons/50px-Unit-Ship-Wedge_Antilles%2527s_X-wing-portrait.png",
     "capitalShip": false,
     "alignment": "light",
     "factions": []
