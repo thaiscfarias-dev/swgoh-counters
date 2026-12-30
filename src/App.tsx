@@ -4,6 +4,7 @@ import { Search, Shield, Crosshair, Database, SlidersHorizontal, Swords, X } fro
 import { characters as initialCharacters, counters as initialCounters, teams as initialTeams, ships as initialShips } from "./data";
 import type { Character, Counter, Team, Ship } from "./types";
 import AdminPanel from "./AdminPanel";
+import CharacterTooltip from "./components/CharacterTooltip";
 
 function normalizeSearch(value: string): string {
   return value
@@ -20,11 +21,12 @@ function getTeamCharacters(team: Team, characters: Character[]): Character[] {
 
 function Portrait({ character, leader = false }: { character: Character; leader?: boolean }) {
   const border = character.galacticLegend ? "legend" : character.alignment;
-  return <div className={`portrait-wrap ${leader ? "leader-wrap" : ""}`} title={`${character.name} · ${character.role ?? "Unclassified"}`}>
-    <div className={`portrait ${border} ${leader ? "leader" : ""}`}><span>{character.short}</span></div>
+  return <CharacterTooltip character={character} leader={leader}>
+    <div className={`portrait ${border} ${leader ? "leader" : ""}`}>
+      {character.image ? <img src={character.image} alt="" loading="lazy" /> : <span>{character.short}</span>}
+    </div>
     {leader && <span className="leader-tag">L</span>}
-    <span className="portrait-name">{character.name}</span><span className="portrait-role">{character.role ?? "Unclassified"}</span>
-  </div>;
+  </CharacterTooltip>;
 }
 function TeamStrip({ team, characters }: { team: Team; characters: Character[] }) {
   return <div className="team-strip">{getTeamCharacters(team, characters).map((character, index) => <Portrait key={character.id} character={character} leader={index === 0}/>)}</div>;
