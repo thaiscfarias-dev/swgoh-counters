@@ -180,6 +180,138 @@ export const teams: Team[] = [
       "swgoh-starkiller",
       "swgoh-visasmarr"
     ]
+  },
+  {
+    "id": "team-swgoh-jedimastermacewindu-swgoh-aaylasecura-swgoh-depabillaba-swgoh-jocastanu-swgoh-vanguardtempleguard",
+    "mode": "GAC",
+    "format": "5v5",
+    "characterIds": [
+      "swgoh-jedimastermacewindu",
+      "swgoh-aaylasecura",
+      "swgoh-depabillaba",
+      "swgoh-jocastanu",
+      "swgoh-vanguardtempleguard"
+    ]
+  },
+  {
+    "id": "team-swgoh-bossnass-swgoh-boomadier-swgoh-captaintarpals-swgoh-gunganphalanx-swgoh-jarjarbinks",
+    "mode": "GAC",
+    "format": "5v5",
+    "characterIds": [
+      "swgoh-bossnass",
+      "swgoh-boomadier",
+      "swgoh-captaintarpals",
+      "swgoh-gunganphalanx",
+      "swgoh-jarjarbinks"
+    ]
+  },
+  {
+    "id": "team-swgoh-cassianundercover-swgoh-cinta-swgoh-kleya-swgoh-luthenrael-swgoh-vel",
+    "mode": "GAC",
+    "format": "5v5",
+    "characterIds": [
+      "swgoh-cassianundercover",
+      "swgoh-cinta",
+      "swgoh-kleya",
+      "swgoh-luthenrael",
+      "swgoh-vel"
+    ]
+  },
+  {
+    "id": "team-swgoh-thirdsister-swgoh-fifthbrother-swgoh-grandinquisitor-swgoh-inquisitorbarriss-swgoh-seventhsister",
+    "mode": "GAC",
+    "format": "5v5",
+    "characterIds": [
+      "swgoh-thirdsister",
+      "swgoh-fifthbrother",
+      "swgoh-grandinquisitor",
+      "swgoh-inquisitorbarriss",
+      "swgoh-seventhsister"
+    ]
+  },
+  {
+    "id": "team-swgoh-generalskywalker-swgoh-arctrooper501st-swgoh-ct210408-swgoh-ct5555-swgoh-ct7567",
+    "mode": "GAC",
+    "format": "5v5",
+    "characterIds": [
+      "swgoh-generalskywalker",
+      "swgoh-arctrooper501st",
+      "swgoh-ct210408",
+      "swgoh-ct5555",
+      "swgoh-ct7567"
+    ]
+  },
+  {
+    "id": "team-swgoh-captainenoch-swgoh-deathtrooperperidea-swgoh-nighttrooper-swgoh-scouttrooper_v3-swgoh-tiefighterpilot",
+    "mode": "GAC",
+    "format": "5v5",
+    "characterIds": [
+      "swgoh-captainenoch",
+      "swgoh-deathtrooperperidea",
+      "swgoh-nighttrooper",
+      "swgoh-scouttrooper_v3",
+      "swgoh-tiefighterpilot"
+    ]
+  },
+  {
+    "id": "team-swgoh-generalsyndulla-swgoh-ezraexile-swgoh-glahsokatano-swgoh-huyang-swgoh-padawansabine",
+    "mode": "GAC",
+    "format": "5v5",
+    "characterIds": [
+      "swgoh-generalsyndulla",
+      "swgoh-ezraexile",
+      "swgoh-glahsokatano",
+      "swgoh-huyang",
+      "swgoh-padawansabine"
+    ]
+  },
+  {
+    "id": "team-swgoh-herasyndullas3-swgoh-captainrex-swgoh-choppers3-swgoh-kananjarruss3-swgoh-sabinewrens3",
+    "mode": "GAC",
+    "format": "5v5",
+    "characterIds": [
+      "swgoh-herasyndullas3",
+      "swgoh-captainrex",
+      "swgoh-choppers3",
+      "swgoh-kananjarruss3",
+      "swgoh-sabinewrens3"
+    ]
+  },
+  {
+    "id": "team-swgoh-mazkanata-swgoh-hondo-swgoh-ithano-swgoh-kix-swgoh-quiggold",
+    "mode": "GAC",
+    "format": "5v5",
+    "characterIds": [
+      "swgoh-mazkanata",
+      "swgoh-hondo",
+      "swgoh-ithano",
+      "swgoh-kix",
+      "swgoh-quiggold"
+    ]
+  },
+  {
+    "id": "team-swgoh-sateleshan-swgoh-bastilashan-swgoh-jediknightrevan-swgoh-joleebindo-swgoh-juhani",
+    "mode": "GAC",
+    "format": "5v5",
+    "characterIds": [
+      "swgoh-sateleshan",
+      "swgoh-bastilashan",
+      "swgoh-jediknightrevan",
+      "swgoh-joleebindo",
+      "swgoh-juhani"
+    ]
+  },
+  {
+    "id": "team-swgoh-sawgerrera-swgoh-bazemalbus-swgoh-chirrutimwe-swgoh-kylekatarn-swgoh-luthenrael",
+    "mode": "GAC",
+    "format": "5v5",
+    "characterIds": [
+      "swgoh-sawgerrera",
+      "swgoh-bazemalbus",
+      "swgoh-chirrutimwe",
+      "swgoh-kylekatarn",
+      "swgoh-luthenrael"
+    ]
   }
 ];
 
