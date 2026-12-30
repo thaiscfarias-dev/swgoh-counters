@@ -75,6 +75,11 @@ export default function AdminPanel({ characters, ships, teams, counters, onSave,
 
   const saveCharacter = () => {
     if (!characterForm.name.trim()) return;
+    const characterName = normalizeSearch(characterForm.name);
+    if (characters.some(x => x.id !== editingId && normalizeSearch(x.name) === characterName)) {
+      window.alert("A character with this name already exists.");
+      return;
+    }
     const factions = [...new Set(factionsInput)];
     const item = { ...characterForm, id: editingId || makeId("character"), short: characterForm.short.trim() || characterForm.name.trim().slice(0, 3).toUpperCase(), factions };
     onSave({ characters: editingId ? characters.map(x => x.id === editingId ? item : x) : [...characters, item], teams, counters, ships });
@@ -83,6 +88,12 @@ export default function AdminPanel({ characters, ships, teams, counters, onSave,
   const saveTeam = () => {
     if (teamForm.characterIds.length < 3) return;
     const format = teamForm.mode === "TW" ? "5v5" : teamForm.format;
+    const rosterKey = (ids: string[]) => ids.length ? [ids[0], ...ids.slice(1).sort()].join("|") : "";
+    const currentRoster = rosterKey(teamForm.characterIds);
+    if (teams.some(x => x.id !== editingId && x.mode === teamForm.mode && x.format === format && rosterKey(x.characterIds) === currentRoster)) {
+      window.alert("This exact team composition already exists for this game mode and format.");
+      return;
+    }
     const leader = characters.find(character => character.id === teamForm.characterIds[0]);
     const generatedName = leader ? `${leader.name} (${teamForm.mode} ${format})` : `${teamForm.mode} ${format} team`;
     const item = { ...teamForm, id: editingId || makeId("team"), name: generatedName, format };
@@ -91,6 +102,11 @@ export default function AdminPanel({ characters, ships, teams, counters, onSave,
   };
   const saveShip = () => {
     if (!shipForm.name.trim()) return;
+    const shipName = normalizeSearch(shipForm.name);
+    if (ships.some(x => x.id !== editingId && normalizeSearch(x.name) === shipName)) {
+      window.alert("A ship with this name already exists.");
+      return;
+    }
     const factions = [...new Set(shipFactionsInput)];
     const item = { ...shipForm, id: editingId || makeId("ship"), name: shipForm.name.trim(), short: shipForm.short.trim() || shipForm.name.trim().slice(0,3).toUpperCase(), factions };
     onSave({ characters, teams, counters, ships: editingId ? ships.map(x => x.id === editingId ? item : x) : [...ships, item] });
@@ -103,6 +119,10 @@ export default function AdminPanel({ characters, ships, teams, counters, onSave,
   };
   const saveCounter = () => {
     if (!counterForm.defensiveTeamId || !counterForm.attackingTeamId || counterForm.defensiveTeamId === counterForm.attackingTeamId) return;
+    if (counters.some(x => x.id !== editingId && x.defensiveTeamId === counterForm.defensiveTeamId && x.attackingTeamId === counterForm.attackingTeamId)) {
+      window.alert("This attacking team is already registered as a counter for this defensive team.");
+      return;
+    }
     const item = { ...counterForm, id: editingId || makeId("counter") };
     onSave({ characters, teams, counters: editingId ? counters.map(x => x.id === editingId ? item : x) : [...counters, item], ships });
     resetForms();
