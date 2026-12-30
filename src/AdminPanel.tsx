@@ -77,6 +77,7 @@ export default function AdminPanel({ characters, teams, counters, onSave, onBack
     if (editingId === id) resetForms();
   };
   const teamName = (id: string) => teams.find(x => x.id === id)?.name ?? "Unknown team";
+  const teamMembers = (team: Team) => team.characterIds.map(id => characters.find(character => character.id === id)?.name).filter((name): name is string => Boolean(name)).join(" · ");
   const factionOptions = [...new Set([...factionPresets, ...characters.flatMap(character => character.factions ?? [])])].sort();
   const filteredCharacters = characters.filter(character => {
     const search = normalizeSearch(characterSearch);
@@ -109,7 +110,7 @@ export default function AdminPanel({ characters, teams, counters, onSave, onBack
       <section className="admin-list">
         <div className="admin-list-heading"><div><span className="eyebrow">DATABASE</span><h2>{tab}</h2></div><span>{tab === "characters" ? characters.length : tab === "teams" ? teams.length : counters.length} RECORDS</span></div>
         {tab === "characters" && characters.map(item => <article className="admin-record" key={item.id}><div><strong>{item.name}</strong><small>{item.alignment.toUpperCase()} · {item.role}{item.galacticLegend ? " · GALACTIC LEGEND" : ""}</small></div><div className="record-actions"><button onClick={() => beginEditCharacter(item)} aria-label="Edit character"><Pencil size={15}/></button><button onClick={() => deleteCharacter(item.id)} aria-label="Delete character"><Trash2 size={15}/></button></div></article>)}
-        {tab === "teams" && teams.map(item => <article className="admin-record" key={item.id}><div><strong>{item.name}</strong><small>{item.mode} · {item.format} · {item.characterIds.length} CHARACTERS</small></div><div className="record-actions"><button onClick={() => beginEditTeam(item)} aria-label="Edit team"><Pencil size={15}/></button><button onClick={() => deleteTeam(item.id)} aria-label="Delete team"><Trash2 size={15}/></button></div></article>)}
+        {tab === "teams" && teams.map(item => <article className="admin-record" key={item.id}><div><strong>{teamMembers(item) || "No characters"}</strong><small>{item.mode} · {item.format} · {item.characterIds.length} CHARACTERS</small></div><div className="record-actions"><button onClick={() => beginEditTeam(item)} aria-label="Edit team"><Pencil size={15}/></button><button onClick={() => deleteTeam(item.id)} aria-label="Delete team"><Trash2 size={15}/></button></div></article>)}
         {tab === "counters" && counters.map(item => <article className="admin-record" key={item.id}><div><strong>{teamName(item.attackingTeamId)} <span className="record-arrow">→</span> {teamName(item.defensiveTeamId)}</strong><small>{item.category.toUpperCase()}</small></div><div className="record-actions"><button onClick={() => beginEditCounter(item)} aria-label="Edit counter"><Pencil size={15}/></button><button onClick={() => deleteCounter(item.id)} aria-label="Delete counter"><Trash2 size={15}/></button></div></article>)}
         {((tab === "characters" && !characters.length) || (tab === "teams" && !teams.length) || (tab === "counters" && !counters.length)) && <p className="admin-empty">No records yet. Add the first one using the form.</p>}
       </section>
