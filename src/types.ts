@@ -1,5 +1,5 @@
-export type Alignment = "light" | "dark" | "neutral";
-export type Role = "Support" | "Tank" | "Attacker" | "Healer";
+export type Alignment = "light" | "dark" | "neutral" | "unknown";
+export type Role = "Support" | "Tank" | "Attacker" | "Healer" | "Unclassified";
 export type GameMode = "GAC" | "TW";
 export type TeamFormat = "3v3" | "5v5";
 export type CounterCategory = "Recommended" | "Avoid";
@@ -11,6 +11,15 @@ export interface Character {
   alignment: Alignment;
   role: Role;
   galacticLegend?: boolean;
+  factions?: string[];
+}
+
+export interface Ship {
+  id: string;
+  name: string;
+  short: string;
+  image?: string;
+  capitalShip: boolean;
   factions?: string[];
 }
 
