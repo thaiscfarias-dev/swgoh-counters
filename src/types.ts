@@ -21,6 +21,8 @@ export interface Ship {
   short: string;
   image?: string;
   capitalShip: boolean;
+  alignment?: Alignment;
+  role?: Role;
   factions?: string[];
 }
 
