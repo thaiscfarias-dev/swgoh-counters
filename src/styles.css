@@ -166,3 +166,5 @@ footer b { color: var(--red); }
 @media (max-width: 600px) { .member-filters { grid-template-columns: 1fr; } .member-results { grid-template-columns: 1fr; } }
 
 .portrait.unknown { border-color: #92999f; border-style: dashed; }
+
+.counter-attacking-team { color: #f2c94c; }
