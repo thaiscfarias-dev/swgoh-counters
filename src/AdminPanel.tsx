@@ -12,6 +12,27 @@ type Props = {
 };
 
 type Tab = "characters" | "ships" | "teams" | "counters";
+
+function FactionMultiSelect({ options, value, onChange, hint }: { options: string[]; value: string[]; onChange: (value: string[]) => void; hint: string }) {
+  const [search, setSearch] = useState("");
+  const filtered = options.filter(option => normalizeSearch(option).includes(normalizeSearch(search)));
+  const toggle = (faction: string) => onChange(value.includes(faction) ? value.filter(item => item !== faction) : [...value, faction]);
+  return <div className="faction-picker">
+    <span className="faction-picker-label">FACTIONS / TAGS</span>
+    <details className="faction-dropdown">
+      <summary>{value.length ? `${value.length} faction${value.length === 1 ? "" : "s"} selected` : "Select factions"} <span>▾</span></summary>
+      <div className="faction-dropdown-panel">
+        <label className="member-search"><Search size={14}/><input value={search} onChange={event => setSearch(event.target.value)} placeholder="Search factions..."/></label>
+        <div className="faction-options">
+          {filtered.map(faction => <label key={faction} className="faction-option"><input type="checkbox" checked={value.includes(faction)} onChange={() => toggle(faction)}/>{faction}</label>)}
+          {!filtered.length && <small>No factions match this search.</small>}
+        </div>
+      </div>
+    </details>
+    {value.length > 0 && <div className="faction-selected">{value.map(faction => <button type="button" key={faction} onClick={() => toggle(faction)} title={`Remove ${faction}`}>{faction} <span>×</span></button>)}</div>}
+    <small>{hint}</small>
+  </div>;
+}
 const makeId = (prefix: string) => `${prefix}-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`;
 const factionPresets = ["Bounty Hunter", "Clone Trooper", "Droid", "Empire", "First Order", "Galactic Republic", "Geonosian", "Jedi", "Mandalorian", "Nightsister", "Rebel", "Resistance", "Scoundrel", "Separatist", "Sith"];
 const normalizeSearch = (value: string) => value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
@@ -20,7 +41,7 @@ export default function AdminPanel({ characters, ships, teams, counters, onSave,
   const [tab, setTab] = useState<Tab>("characters");
   const [editingId, setEditingId] = useState("");
   const [characterForm, setCharacterForm] = useState<Character>({ id: "", name: "", short: "", alignment: "light", role: "Attacker" });
-  const [factionsInput, setFactionsInput] = useState("");
+  const [factionsInput, setFactionsInput] = useState<string[]>([]);
   const [characterSearch, setCharacterSearch] = useState("");
   const [catalogCharacterSearch, setCatalogCharacterSearch] = useState("");
   const [shipSearch, setShipSearch] = useState("");
@@ -30,12 +51,12 @@ export default function AdminPanel({ characters, ships, teams, counters, onSave,
   const [teamForm, setTeamForm] = useState<Team>({ id: "", name: "", mode: "GAC", format: "5v5", characterIds: [] });
   const [counterForm, setCounterForm] = useState<Counter>({ id: "", defensiveTeamId: "", attackingTeamId: "", category: "Recommended" });
   const [shipForm, setShipForm] = useState<Ship>({ id: "", name: "", short: "", capitalShip: false, alignment: "unknown", role: "Unclassified", factions: [] });
-  const [shipFactionsInput, setShipFactionsInput] = useState("");
+  const [shipFactionsInput, setShipFactionsInput] = useState<string[]>([]);
 
   const resetForms = () => {
     setEditingId("");
     setCharacterForm({ id: "", name: "", short: "", alignment: "light", role: "Attacker" });
-    setFactionsInput("");
+    setFactionsInput([]);
     setCharacterSearch("");
     setCatalogCharacterSearch("");
     setShipSearch("");
@@ -45,16 +66,16 @@ export default function AdminPanel({ characters, ships, teams, counters, onSave,
     setTeamForm({ id: "", name: "", mode: "GAC", format: "5v5", characterIds: [] });
     setCounterForm({ id: "", defensiveTeamId: teams[0]?.id ?? "", attackingTeamId: teams[1]?.id ?? teams[0]?.id ?? "", category: "Recommended" });
     setShipForm({ id: "", name: "", short: "", capitalShip: false, alignment: "unknown", role: "Unclassified", factions: [] });
-    setShipFactionsInput("");
+    setShipFactionsInput([]);
   };
-  const beginEditCharacter = (item: Character) => { setTab("characters"); setEditingId(item.id); setCatalogCharacterSearch(item.name); setCharacterForm({ ...item }); setFactionsInput((item.factions ?? []).join(", ")); };
+  const beginEditCharacter = (item: Character) => { setTab("characters"); setEditingId(item.id); setCatalogCharacterSearch(item.name); setCharacterForm({ ...item }); setFactionsInput(item.factions ?? []); };
   const beginEditTeam = (item: Team) => { setTab("teams"); setEditingId(item.id); setTeamForm({ ...item, characterIds: [...item.characterIds] }); };
   const beginEditCounter = (item: Counter) => { setTab("counters"); setEditingId(item.id); setCounterForm({ ...item }); };
-  const beginEditShip = (item: Ship) => { setTab("ships"); setEditingId(item.id); setShipSearch(item.name); setShipForm({ ...item, alignment: item.alignment ?? "unknown", role: item.role ?? "Unclassified" }); setShipFactionsInput((item.factions ?? []).join(", ")); };
+  const beginEditShip = (item: Ship) => { setTab("ships"); setEditingId(item.id); setShipSearch(item.name); setShipForm({ ...item, alignment: item.alignment ?? "unknown", role: item.role ?? "Unclassified" }); setShipFactionsInput(item.factions ?? []); };
 
   const saveCharacter = () => {
     if (!characterForm.name.trim()) return;
-    const factions = [...new Set(factionsInput.split(",").map(value => value.trim()).filter(Boolean))];
+    const factions = [...new Set(factionsInput)];
     const item = { ...characterForm, id: editingId || makeId("character"), short: characterForm.short.trim() || characterForm.name.trim().slice(0, 3).toUpperCase(), factions };
     onSave({ characters: editingId ? characters.map(x => x.id === editingId ? item : x) : [...characters, item], teams, counters, ships });
     resetForms();
@@ -70,7 +91,7 @@ export default function AdminPanel({ characters, ships, teams, counters, onSave,
   };
   const saveShip = () => {
     if (!shipForm.name.trim()) return;
-    const factions = [...new Set(shipFactionsInput.split(",").map(value => value.trim()).filter(Boolean))];
+    const factions = [...new Set(shipFactionsInput)];
     const item = { ...shipForm, id: editingId || makeId("ship"), name: shipForm.name.trim(), short: shipForm.short.trim() || shipForm.name.trim().slice(0,3).toUpperCase(), factions };
     onSave({ characters, teams, counters, ships: editingId ? ships.map(x => x.id === editingId ? item : x) : [...ships, item] });
     resetForms();
@@ -161,7 +182,7 @@ export default function AdminPanel({ characters, ships, teams, counters, onSave,
           <label>THUMBNAIL LABEL<input maxLength={4} value={shipForm.short} onChange={e => setShipForm({...shipForm, short:e.target.value.toUpperCase()})} placeholder="e.g. HT"/></label>
           <label>ALIGNMENT<select value={shipForm.alignment ?? "unknown"} onChange={e => setShipForm({...shipForm, alignment:e.target.value as Ship["alignment"]})}><option value="light">Light Side</option><option value="dark">Dark Side</option><option value="neutral">Neutral</option><option value="unknown">Unclassified</option></select></label>
           <label>ROLE<select value={shipForm.role ?? "Unclassified"} onChange={e => setShipForm({...shipForm, role:e.target.value as Role})}>{(["Support","Tank","Attacker","Healer","Unclassified"] as Role[]).map(x=><option key={x}>{x}</option>)}</select></label>
-          <label>FACTIONS / TAGS<input value={shipFactionsInput} onChange={e => setShipFactionsInput(e.target.value)} placeholder="e.g. Galactic Republic, Empire, Separatist"/><small>Separate multiple tags with commas.</small></label>
+          <FactionMultiSelect options={factionOptions} value={shipFactionsInput} onChange={setShipFactionsInput} hint="Search and select one or more factions."/>
           <label className="check-field"><input type="checkbox" checked={shipForm.capitalShip} onChange={e => setShipForm({...shipForm, capitalShip:e.target.checked})}/> CAPITAL SHIP</label>
           <button className="save-button" onClick={saveShip}><Plus size={16}/>{editingId ? "SAVE SHIP" : "ADD SHIP"}</button>
         </div>}
@@ -170,7 +191,7 @@ export default function AdminPanel({ characters, ships, teams, counters, onSave,
           <label>THUMBNAIL LABEL<input maxLength={4} value={characterForm.short} onChange={e => setCharacterForm({...characterForm, short:e.target.value.toUpperCase()})} placeholder="e.g. AT"/></label>
           <label>ALIGNMENT<select value={characterForm.alignment} onChange={e => setCharacterForm({...characterForm, alignment:e.target.value as Character["alignment"]})}><option value="light">Light Side</option><option value="dark">Dark Side</option><option value="neutral">Neutral</option><option value="unknown">Unclassified</option></select></label>
           <label>ROLE<select value={characterForm.role} onChange={e => setCharacterForm({...characterForm, role:e.target.value as Role})}>{(["Support","Tank","Attacker","Healer","Unclassified"] as Role[]).map(x=><option key={x}>{x}</option>)}</select></label>
-          <label>FACTIONS / TAGS<input value={factionsInput} onChange={e => setFactionsInput(e.target.value)} placeholder="e.g. Empire, Sith, Imperial Trooper"/><small>Separate multiple tags with commas. These tags power the team character filters.</small></label>
+          <FactionMultiSelect options={factionOptions} value={factionsInput} onChange={setFactionsInput} hint="These tags power the team character filters."/>
           <label className="check-field"><input type="checkbox" checked={!!characterForm.galacticLegend} onChange={e => setCharacterForm({...characterForm, galacticLegend:e.target.checked})}/> GALACTIC LEGEND</label>
           <button className="save-button" onClick={saveCharacter}><Plus size={16}/>{editingId ? "SAVE CHARACTER" : "ADD CHARACTER"}</button>
         </div>}
