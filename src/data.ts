@@ -1,4 +1,5 @@
 import type { Character, Counter, Team } from "./types";
+import { catalogCharacters, ships } from "./catalog";
 
 export const characters: Character[] = [
   { id: "padme", name: "Padmé Amidala", short: "PA", alignment: "light", role: "Support", factions: ["Galactic Republic"] },
@@ -18,6 +19,9 @@ export const characters: Character[] = [
   { id: "kru", name: "Kylo Ren (Unmasked)", short: "KRU", alignment: "dark", role: "Tank", factions: ["First Order"] },
   { id: "hux", name: "General Hux", short: "HUX", alignment: "dark", role: "Support", factions: ["First Order"] },
 ];
+
+characters.push(...catalogCharacters);
+export { ships };
 
 export const teams: Team[] = [
   { id: "padme-5", name: "Padmé Galactic Republic", mode: "GAC", format: "5v5", characterIds: ["padme", "anakin", "ahsoka", "kenobi", "c3po"] },
