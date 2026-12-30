@@ -33,8 +33,230 @@ export const teams: Team[] = [
   { id: "first-order-5", name: "First Order", mode: "GAC", format: "5v5", characterIds: ["kru", "hux", "thrawn", "vader", "palp"] },
 ];
 
-/** Each record links one attacking squad to one defensive squad and a manual category. */
+characters.push(...catalogCharacters);
+export { ships };
+
+/** GAC 5v5 squads from the visible SWGOH.gg Season 86 records. */
+export const teams: Team[] = [
+  {
+    "id": "def-hondo",
+    "name": "Pirate King Hondo Ohnaka",
+    "mode": "GAC",
+    "format": "5v5",
+    "characterIds": [
+      "swgoh-glhondo",
+      "swgoh-brutus",
+      "swgoh-captainsilvo",
+      "swgoh-sm33",
+      "swgoh-vane"
+    ]
+  },
+  {
+    "id": "def-lord-vader",
+    "name": "Lord Vader",
+    "mode": "GAC",
+    "format": "5v5",
+    "characterIds": [
+      "swgoh-lordvader",
+      "swgoh-appo",
+      "swgoh-disguisedclonetrooper",
+      "swgoh-operative",
+      "swgoh-scorch"
+    ]
+  },
+  {
+    "id": "def-gl-ahsoka",
+    "name": "Ahsoka Tano (Galactic Legend)",
+    "mode": "GAC",
+    "format": "5v5",
+    "characterIds": [
+      "swgoh-glahsokatano",
+      "swgoh-ezraexile",
+      "swgoh-generalsyndulla",
+      "swgoh-huyang",
+      "swgoh-padawansabine"
+    ]
+  },
+  {
+    "id": "def-jabba",
+    "name": "Jabba the Hutt",
+    "mode": "GAC",
+    "format": "5v5",
+    "characterIds": [
+      "swgoh-jabbathehutt",
+      "swgoh-bobafett",
+      "swgoh-boushh",
+      "swgoh-krrsantan",
+      "swgoh-undercoverlando"
+    ]
+  },
+  {
+    "id": "def-mando-grogu",
+    "name": "The Mandalorian and Grogu",
+    "mode": "GAC",
+    "format": "5v5",
+    "characterIds": [
+      "swgoh-glmandogrogu",
+      "swgoh-bishop",
+      "swgoh-caradune",
+      "swgoh-gopherants",
+      "swgoh-rangerzeb"
+    ]
+  },
+  {
+    "id": "def-leia",
+    "name": "Leia Organa",
+    "mode": "GAC",
+    "format": "5v5",
+    "characterIds": [
+      "swgoh-glleia",
+      "swgoh-admiralraddus",
+      "swgoh-captaindrogan",
+      "swgoh-jynerso",
+      "swgoh-r2d2_legendary"
+    ]
+  },
+  {
+    "id": "def-finn",
+    "name": "Finn",
+    "mode": "GAC",
+    "format": "5v5",
+    "characterIds": [
+      "finn",
+      "swgoh-epixfinn",
+      "swgoh-epixpoe",
+      "swgoh-rosetico",
+      "swgoh-zoriibliss_v2"
+    ]
+  },
+  {
+    "id": "def-great-mothers",
+    "name": "Great Mothers",
+    "mode": "GAC",
+    "format": "5v5",
+    "characterIds": [
+      "swgoh-greatmothers",
+      "swgoh-deathtrooperperidea",
+      "swgoh-morganelsbeth",
+      "swgoh-nightsisterspirit",
+      "swgoh-nighttrooper"
+    ]
+  },
+  {
+    "id": "atk-hondo-stranger",
+    "name": "The Stranger + Starkiller",
+    "mode": "GAC",
+    "format": "5v5",
+    "characterIds": [
+      "swgoh-stranger",
+      "swgoh-maulhatefueled",
+      "swgoh-plokoon",
+      "swgoh-starkiller",
+      "swgoh-visasmarr"
+    ]
+  },
+  {
+    "id": "atk-hondo-cere",
+    "name": "Cere Junda",
+    "mode": "GAC",
+    "format": "5v5",
+    "characterIds": [
+      "swgoh-cerejunda",
+      "swgoh-calkestis",
+      "kru",
+      "swgoh-mauls7",
+      "swgoh-taronmalicos"
+    ]
+  },
+  {
+    "id": "atk-lv-leia1",
+    "name": "Leia Organa + Threepio",
+    "mode": "GAC",
+    "format": "5v5",
+    "characterIds": [
+      "swgoh-glleia",
+      "swgoh-c3pochewbacca",
+      "swgoh-captaindrogan",
+      "swgoh-captainrex",
+      "swgoh-r2d2_legendary"
+    ]
+  },
+  {
+    "id": "atk-lv-mando",
+    "name": "The Mandalorian and Grogu",
+    "mode": "GAC",
+    "format": "5v5",
+    "characterIds": [
+      "swgoh-glmandogrogu",
+      "swgoh-bishop",
+      "swgoh-gopherants",
+      "swgoh-r5d4",
+      "swgoh-rangerzeb"
+    ]
+  },
+  {
+    "id": "atk-ahsoka-stranger",
+    "name": "The Stranger + Starkiller",
+    "mode": "GAC",
+    "format": "5v5",
+    "characterIds": [
+      "swgoh-stranger",
+      "swgoh-generalskywalker",
+      "swgoh-maulhatefueled",
+      "swgoh-starkiller",
+      "swgoh-visasmarr"
+    ]
+  }
+];
+
+/** Visible counters above 90%, plus the lowest visible Hondo counter as Avoid. */
 export const counters: Counter[] = [
-  { id: "counter-001", defensiveTeamId: "padme-5", attackingTeamId: "empire-5", category: "Recommended" },
-  { id: "counter-002", defensiveTeamId: "padme-5", attackingTeamId: "first-order-5", category: "Avoid" },
+  {
+    "id": "counter-atk-hondo-stranger-recommended",
+    "defensiveTeamId": "def-hondo",
+    "attackingTeamId": "atk-hondo-stranger",
+    "category": "Recommended"
+  },
+  {
+    "id": "counter-atk-hondo-cere-recommended",
+    "defensiveTeamId": "def-hondo",
+    "attackingTeamId": "atk-hondo-cere",
+    "category": "Recommended"
+  },
+  {
+    "id": "counter-atk-lv-leia1-recommended",
+    "defensiveTeamId": "def-lord-vader",
+    "attackingTeamId": "atk-lv-leia1",
+    "category": "Recommended"
+  },
+  {
+    "id": "counter-atk-lv-mando-recommended",
+    "defensiveTeamId": "def-lord-vader",
+    "attackingTeamId": "atk-lv-mando",
+    "category": "Recommended"
+  },
+  {
+    "id": "counter-atk-ahsoka-stranger-recommended",
+    "defensiveTeamId": "def-gl-ahsoka",
+    "attackingTeamId": "atk-ahsoka-stranger",
+    "category": "Recommended"
+  },
+  {
+    "id": "counter-def-leia-recommended",
+    "defensiveTeamId": "def-gl-ahsoka",
+    "attackingTeamId": "def-leia",
+    "category": "Recommended"
+  },
+  {
+    "id": "counter-def-gl-ahsoka-recommended",
+    "defensiveTeamId": "def-jabba",
+    "attackingTeamId": "def-gl-ahsoka",
+    "category": "Recommended"
+  },
+  {
+    "id": "counter-def-leia-avoid",
+    "defensiveTeamId": "def-hondo",
+    "attackingTeamId": "def-leia",
+    "category": "Avoid"
+  }
 ];
