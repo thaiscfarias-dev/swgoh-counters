@@ -40,7 +40,7 @@ function App() {
   const [counters, setCounters] = useState<Counter[]>(initialCounters);
   const [ships, setShips] = useState<Ship[]>(initialShips);
   const [adminOpen, setAdminOpen] = useState(false);
-  const [query, setQuery] = useState("Padme");
+  const [query, setQuery] = useState("");
   const [mode, setMode] = useState<"All" | "GAC" | "TW">("All");
   const [format, setFormat] = useState<"All" | "3v3" | "5v5">("All");
   const [selectedTeamId, setSelectedTeamId] = useState(initialTeams[0]?.id ?? "");
