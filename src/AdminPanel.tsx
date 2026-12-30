@@ -40,7 +40,8 @@ const normalizeSearch = (value: string) => value.normalize("NFD").replace(/[\u03
 
 function AdminPortrait({ name, short, image, className = "" }: { name: string; short: string; image?: string; className?: string }) {
   return <span className={`admin-portrait ${className}`} title={name}>
-    {image ? <img src={image} alt="" loading="lazy" onError={event => { event.currentTarget.style.display = "none"; }} /> : <span>{short}</span>}
+    <span className="admin-portrait-fallback">{short}</span>
+    {image && <img src={image} alt="" loading="lazy" onError={event => { event.currentTarget.remove(); }} />}
   </span>;
 }
 
