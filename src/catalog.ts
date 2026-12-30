@@ -658,7 +658,7 @@ export const catalogCharacters: Character[] = [
       "Clone Trooper",
       "Galactic Republic"
     ],
-    "image": "/images/icons/65px-Unit-Character-CC-2224_%2522Cody%2522-portrait.png"Cody\"-portrait.png"
+    "image": "/images/icons/65px-Unit-Character-CC-2224_%2522Cody%2522-portrait.png"
   },
   {
     "id": "swgoh-cerejunda",
