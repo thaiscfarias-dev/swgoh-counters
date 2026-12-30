@@ -249,5 +249,4 @@ footer b { color: var(--red); }
   .character-tooltip { left: 50%; bottom: calc(100% + 9px); width: 230px; padding: 13px 14px; }
   .tooltip-name { font-size: 20px; }
   .tooltip-role { font-size: 12px; }
-  .portrait-name, .portrait-role { display: none; }
 }
