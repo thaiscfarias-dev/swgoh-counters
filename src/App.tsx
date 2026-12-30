@@ -129,8 +129,8 @@ function App() {
         </div>
         <div className="filters">
           <div className="filter-label"><SlidersHorizontal size={15} /> FILTERS</div>
-          <div className="filter-group"><span>GAME MODE</span>{(["All", "GAC", "TW"] as const).map((item) => <button key={item} className={mode === item ? "filter active" : "filter"} onClick={() => setMode(item)}>{item === "All" ? "ALL MODES" : item}</button>)}</div>
-          <div className="filter-group"><span>FORMAT</span>{(["All", "3v3", "5v5"] as const).map((item) => <button key={item} className={format === item ? "filter active" : "filter"} onClick={() => setFormat(item)}>{item === "All" ? "ALL" : item}</button>)}</div>
+          <div className="filter-group"><span>GAME MODE</span>{(["All", "GAC", "TW"] as const).map((item) => <button key={item} className={mode === item ? "filter active" : "filter"} onClick={() => { setMode(item); if (item === "TW") setFormat("All"); }}>{item === "All" ? "ALL MODES" : item}</button>)}</div>
+          <div className="filter-group"><span>FORMAT</span>{(["All", ...(mode === "TW" ? [] : ["3v3" as const]), "5v5"] as const).map((item) => <button key={item} className={format === item ? "filter active" : "filter"} onClick={() => setFormat(item)}>{item === "All" ? "ALL" : item}</button>)}</div>
         </div>
 
         <div className="content-grid">
