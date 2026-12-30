@@ -251,20 +251,28 @@ footer b { color: var(--red); }
   .tooltip-role { font-size: 12px; }
 }
 
-/* Admin unit thumbnails */
-.admin-record-info { flex: 1; min-width: 0; }
-.admin-portrait { position: relative; width: 42px; height: 42px; flex: 0 0 42px; display: grid; place-items: center; overflow: hidden; border: 1px solid #59636b; background: #20262b; color: #dce1e4; font: 9px 'DM Mono', monospace; }
+/* Admin unit thumbnails follow the public squad portrait layout */
+.admin-portrait-wrap { width: 58px; min-width: 0; flex: 0 0 58px; display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.admin-portrait { position: relative; width: 48px; height: 48px; flex: 0 0 48px; display: grid; place-items: center; overflow: hidden; border: 2px solid #59636b; background: #20262b; color: #dce1e4; font: 700 11px 'Barlow Condensed', sans-serif; }
 .admin-portrait-fallback { position: absolute; inset: 0; display: grid; place-items: center; }
 .admin-portrait img { position: relative; z-index: 1; display: block; width: 100%; height: 100%; object-fit: cover; }
-.admin-portrait.leader { border-color: #d6ad48; box-shadow: inset 0 0 0 1px #d6ad48; }
-.admin-team-portraits { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 7px; }
-.admin-team-portraits .admin-portrait { width: 34px; height: 34px; flex-basis: 34px; }
-.admin-counter-teams { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-top: 7px; }
+.admin-portrait-wrap.leader .admin-portrait { border-color: #d6ad48; box-shadow: inset 0 0 0 1px #d6ad48; }
+.admin-portrait-name, .admin-portrait-role { display: block; width: 100%; overflow: hidden; color: #c5c9cc; font-size: 8px; line-height: 1.25; text-align: center; text-overflow: ellipsis; white-space: nowrap; }
+.admin-portrait-role { color: #92999f; font: 7px 'DM Mono', monospace; }
+.admin-team-portraits { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 7px 4px; margin-top: 7px; }
+.admin-team-portraits .admin-portrait-wrap { width: 56px; flex-basis: 56px; }
+.admin-team-portraits .admin-portrait { width: 42px; height: 42px; flex-basis: 42px; }
+.admin-counter-teams { display: flex; align-items: flex-start; gap: 8px; flex-wrap: wrap; margin-top: 7px; }
 .admin-counter-teams > div { min-width: 0; }
 .admin-counter-teams > div > small { margin: 0 0 3px; color: #7f8990; font: 7px 'DM Mono', monospace; letter-spacing: .7px; }
 .admin-counter-teams .admin-team-portraits { margin-top: 0; }
-.admin-counter-teams .admin-portrait { width: 28px; height: 28px; flex-basis: 28px; }
-.admin-record-counter { align-items: center; }
-.member-option .admin-portrait { display: grid; flex: 0 0 34px; width: 34px; height: 34px; }
-.member-option .admin-portrait img { width: 100%; height: 100%; }
-
+.admin-counter-teams .admin-team-portraits .admin-portrait-wrap { width: 48px; flex-basis: 48px; }
+.admin-counter-teams .admin-portrait { width: 34px; height: 34px; flex-basis: 34px; }
+.member-option .admin-portrait-wrap { width: 52px; flex: 0 0 52px; }
+.member-option .admin-portrait { width: 38px; height: 38px; flex-basis: 38px; }
+.member-option .admin-portrait-role { display: none; }
+@media (max-width: 600px) {
+  .admin-team-portraits { gap: 7px 2px; }
+  .admin-team-portraits .admin-portrait-wrap { width: 50px; flex-basis: 50px; }
+  .admin-team-portraits .admin-portrait { width: 38px; height: 38px; flex-basis: 38px; }
+}
