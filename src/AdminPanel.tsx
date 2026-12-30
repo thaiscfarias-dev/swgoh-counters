@@ -1,6 +1,6 @@
-import { useMemo, useState } from "react";
+import { useState } from "react";
 import { ArrowLeft, Plus, Pencil, Trash2, Users, Shield, Swords } from "lucide-react";
-import type { Character, Counter, CounterCategory, GameMode, Role, Team } from "./types";
+import type { Character, Counter, GameMode, Role, Team } from "./types";
 
 type Props = {
   characters: Character[];
@@ -64,9 +64,13 @@ export default function AdminPanel({ characters, teams, counters, onSave, onBack
     onSave({ characters, teams, counters: counters.filter(x => x.id !== id) });
     if (editingId === id) resetForms();
   };
-  const characterName = (id: string) => characters.find(x => x.id === id)?.name ?? "Unknown character";
   const teamName = (id: string) => teams.find(x => x.id === id)?.name ?? "Unknown team";
-  const toggleMember = (id: string) => setTeamForm(current => ({ ...current, characterIds: current.characterIds.includes(id) ? current.characterIds.filter(x => x !== id) : [...current.characterIds, id] }));
+  const toggleMember = (id: string) => setTeamForm(current => {
+    if (current.characterIds.includes(id)) return { ...current, characterIds: current.characterIds.filter(x => x !== id) };
+    const limit = current.format === "3v3" ? 3 : 5;
+    if (current.characterIds.length >= limit) return current;
+    return { ...current, characterIds: [...current.characterIds, id] };
+  });
 
   return <main className="admin-shell">
     <header className="admin-header">
@@ -103,7 +107,7 @@ export default function AdminPanel({ characters, teams, counters, onSave, onBack
         {tab === "teams" && <div className="form-fields">
           <label>TEAM NAME<input value={teamForm.name} onChange={e => setTeamForm({...teamForm, name:e.target.value})} placeholder="e.g. Galactic Republic"/></label>
           <label>GAME MODE<select value={teamForm.mode} onChange={e => setTeamForm({...teamForm, mode:e.target.value as GameMode, format:e.target.value === "TW" ? "5v5" : teamForm.format})}><option value="GAC">Grand Arena (GAC)</option><option value="TW">Territory Wars (TW)</option></select></label>
-          {teamForm.mode === "GAC" && <label>FORMAT<select value={teamForm.format} onChange={e => setTeamForm({...teamForm, format:e.target.value as Team["format"]})}><option value="3v3">3v3</option><option value="5v5">5v5</option></select></label>}
+          {teamForm.mode === "GAC" && <label>FORMAT<select value={teamForm.format} onChange={e => setTeamForm({...teamForm, format:e.target.value as Team["format"], characterIds:e.target.value === "3v3" ? teamForm.characterIds.slice(0,3) : teamForm.characterIds})}><option value="3v3">3v3</option><option value="5v5">5v5</option></select></label>}
           <div className="member-picker"><span>CHARACTERS · SELECT IN LEADER-FIRST ORDER</span><p>The first selected character becomes the leader. Select 3 to 5 characters.</p><div>{characters.map(c=><label key={c.id} className="member-option"><input type="checkbox" checked={teamForm.characterIds.includes(c.id)} onChange={()=>toggleMember(c.id)}/>{c.name}</label>)}</div><small>{teamForm.characterIds.length} / {teamForm.format === "3v3" ? "3" : "5"} selected</small></div>
           <button className="save-button" disabled={teamForm.characterIds.length < 3 || teamForm.characterIds.length > 5} onClick={saveTeam}><Plus size={16}/>{editingId ? "SAVE TEAM" : "ADD TEAM"}</button>
         </div>}
