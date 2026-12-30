@@ -8,7 +8,7 @@ export const catalogCharacters: Character[] = [
     "name": "0-0-0",
     "short": "000",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_triplezero"
   },
@@ -17,7 +17,7 @@ export const catalogCharacters: Character[] = [
     "name": "4-LOM",
     "short": "4L",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_4lom"
   },
@@ -26,7 +26,7 @@ export const catalogCharacters: Character[] = [
     "name": "50R-T",
     "short": "5T",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_50rt"
   },
@@ -35,7 +35,7 @@ export const catalogCharacters: Character[] = [
     "name": "Aayla Secura",
     "short": "AS",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_aaylasecura"
   },
@@ -44,7 +44,7 @@ export const catalogCharacters: Character[] = [
     "name": "Admiral Ackbar",
     "short": "AA",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_ackbaradmiral"
   },
@@ -53,7 +53,7 @@ export const catalogCharacters: Character[] = [
     "name": "Admiral Piett",
     "short": "AP",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_piett"
   },
@@ -62,7 +62,7 @@ export const catalogCharacters: Character[] = [
     "name": "Admiral Raddus",
     "short": "AR",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_admiralraddus"
   },
@@ -71,7 +71,7 @@ export const catalogCharacters: Character[] = [
     "name": "Admiral Trench",
     "short": "AT",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_admiraltrench"
   },
@@ -80,7 +80,7 @@ export const catalogCharacters: Character[] = [
     "name": "Ahsoka Tano (Fulcrum)",
     "short": "ATF",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_ahsokaadult"
   },
@@ -89,7 +89,7 @@ export const catalogCharacters: Character[] = [
     "name": "Ahsoka Tano (Snips)",
     "short": "ATS",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_ahsoka"
   },
@@ -98,7 +98,7 @@ export const catalogCharacters: Character[] = [
     "name": "Amilyn Holdo",
     "short": "AH",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_holdo"
   },
@@ -107,7 +107,7 @@ export const catalogCharacters: Character[] = [
     "name": "ARC Trooper",
     "short": "AT",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_trooperclone_arc"
   },
@@ -116,7 +116,7 @@ export const catalogCharacters: Character[] = [
     "name": "Asajj Ventress",
     "short": "AV",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_ventress"
   },
@@ -125,7 +125,7 @@ export const catalogCharacters: Character[] = [
     "name": "Asajj Ventress (Dark Disciple)",
     "short": "AVD",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_asajjdarkdisciple"
   },
@@ -134,7 +134,7 @@ export const catalogCharacters: Character[] = [
     "name": "Aurra Sing",
     "short": "AS",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_aurrasing"
   },
@@ -143,7 +143,7 @@ export const catalogCharacters: Character[] = [
     "name": "B1 Battle Droid",
     "short": "BBD",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_b1"
   },
@@ -152,7 +152,7 @@ export const catalogCharacters: Character[] = [
     "name": "B2 Super Battle Droid",
     "short": "BSB",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_b2"
   },
@@ -161,7 +161,7 @@ export const catalogCharacters: Character[] = [
     "name": "Bastila Shan",
     "short": "BS",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_bastilashan"
   },
@@ -170,7 +170,7 @@ export const catalogCharacters: Character[] = [
     "name": "Bastila Shan (Fallen)",
     "short": "BSF",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_bastilashan_dark"
   },
@@ -179,7 +179,7 @@ export const catalogCharacters: Character[] = [
     "name": "Batcher",
     "short": "BAT",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_batcher"
   },
@@ -188,7 +188,7 @@ export const catalogCharacters: Character[] = [
     "name": "Baylan Skoll",
     "short": "BS",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_baylanskoll"
   },
@@ -197,7 +197,7 @@ export const catalogCharacters: Character[] = [
     "name": "Baze Malbus",
     "short": "BM",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_bazemalbus"
   },
@@ -206,7 +206,7 @@ export const catalogCharacters: Character[] = [
     "name": "BB-8",
     "short": "B8",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_bb8"
   },
@@ -215,7 +215,7 @@ export const catalogCharacters: Character[] = [
     "name": "Biggs Darklighter",
     "short": "BD",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_rebelpilot_biggs"
   },
@@ -224,7 +224,7 @@ export const catalogCharacters: Character[] = [
     "name": "Bistan",
     "short": "BIS",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_bistan"
   },
@@ -233,7 +233,7 @@ export const catalogCharacters: Character[] = [
     "name": "Bo-Katan (Mand'alor)",
     "short": "BKM",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_mandalorbokatan"
   },
@@ -242,7 +242,7 @@ export const catalogCharacters: Character[] = [
     "name": "Bo-Katan Kryze",
     "short": "BKK",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_bokatan"
   },
@@ -251,7 +251,7 @@ export const catalogCharacters: Character[] = [
     "name": "Boba Fett",
     "short": "BF",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_bobafett"
   },
@@ -260,7 +260,7 @@ export const catalogCharacters: Character[] = [
     "name": "Boba Fett, Scion of Jango",
     "short": "BFS",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_bobafettold"
   },
@@ -269,7 +269,7 @@ export const catalogCharacters: Character[] = [
     "name": "Bodhi Rook",
     "short": "BR",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_bodhi"
   },
@@ -278,7 +278,7 @@ export const catalogCharacters: Character[] = [
     "name": "Boss Nass",
     "short": "BN",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_bossnass"
   },
@@ -287,7 +287,7 @@ export const catalogCharacters: Character[] = [
     "name": "Bossk",
     "short": "BOS",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_bossk"
   },
@@ -296,7 +296,7 @@ export const catalogCharacters: Character[] = [
     "name": "Boushh (Leia Organa)",
     "short": "BLO",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_boushh"
   },
@@ -305,7 +305,7 @@ export const catalogCharacters: Character[] = [
     "name": "Brutus",
     "short": "BRU",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_brutus"
   },
@@ -314,7 +314,7 @@ export const catalogCharacters: Character[] = [
     "name": "BT-1",
     "short": "B1",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_bt1"
   },
@@ -323,7 +323,7 @@ export const catalogCharacters: Character[] = [
     "name": "Cad Bane",
     "short": "CB",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_cadbane"
   },
@@ -332,7 +332,7 @@ export const catalogCharacters: Character[] = [
     "name": "Cal Kestis",
     "short": "CK",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_calkestis"
   },
@@ -341,7 +341,7 @@ export const catalogCharacters: Character[] = [
     "name": "Canderous Ordo",
     "short": "CO",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_canderous"
   },
@@ -350,7 +350,7 @@ export const catalogCharacters: Character[] = [
     "name": "Captain Carson Teva",
     "short": "CCT",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_carsonteva"
   },
@@ -359,7 +359,7 @@ export const catalogCharacters: Character[] = [
     "name": "Captain Drogan",
     "short": "CD",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_captaindrogan"
   },
@@ -368,7 +368,7 @@ export const catalogCharacters: Character[] = [
     "name": "Captain Enoch",
     "short": "CE",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_captainenoch"
   },
@@ -377,7 +377,7 @@ export const catalogCharacters: Character[] = [
     "name": "Captain Han Solo",
     "short": "CHS",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_hoth_han"
   },
@@ -386,7 +386,7 @@ export const catalogCharacters: Character[] = [
     "name": "Captain Ithano",
     "short": "CI",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_ithano"
   },
@@ -395,7 +395,7 @@ export const catalogCharacters: Character[] = [
     "name": "Captain Phasma",
     "short": "CP",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_phasma"
   },
@@ -404,7 +404,7 @@ export const catalogCharacters: Character[] = [
     "name": "Captain Rex",
     "short": "CR",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_captainrex"
   },
@@ -413,7 +413,7 @@ export const catalogCharacters: Character[] = [
     "name": "Captain Silvo",
     "short": "CS",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_captainsilvo"
   },
@@ -422,7 +422,7 @@ export const catalogCharacters: Character[] = [
     "name": "Captain Tarpals",
     "short": "CT",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_captaintarpals"
   },
@@ -431,7 +431,7 @@ export const catalogCharacters: Character[] = [
     "name": "Cara Dune",
     "short": "CD",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_caradune"
   },
@@ -440,7 +440,7 @@ export const catalogCharacters: Character[] = [
     "name": "Carth Onasi",
     "short": "CO",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_carth"
   },
@@ -449,7 +449,7 @@ export const catalogCharacters: Character[] = [
     "name": "Cassian Andor",
     "short": "CA",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_cassian"
   },
@@ -458,7 +458,7 @@ export const catalogCharacters: Character[] = [
     "name": "Cassian Andor (Undercover)",
     "short": "CAU",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_cassianundercover"
   },
@@ -467,7 +467,7 @@ export const catalogCharacters: Character[] = [
     "name": "CC-1119 \"Appo\"",
     "short": "C1A",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_appo"
   },
@@ -476,7 +476,7 @@ export const catalogCharacters: Character[] = [
     "name": "CC-2224 \"Cody\"",
     "short": "C2C",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_trooperclone_cody"
   },
@@ -485,7 +485,7 @@ export const catalogCharacters: Character[] = [
     "name": "Cere Junda",
     "short": "CJ",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_cerejunda"
   },
@@ -494,7 +494,7 @@ export const catalogCharacters: Character[] = [
     "name": "Chewbacca",
     "short": "CHE",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_chewbacca_ot"
   },
@@ -503,7 +503,7 @@ export const catalogCharacters: Character[] = [
     "name": "Chief Chirpa",
     "short": "CC",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_ewok_chirpa"
   },
@@ -512,7 +512,7 @@ export const catalogCharacters: Character[] = [
     "name": "Chief Nebit",
     "short": "CN",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_jawa_nebit"
   },
@@ -521,7 +521,7 @@ export const catalogCharacters: Character[] = [
     "name": "Chirrut Îmwe",
     "short": "CM",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_chirrut"
   },
@@ -530,7 +530,7 @@ export const catalogCharacters: Character[] = [
     "name": "Chopper",
     "short": "CHO",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_chopper"
   },
@@ -539,7 +539,7 @@ export const catalogCharacters: Character[] = [
     "name": "Cinta Kaz",
     "short": "CK",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_cinta"
   },
@@ -548,7 +548,7 @@ export const catalogCharacters: Character[] = [
     "name": "Clone Scout Trooper",
     "short": "CST",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_clonetrooperp2forestscout"
   },
@@ -557,7 +557,7 @@ export const catalogCharacters: Character[] = [
     "name": "Clone Sergeant - Phase I",
     "short": "CSP",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_trooperclonegreen"
   },
@@ -566,7 +566,7 @@ export const catalogCharacters: Character[] = [
     "name": "Clone Wars Chewbacca",
     "short": "CWC",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_chewbacca"
   },
@@ -575,7 +575,7 @@ export const catalogCharacters: Character[] = [
     "name": "Cobb Vanth",
     "short": "CV",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_cobbvanth"
   },
@@ -584,7 +584,7 @@ export const catalogCharacters: Character[] = [
     "name": "Colonel Starck",
     "short": "CS",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_colonel_stark"
   },
@@ -593,7 +593,7 @@ export const catalogCharacters: Character[] = [
     "name": "Colonel Ward",
     "short": "CW",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_colonelward"
   },
@@ -602,7 +602,7 @@ export const catalogCharacters: Character[] = [
     "name": "Commander Ahsoka Tano",
     "short": "CAT",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_commanderahsokatano"
   },
@@ -611,7 +611,7 @@ export const catalogCharacters: Character[] = [
     "name": "Commander Luke Skywalker",
     "short": "CLS",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_lukebespin"
   },
@@ -620,7 +620,7 @@ export const catalogCharacters: Character[] = [
     "name": "Coruscant Underworld Police",
     "short": "CUP",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_coruscantpolice"
   },
@@ -629,7 +629,7 @@ export const catalogCharacters: Character[] = [
     "name": "Count Dooku",
     "short": "CD",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_dooku"
   },
@@ -638,7 +638,7 @@ export const catalogCharacters: Character[] = [
     "name": "Crosshair (Scarred)",
     "short": "CS",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_crosshair_scarred"
   },
@@ -647,7 +647,7 @@ export const catalogCharacters: Character[] = [
     "name": "CT-21-0408 \"Echo\"",
     "short": "C20",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_trooperclone_echo"
   },
@@ -656,7 +656,7 @@ export const catalogCharacters: Character[] = [
     "name": "CT-5555 \"Fives\"",
     "short": "C5F",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_trooperclone_fives"
   },
@@ -665,7 +665,7 @@ export const catalogCharacters: Character[] = [
     "name": "CT-7567 \"Rex\"",
     "short": "C7R",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_trooperclone_rex"
   },
@@ -674,7 +674,7 @@ export const catalogCharacters: Character[] = [
     "name": "CX-2",
     "short": "C2",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_operative"
   },
@@ -683,7 +683,7 @@ export const catalogCharacters: Character[] = [
     "name": "Dark Trooper",
     "short": "DT",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_darktrooper"
   },
@@ -692,7 +692,7 @@ export const catalogCharacters: Character[] = [
     "name": "Dark Trooper Moff Gideon",
     "short": "DTM",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_moffgideons3"
   },
@@ -701,7 +701,7 @@ export const catalogCharacters: Character[] = [
     "name": "Darth Bane",
     "short": "DB",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_darthbane"
   },
@@ -710,7 +710,7 @@ export const catalogCharacters: Character[] = [
     "name": "Darth Malak",
     "short": "DM",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_darthmalak"
   },
@@ -719,7 +719,7 @@ export const catalogCharacters: Character[] = [
     "name": "Darth Malgus",
     "short": "DM",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_darthmalgus"
   },
@@ -728,7 +728,7 @@ export const catalogCharacters: Character[] = [
     "name": "Darth Maul",
     "short": "DM",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_maul"
   },
@@ -737,7 +737,7 @@ export const catalogCharacters: Character[] = [
     "name": "Darth Nihilus",
     "short": "DN",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_nihilus"
   },
@@ -746,7 +746,7 @@ export const catalogCharacters: Character[] = [
     "name": "Darth Revan",
     "short": "DR",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_sithrevan"
   },
@@ -755,7 +755,7 @@ export const catalogCharacters: Character[] = [
     "name": "Darth Sidious",
     "short": "DS",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_sidious"
   },
@@ -764,7 +764,7 @@ export const catalogCharacters: Character[] = [
     "name": "Darth Sion",
     "short": "DS",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_sion"
   },
@@ -773,7 +773,7 @@ export const catalogCharacters: Character[] = [
     "name": "Darth Talon",
     "short": "DT",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_darthtalon"
   },
@@ -782,7 +782,7 @@ export const catalogCharacters: Character[] = [
     "name": "Darth Traya",
     "short": "DT",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_traya"
   },
@@ -791,7 +791,7 @@ export const catalogCharacters: Character[] = [
     "name": "Darth Vader (Duel's End)",
     "short": "DVD",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_vaderduelsend"
   },
@@ -800,7 +800,7 @@ export const catalogCharacters: Character[] = [
     "name": "Dash Rendar",
     "short": "DR",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_dashrendar"
   },
@@ -809,7 +809,7 @@ export const catalogCharacters: Character[] = [
     "name": "Dathcha",
     "short": "DAT",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_jawa_dathcha"
   },
@@ -818,7 +818,7 @@ export const catalogCharacters: Character[] = [
     "name": "Death Trooper",
     "short": "DT",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_trooperdeath"
   },
@@ -827,7 +827,7 @@ export const catalogCharacters: Character[] = [
     "name": "Death Trooper (Peridea)",
     "short": "DTP",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_deathtrooperperidea"
   },
@@ -836,7 +836,7 @@ export const catalogCharacters: Character[] = [
     "name": "Dedra Meero",
     "short": "DM",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_dedrameero"
   },
@@ -845,7 +845,7 @@ export const catalogCharacters: Character[] = [
     "name": "Dengar",
     "short": "DEN",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_dengar"
   },
@@ -854,7 +854,7 @@ export const catalogCharacters: Character[] = [
     "name": "Depa Billaba",
     "short": "DB",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_depabillaba"
   },
@@ -863,7 +863,7 @@ export const catalogCharacters: Character[] = [
     "name": "Director Krennic",
     "short": "DK",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_krennic"
   },
@@ -872,7 +872,7 @@ export const catalogCharacters: Character[] = [
     "name": "Disguised Clone Trooper",
     "short": "DCT",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_disguisedclonetrooper"
   },
@@ -881,7 +881,7 @@ export const catalogCharacters: Character[] = [
     "name": "Doctor Aphra",
     "short": "DA",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_doctoraphra"
   },
@@ -890,7 +890,7 @@ export const catalogCharacters: Character[] = [
     "name": "Droideka",
     "short": "DRO",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_droideka"
   },
@@ -899,7 +899,7 @@ export const catalogCharacters: Character[] = [
     "name": "Echo",
     "short": "ECH",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_bb_echo"
   },
@@ -908,7 +908,7 @@ export const catalogCharacters: Character[] = [
     "name": "Eeth Koth",
     "short": "EK",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_eethkoth"
   },
@@ -917,7 +917,7 @@ export const catalogCharacters: Character[] = [
     "name": "Eighth Brother",
     "short": "EB",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_eighthbrother"
   },
@@ -926,7 +926,7 @@ export const catalogCharacters: Character[] = [
     "name": "Embo",
     "short": "EMB",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_embo"
   },
@@ -935,7 +935,7 @@ export const catalogCharacters: Character[] = [
     "name": "Enfys Nest",
     "short": "EN",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_enfys"
   },
@@ -944,7 +944,7 @@ export const catalogCharacters: Character[] = [
     "name": "Ewok Elder",
     "short": "EE",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Healer",
     "factions": [],
     "image": "tex.charui_ewok_chief"
   },
@@ -953,7 +953,7 @@ export const catalogCharacters: Character[] = [
     "name": "Ewok Scout",
     "short": "ES",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_ewok_scout"
   },
@@ -962,7 +962,7 @@ export const catalogCharacters: Character[] = [
     "name": "Ezra Bridger",
     "short": "EB",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_ezra_s3"
   },
@@ -971,7 +971,7 @@ export const catalogCharacters: Character[] = [
     "name": "Ezra Bridger (Exile)",
     "short": "EBE",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_ezraexile"
   },
@@ -980,7 +980,7 @@ export const catalogCharacters: Character[] = [
     "name": "Fennec Shand",
     "short": "FS",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_fennec"
   },
@@ -989,7 +989,7 @@ export const catalogCharacters: Character[] = [
     "name": "Fifth Brother",
     "short": "FB",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_fifthbrother"
   },
@@ -998,7 +998,7 @@ export const catalogCharacters: Character[] = [
     "name": "First Order Executioner",
     "short": "FOE",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_firstorder_executioner"
   },
@@ -1007,7 +1007,7 @@ export const catalogCharacters: Character[] = [
     "name": "First Order Officer",
     "short": "FOO",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_firstorderofficer"
   },
@@ -1016,7 +1016,7 @@ export const catalogCharacters: Character[] = [
     "name": "First Order SF TIE Pilot",
     "short": "FOS",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_firstorder_pilot"
   },
@@ -1025,7 +1025,7 @@ export const catalogCharacters: Character[] = [
     "name": "First Order Stormtrooper",
     "short": "FOS",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_firstordertrooper"
   },
@@ -1034,7 +1034,7 @@ export const catalogCharacters: Character[] = [
     "name": "First Order TIE Pilot",
     "short": "FOT",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_firstordertiepilot"
   },
@@ -1043,7 +1043,7 @@ export const catalogCharacters: Character[] = [
     "name": "Gamorrean Guard",
     "short": "GG",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_gamorreanguard"
   },
@@ -1052,7 +1052,7 @@ export const catalogCharacters: Character[] = [
     "name": "Gar Saxon",
     "short": "GS",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_gar_saxon"
   },
@@ -1061,7 +1061,7 @@ export const catalogCharacters: Character[] = [
     "name": "Garazeb \"Zeb\" Orrelios",
     "short": "GZO",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_zeb_s3"
   },
@@ -1070,7 +1070,7 @@ export const catalogCharacters: Character[] = [
     "name": "General Grievous",
     "short": "GG",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_grievous"
   },
@@ -1079,7 +1079,7 @@ export const catalogCharacters: Character[] = [
     "name": "General Skywalker",
     "short": "GS",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_generalanakin"
   },
@@ -1088,7 +1088,7 @@ export const catalogCharacters: Character[] = [
     "name": "General Syndulla",
     "short": "GS",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_generalsyndulla"
   },
@@ -1097,7 +1097,7 @@ export const catalogCharacters: Character[] = [
     "name": "General Veers",
     "short": "GV",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_veers"
   },
@@ -1106,7 +1106,7 @@ export const catalogCharacters: Character[] = [
     "name": "Geonosian Brood Alpha",
     "short": "GBA",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_geonosian_broodalpha"
   },
@@ -1115,7 +1115,7 @@ export const catalogCharacters: Character[] = [
     "name": "Geonosian Soldier",
     "short": "GS",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_geonosian_soldier"
   },
@@ -1124,7 +1124,7 @@ export const catalogCharacters: Character[] = [
     "name": "Geonosian Spy",
     "short": "GS",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_geonosian_spy"
   },
@@ -1133,7 +1133,7 @@ export const catalogCharacters: Character[] = [
     "name": "Grand Inquisitor",
     "short": "GI",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_grandinquisitor"
   },
@@ -1142,7 +1142,7 @@ export const catalogCharacters: Character[] = [
     "name": "Grand Master Yoda",
     "short": "GMY",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_yodagrandmaster"
   },
@@ -1151,7 +1151,7 @@ export const catalogCharacters: Character[] = [
     "name": "Grand Moff Tarkin",
     "short": "GMT",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_tarkinadmiral"
   },
@@ -1160,7 +1160,7 @@ export const catalogCharacters: Character[] = [
     "name": "Great Mothers",
     "short": "GM",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_greatmothers"
   },
@@ -1169,7 +1169,7 @@ export const catalogCharacters: Character[] = [
     "name": "Greedo",
     "short": "GRE",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_greedo"
   },
@@ -1178,7 +1178,7 @@ export const catalogCharacters: Character[] = [
     "name": "Greef Karga",
     "short": "GK",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_greefkarga"
   },
@@ -1187,7 +1187,7 @@ export const catalogCharacters: Character[] = [
     "name": "Grogu & Anzellans",
     "short": "GA",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Healer",
     "factions": [],
     "image": "tex.charui_groguanz"
   },
@@ -1196,7 +1196,7 @@ export const catalogCharacters: Character[] = [
     "name": "Gungan Boomadier",
     "short": "GB",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_gunganboomadier"
   },
@@ -1205,7 +1205,7 @@ export const catalogCharacters: Character[] = [
     "name": "Gungan Phalanx",
     "short": "GP",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_gunganphalanx"
   },
@@ -1214,7 +1214,7 @@ export const catalogCharacters: Character[] = [
     "name": "Han Solo",
     "short": "HS",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_han"
   },
@@ -1223,7 +1223,7 @@ export const catalogCharacters: Character[] = [
     "name": "Hera Syndulla",
     "short": "HS",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_hera_s3"
   },
@@ -1232,7 +1232,7 @@ export const catalogCharacters: Character[] = [
     "name": "Hermit Yoda",
     "short": "HY",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_yodahermit"
   },
@@ -1241,7 +1241,7 @@ export const catalogCharacters: Character[] = [
     "name": "HK-47",
     "short": "H4",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_hk47"
   },
@@ -1250,7 +1250,7 @@ export const catalogCharacters: Character[] = [
     "name": "Hondo Ohnaka",
     "short": "HO",
     "alignment": "neutral",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_hondoohnaka"
   },
@@ -1259,7 +1259,7 @@ export const catalogCharacters: Character[] = [
     "name": "Hoth Rebel Scout",
     "short": "HRS",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_rebelhothscout"
   },
@@ -1268,7 +1268,7 @@ export const catalogCharacters: Character[] = [
     "name": "Hoth Rebel Soldier",
     "short": "HRS",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_rebelhoth"
   },
@@ -1277,7 +1277,7 @@ export const catalogCharacters: Character[] = [
     "name": "Hunter",
     "short": "HUN",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_bb_hunter"
   },
@@ -1286,7 +1286,7 @@ export const catalogCharacters: Character[] = [
     "name": "Hunter (Mercenary)",
     "short": "HM",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_hunters3"
   },
@@ -1295,7 +1295,7 @@ export const catalogCharacters: Character[] = [
     "name": "Huyang",
     "short": "HUY",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_huyang"
   },
@@ -1304,7 +1304,7 @@ export const catalogCharacters: Character[] = [
     "name": "Iden Versio",
     "short": "IV",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_idenversioempire"
   },
@@ -1313,7 +1313,7 @@ export const catalogCharacters: Character[] = [
     "name": "IG-100 MagnaGuard",
     "short": "I1M",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_magnaguard"
   },
@@ -1322,7 +1322,7 @@ export const catalogCharacters: Character[] = [
     "name": "IG-11",
     "short": "I1",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Healer",
     "factions": [],
     "image": "tex.charui_ig11_nurse"
   },
@@ -1331,7 +1331,7 @@ export const catalogCharacters: Character[] = [
     "name": "IG-12 & Grogu",
     "short": "I1G",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Healer",
     "factions": [],
     "image": "tex.charui_ig12"
   },
@@ -1340,7 +1340,7 @@ export const catalogCharacters: Character[] = [
     "name": "IG-86 Sentinel Droid",
     "short": "I8S",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_ig86"
   },
@@ -1349,7 +1349,7 @@ export const catalogCharacters: Character[] = [
     "name": "IG-88",
     "short": "I8",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_ig88"
   },
@@ -1358,7 +1358,7 @@ export const catalogCharacters: Character[] = [
     "name": "IG-90",
     "short": "I9",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_ig-90"
   },
@@ -1367,7 +1367,7 @@ export const catalogCharacters: Character[] = [
     "name": "Ima-Gun Di",
     "short": "IGD",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_imagundi"
   },
@@ -1376,7 +1376,7 @@ export const catalogCharacters: Character[] = [
     "name": "Imperial Probe Droid",
     "short": "IPD",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_probedroid"
   },
@@ -1385,7 +1385,7 @@ export const catalogCharacters: Character[] = [
     "name": "Imperial Super Commando",
     "short": "ISC",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_imperial_super_commando"
   },
@@ -1394,7 +1394,7 @@ export const catalogCharacters: Character[] = [
     "name": "Inquisitor Barriss",
     "short": "IB",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Healer",
     "factions": [],
     "image": "tex.charui_inquisitorbarriss"
   },
@@ -1417,7 +1417,7 @@ export const catalogCharacters: Character[] = [
     "name": "Jango Fett",
     "short": "JF",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_jangofett"
   },
@@ -1426,7 +1426,7 @@ export const catalogCharacters: Character[] = [
     "name": "Jar Jar Binks",
     "short": "JJB",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_jarjarbinks"
   },
@@ -1435,7 +1435,7 @@ export const catalogCharacters: Character[] = [
     "name": "Jawa",
     "short": "JAW",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_jawa_jawa"
   },
@@ -1444,7 +1444,7 @@ export const catalogCharacters: Character[] = [
     "name": "Jawa Engineer",
     "short": "JE",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Healer",
     "factions": [],
     "image": "tex.charui_jawa_engineer"
   },
@@ -1453,7 +1453,7 @@ export const catalogCharacters: Character[] = [
     "name": "Jawa Scavenger",
     "short": "JS",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_jawa_scavenger"
   },
@@ -1462,7 +1462,7 @@ export const catalogCharacters: Character[] = [
     "name": "Jedi Consular",
     "short": "JC",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Healer",
     "factions": [],
     "image": "tex.charui_jedi_consular_03"
   },
@@ -1471,7 +1471,7 @@ export const catalogCharacters: Character[] = [
     "name": "Jedi Knight Cal Kestis",
     "short": "JKC",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_jediknightcal"
   },
@@ -1480,7 +1480,7 @@ export const catalogCharacters: Character[] = [
     "name": "Jedi Knight Guardian",
     "short": "JKG",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_jedi_guardian_01"
   },
@@ -1489,7 +1489,7 @@ export const catalogCharacters: Character[] = [
     "name": "Jedi Knight Luke Skywalker",
     "short": "JKL",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_luke_jediknight"
   },
@@ -1498,7 +1498,7 @@ export const catalogCharacters: Character[] = [
     "name": "Jedi Knight Revan",
     "short": "JKR",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_jedirevan"
   },
@@ -1520,7 +1520,7 @@ export const catalogCharacters: Character[] = [
     "name": "Jedi Master Luke Skywalker",
     "short": "JML",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "galacticLegend": true,
     "factions": [],
     "image": "tex.charui_luke_jml"
@@ -1530,7 +1530,7 @@ export const catalogCharacters: Character[] = [
     "name": "Jedi Master Mace Windu",
     "short": "JMM",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_jedimastermacewindu"
   },
@@ -1539,7 +1539,7 @@ export const catalogCharacters: Character[] = [
     "name": "Jocasta Nu",
     "short": "JN",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_jocastanu_blaster"
   },
@@ -1548,7 +1548,7 @@ export const catalogCharacters: Character[] = [
     "name": "Jolee Bindo",
     "short": "JB",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Healer",
     "factions": [],
     "image": "tex.charui_joleebindo"
   },
@@ -1557,7 +1557,7 @@ export const catalogCharacters: Character[] = [
     "name": "Juhani",
     "short": "JUH",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_juhani"
   },
@@ -1566,7 +1566,7 @@ export const catalogCharacters: Character[] = [
     "name": "Jyn Erso",
     "short": "JE",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_jyn"
   },
@@ -1575,7 +1575,7 @@ export const catalogCharacters: Character[] = [
     "name": "K-2SO",
     "short": "K2",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_k2so"
   },
@@ -1584,7 +1584,7 @@ export const catalogCharacters: Character[] = [
     "name": "Kanan Jarrus",
     "short": "KJ",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_kanan_s3"
   },
@@ -1593,7 +1593,7 @@ export const catalogCharacters: Character[] = [
     "name": "Kelleran Beq",
     "short": "KB",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_kelleranbeq"
   },
@@ -1602,7 +1602,7 @@ export const catalogCharacters: Character[] = [
     "name": "Ki-Adi-Mundi",
     "short": "KAM",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_kiadimundi"
   },
@@ -1611,7 +1611,7 @@ export const catalogCharacters: Character[] = [
     "name": "Kit Fisto",
     "short": "KF",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_kitfisto"
   },
@@ -1620,7 +1620,7 @@ export const catalogCharacters: Character[] = [
     "name": "Kix",
     "short": "KIX",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Healer",
     "factions": [],
     "image": "tex.charui_kix"
   },
@@ -1629,7 +1629,7 @@ export const catalogCharacters: Character[] = [
     "name": "Kleya Marki",
     "short": "KM",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_kleya"
   },
@@ -1638,7 +1638,7 @@ export const catalogCharacters: Character[] = [
     "name": "Krrsantan",
     "short": "KRR",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_krrsantan"
   },
@@ -1647,7 +1647,7 @@ export const catalogCharacters: Character[] = [
     "name": "Kuiil",
     "short": "KUI",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_kuiil"
   },
@@ -1656,7 +1656,7 @@ export const catalogCharacters: Character[] = [
     "name": "KX Security Droid",
     "short": "KSD",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_kxsecuritydroid"
   },
@@ -1665,7 +1665,7 @@ export const catalogCharacters: Character[] = [
     "name": "Kyle Katarn",
     "short": "KK",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_kylekatarn"
   },
@@ -1674,7 +1674,7 @@ export const catalogCharacters: Character[] = [
     "name": "Kylo Ren",
     "short": "KR",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_kyloren"
   },
@@ -1683,7 +1683,7 @@ export const catalogCharacters: Character[] = [
     "name": "L3-37",
     "short": "L3",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_l337"
   },
@@ -1692,7 +1692,7 @@ export const catalogCharacters: Character[] = [
     "name": "Lando Calrissian",
     "short": "LC",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_landobespin"
   },
@@ -1713,7 +1713,7 @@ export const catalogCharacters: Character[] = [
     "name": "Lobot",
     "short": "LOB",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_lobot"
   },
@@ -1722,7 +1722,7 @@ export const catalogCharacters: Character[] = [
     "name": "Logray",
     "short": "LOG",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_ewok_logray"
   },
@@ -1744,7 +1744,7 @@ export const catalogCharacters: Character[] = [
     "name": "Luke Skywalker (Farmboy)",
     "short": "LSF",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_luke_ep4"
   },
@@ -1753,7 +1753,7 @@ export const catalogCharacters: Character[] = [
     "name": "Luminara Unduli",
     "short": "LU",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Healer",
     "factions": [],
     "image": "tex.charui_luminara"
   },
@@ -1762,7 +1762,7 @@ export const catalogCharacters: Character[] = [
     "name": "Luthen Rael",
     "short": "LR",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_luthenrael"
   },
@@ -1771,7 +1771,7 @@ export const catalogCharacters: Character[] = [
     "name": "Magmatrooper",
     "short": "MAG",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_trooperstorm_magma"
   },
@@ -1780,7 +1780,7 @@ export const catalogCharacters: Character[] = [
     "name": "Major Partagaz",
     "short": "MP",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_majorpartagaz"
   },
@@ -1789,7 +1789,7 @@ export const catalogCharacters: Character[] = [
     "name": "Mara Jade, The Emperor's Hand",
     "short": "MJT",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_marajade"
   },
@@ -1798,7 +1798,7 @@ export const catalogCharacters: Character[] = [
     "name": "Marrok",
     "short": "MAR",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_marrok"
   },
@@ -1807,7 +1807,7 @@ export const catalogCharacters: Character[] = [
     "name": "Master Qui-Gon",
     "short": "MQG",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_masterquigon"
   },
@@ -1816,7 +1816,7 @@ export const catalogCharacters: Character[] = [
     "name": "Maul",
     "short": "MAU",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_maul_cyborg"
   },
@@ -1825,7 +1825,7 @@ export const catalogCharacters: Character[] = [
     "name": "Maul (Hate-Fueled)",
     "short": "MHF",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_maulhatefueled"
   },
@@ -1834,7 +1834,7 @@ export const catalogCharacters: Character[] = [
     "name": "Maz Kanata",
     "short": "MK",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_mazkanata"
   },
@@ -1843,7 +1843,7 @@ export const catalogCharacters: Character[] = [
     "name": "Merrin",
     "short": "MER",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_merrin"
   },
@@ -1852,7 +1852,7 @@ export const catalogCharacters: Character[] = [
     "name": "Mission Vao",
     "short": "MV",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_mission"
   },
@@ -1861,7 +1861,7 @@ export const catalogCharacters: Character[] = [
     "name": "Mob Enforcer",
     "short": "ME",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_mob_enforcer"
   },
@@ -1870,7 +1870,7 @@ export const catalogCharacters: Character[] = [
     "name": "Moff Gideon",
     "short": "MG",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_moffgideon"
   },
@@ -1879,7 +1879,7 @@ export const catalogCharacters: Character[] = [
     "name": "Mon Mothma",
     "short": "MM",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_monmothma"
   },
@@ -1888,7 +1888,7 @@ export const catalogCharacters: Character[] = [
     "name": "Morgan Elsbeth",
     "short": "ME",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_morganelsbeth"
   },
@@ -1897,7 +1897,7 @@ export const catalogCharacters: Character[] = [
     "name": "Mother Talzin",
     "short": "MT",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_nightsisters_talzin"
   },
@@ -1906,7 +1906,7 @@ export const catalogCharacters: Character[] = [
     "name": "Night Trooper",
     "short": "NT",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_nighttrooper_a"
   },
@@ -1915,7 +1915,7 @@ export const catalogCharacters: Character[] = [
     "name": "Nightsister Acolyte",
     "short": "NA",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_nightsister_acolyte"
   },
@@ -1924,7 +1924,7 @@ export const catalogCharacters: Character[] = [
     "name": "Nightsister Initiate",
     "short": "NI",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_nightsister_initiate"
   },
@@ -1933,7 +1933,7 @@ export const catalogCharacters: Character[] = [
     "name": "Nightsister Spirit",
     "short": "NS",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_nightsisters_wraith"
   },
@@ -1942,7 +1942,7 @@ export const catalogCharacters: Character[] = [
     "name": "Nightsister Zombie",
     "short": "NZ",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_nightsisters_zombie"
   },
@@ -1951,7 +1951,7 @@ export const catalogCharacters: Character[] = [
     "name": "Ninth Sister",
     "short": "NS",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_ninthsister"
   },
@@ -1960,7 +1960,7 @@ export const catalogCharacters: Character[] = [
     "name": "Nute Gunray",
     "short": "NG",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_nutegunray"
   },
@@ -1969,7 +1969,7 @@ export const catalogCharacters: Character[] = [
     "name": "Obi-Wan Kenobi (Old Ben)",
     "short": "OWK",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_obiwanep4"
   },
@@ -1978,7 +1978,7 @@ export const catalogCharacters: Character[] = [
     "name": "Old Daka",
     "short": "OD",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Healer",
     "factions": [],
     "image": "tex.charui_daka"
   },
@@ -1987,7 +1987,7 @@ export const catalogCharacters: Character[] = [
     "name": "Omega",
     "short": "OME",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_badbatchomega"
   },
@@ -1996,7 +1996,7 @@ export const catalogCharacters: Character[] = [
     "name": "Omega (Fugitive)",
     "short": "OF",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_omegas3"
   },
@@ -2005,7 +2005,7 @@ export const catalogCharacters: Character[] = [
     "name": "Padawan Obi-Wan",
     "short": "POW",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_padawanobiwan"
   },
@@ -2014,7 +2014,7 @@ export const catalogCharacters: Character[] = [
     "name": "Padawan Sabine Wren",
     "short": "PSW",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_padawansabine"
   },
@@ -2023,7 +2023,7 @@ export const catalogCharacters: Character[] = [
     "name": "Pao",
     "short": "PAO",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_pao"
   },
@@ -2032,7 +2032,7 @@ export const catalogCharacters: Character[] = [
     "name": "Paploo",
     "short": "PAP",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_ewok_paploo"
   },
@@ -2041,7 +2041,7 @@ export const catalogCharacters: Character[] = [
     "name": "Paz Vizsla",
     "short": "PV",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_pazvizsla"
   },
@@ -2064,7 +2064,7 @@ export const catalogCharacters: Character[] = [
     "name": "Plo Koon",
     "short": "PK",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_plokoon"
   },
@@ -2073,7 +2073,7 @@ export const catalogCharacters: Character[] = [
     "name": "Poe Dameron",
     "short": "PD",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_poe"
   },
@@ -2082,7 +2082,7 @@ export const catalogCharacters: Character[] = [
     "name": "Poggle the Lesser",
     "short": "PTL",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_geonosian_poggle"
   },
@@ -2091,7 +2091,7 @@ export const catalogCharacters: Character[] = [
     "name": "Princess Kneesaa",
     "short": "PK",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_princesskneesaa"
   },
@@ -2100,7 +2100,7 @@ export const catalogCharacters: Character[] = [
     "name": "Princess Leia",
     "short": "PL",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_leia_princess"
   },
@@ -2109,7 +2109,7 @@ export const catalogCharacters: Character[] = [
     "name": "Qi'ra",
     "short": "QR",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_qira"
   },
@@ -2118,7 +2118,7 @@ export const catalogCharacters: Character[] = [
     "name": "Queen Amidala",
     "short": "QA",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_queenamidala"
   },
@@ -2127,7 +2127,7 @@ export const catalogCharacters: Character[] = [
     "name": "Qui-Gon Jinn",
     "short": "QGJ",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_quigon"
   },
@@ -2136,7 +2136,7 @@ export const catalogCharacters: Character[] = [
     "name": "Quiggold",
     "short": "QUI",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_quiggold"
   },
@@ -2145,7 +2145,7 @@ export const catalogCharacters: Character[] = [
     "name": "R2-D2",
     "short": "RD",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_astromech_r2d2"
   },
@@ -2154,7 +2154,7 @@ export const catalogCharacters: Character[] = [
     "name": "R5-D4",
     "short": "RD",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_r5d4"
   },
@@ -2163,7 +2163,7 @@ export const catalogCharacters: Character[] = [
     "name": "Range Trooper",
     "short": "RT",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_trooperranger"
   },
@@ -2172,7 +2172,7 @@ export const catalogCharacters: Character[] = [
     "name": "RC-1262 \"Scorch\"",
     "short": "R1S",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_scorch"
   },
@@ -2181,7 +2181,7 @@ export const catalogCharacters: Character[] = [
     "name": "Rebel Officer Leia Organa",
     "short": "ROL",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_leiahoth"
   },
@@ -2190,7 +2190,7 @@ export const catalogCharacters: Character[] = [
     "name": "Resistance Hero Finn",
     "short": "RHF",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_finn"
   },
@@ -2199,7 +2199,7 @@ export const catalogCharacters: Character[] = [
     "name": "Resistance Hero Poe",
     "short": "RHP",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_poe_tros"
   },
@@ -2208,7 +2208,7 @@ export const catalogCharacters: Character[] = [
     "name": "Resistance Pilot",
     "short": "RP",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_resistancepilot"
   },
@@ -2217,7 +2217,7 @@ export const catalogCharacters: Character[] = [
     "name": "Resistance Trooper",
     "short": "RT",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_resistancetrooper"
   },
@@ -2226,7 +2226,7 @@ export const catalogCharacters: Character[] = [
     "name": "Rey (Dark Side Vision)",
     "short": "RDS",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_darkrey"
   },
@@ -2235,7 +2235,7 @@ export const catalogCharacters: Character[] = [
     "name": "Rey (Jedi Training)",
     "short": "RJT",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_rey_tlj"
   },
@@ -2244,7 +2244,7 @@ export const catalogCharacters: Character[] = [
     "name": "Rey (Scavenger)",
     "short": "RS",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_reyjakku"
   },
@@ -2253,7 +2253,7 @@ export const catalogCharacters: Character[] = [
     "name": "Rose Tico",
     "short": "RT",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_rose"
   },
@@ -2262,7 +2262,7 @@ export const catalogCharacters: Character[] = [
     "name": "Rotta the Hutt",
     "short": "RTH",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_rotta"
   },
@@ -2271,7 +2271,7 @@ export const catalogCharacters: Character[] = [
     "name": "Royal Guard",
     "short": "RG",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_royalguard"
   },
@@ -2280,7 +2280,7 @@ export const catalogCharacters: Character[] = [
     "name": "Sabine Wren",
     "short": "SW",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_sabine_s3"
   },
@@ -2289,7 +2289,7 @@ export const catalogCharacters: Character[] = [
     "name": "Sana Starros",
     "short": "SS",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_sanastarros"
   },
@@ -2298,7 +2298,7 @@ export const catalogCharacters: Character[] = [
     "name": "Satele Shan",
     "short": "SS",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_sateleshan"
   },
@@ -2307,7 +2307,7 @@ export const catalogCharacters: Character[] = [
     "name": "Savage Opress",
     "short": "SO",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_savageopress"
   },
@@ -2316,7 +2316,7 @@ export const catalogCharacters: Character[] = [
     "name": "Saw Gerrera",
     "short": "SG",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_sawgerrera"
   },
@@ -2325,7 +2325,7 @@ export const catalogCharacters: Character[] = [
     "name": "Scarif Rebel Pathfinder",
     "short": "SRP",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_rebel_scarif"
   },
@@ -2334,7 +2334,7 @@ export const catalogCharacters: Character[] = [
     "name": "Scout Trooper",
     "short": "ST",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_trooperscout"
   },
@@ -2343,7 +2343,7 @@ export const catalogCharacters: Character[] = [
     "name": "Second Sister",
     "short": "SS",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_secondsister"
   },
@@ -2352,7 +2352,7 @@ export const catalogCharacters: Character[] = [
     "name": "Seventh Sister",
     "short": "SS",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Healer",
     "factions": [],
     "image": "tex.charui_seventhsister"
   },
@@ -2361,7 +2361,7 @@ export const catalogCharacters: Character[] = [
     "name": "Shaak Ti",
     "short": "ST",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_shaakti"
   },
@@ -2370,7 +2370,7 @@ export const catalogCharacters: Character[] = [
     "name": "Shin Hati",
     "short": "SH",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_shinhati"
   },
@@ -2379,7 +2379,7 @@ export const catalogCharacters: Character[] = [
     "name": "Shoretrooper",
     "short": "SHO",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_troopershore"
   },
@@ -2388,7 +2388,7 @@ export const catalogCharacters: Character[] = [
     "name": "Sith Assassin",
     "short": "SA",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_sithassassin"
   },
@@ -2397,7 +2397,7 @@ export const catalogCharacters: Character[] = [
     "name": "Sith Empire Trooper",
     "short": "SET",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_sithtrooper"
   },
@@ -2418,7 +2418,7 @@ export const catalogCharacters: Character[] = [
     "name": "Sith Marauder",
     "short": "SM",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_sithmarauder"
   },
@@ -2427,7 +2427,7 @@ export const catalogCharacters: Character[] = [
     "name": "Sith Trooper",
     "short": "ST",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_firstorder_sithtrooper"
   },
@@ -2436,7 +2436,7 @@ export const catalogCharacters: Character[] = [
     "name": "Skiff Guard (Lando Calrissian)",
     "short": "SGL",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_undercoverlando"
   },
@@ -2445,7 +2445,7 @@ export const catalogCharacters: Character[] = [
     "name": "SM-33",
     "short": "S3",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_sm33"
   },
@@ -2454,7 +2454,7 @@ export const catalogCharacters: Character[] = [
     "name": "Snowtrooper",
     "short": "SNO",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_troopersnow"
   },
@@ -2463,7 +2463,7 @@ export const catalogCharacters: Character[] = [
     "name": "Snowtrooper Commander",
     "short": "SC",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_remnantsnowcommander"
   },
@@ -2472,7 +2472,7 @@ export const catalogCharacters: Character[] = [
     "name": "STAP",
     "short": "STA",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_stap"
   },
@@ -2481,7 +2481,7 @@ export const catalogCharacters: Character[] = [
     "name": "Starkiller",
     "short": "STA",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_starkiller"
   },
@@ -2490,7 +2490,7 @@ export const catalogCharacters: Character[] = [
     "name": "Stormtrooper",
     "short": "STO",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_trooperstorm"
   },
@@ -2499,7 +2499,7 @@ export const catalogCharacters: Character[] = [
     "name": "Stormtrooper Han",
     "short": "SH",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_trooperstorm_han"
   },
@@ -2508,7 +2508,7 @@ export const catalogCharacters: Character[] = [
     "name": "Stormtrooper Luke",
     "short": "SL",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_stormtrooperluke"
   },
@@ -2517,7 +2517,7 @@ export const catalogCharacters: Character[] = [
     "name": "Sun Fac",
     "short": "SF",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_geonosian_sunfac"
   },
@@ -2539,7 +2539,7 @@ export const catalogCharacters: Character[] = [
     "name": "T3-M4",
     "short": "TM",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_t3m4"
   },
@@ -2548,7 +2548,7 @@ export const catalogCharacters: Character[] = [
     "name": "Talia",
     "short": "TAL",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Healer",
     "factions": [],
     "image": "tex.charui_nightsister_talia"
   },
@@ -2557,7 +2557,7 @@ export const catalogCharacters: Character[] = [
     "name": "Tarfful",
     "short": "TAR",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_tarfful"
   },
@@ -2566,7 +2566,7 @@ export const catalogCharacters: Character[] = [
     "name": "Taron Malicos",
     "short": "TM",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_taronmalicos"
   },
@@ -2575,7 +2575,7 @@ export const catalogCharacters: Character[] = [
     "name": "Tech",
     "short": "TEC",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_bb_tech"
   },
@@ -2584,7 +2584,7 @@ export const catalogCharacters: Character[] = [
     "name": "Teebo",
     "short": "TEE",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_ewok_teebo"
   },
@@ -2593,7 +2593,7 @@ export const catalogCharacters: Character[] = [
     "name": "Temple Guard",
     "short": "TG",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_vanguardtempleguard"
   },
@@ -2602,7 +2602,7 @@ export const catalogCharacters: Character[] = [
     "name": "The Armorer",
     "short": "TA",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_armorer"
   },
@@ -2611,7 +2611,7 @@ export const catalogCharacters: Character[] = [
     "name": "The Mandalorian",
     "short": "TM",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_mandalorian"
   },
@@ -2620,7 +2620,7 @@ export const catalogCharacters: Character[] = [
     "name": "The Mandalorian (Beskar Armor)",
     "short": "TMB",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_mandobeskar"
   },
@@ -2629,7 +2629,7 @@ export const catalogCharacters: Character[] = [
     "name": "The Stranger",
     "short": "TS",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_stranger"
   },
@@ -2638,7 +2638,7 @@ export const catalogCharacters: Character[] = [
     "name": "Third Sister",
     "short": "TS",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_thirdsister"
   },
@@ -2647,7 +2647,7 @@ export const catalogCharacters: Character[] = [
     "name": "Threepio & Chewie",
     "short": "TC",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_chewbacca_c3po"
   },
@@ -2656,7 +2656,7 @@ export const catalogCharacters: Character[] = [
     "name": "TIE Fighter Pilot",
     "short": "TFP",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_tiepilot"
   },
@@ -2665,7 +2665,7 @@ export const catalogCharacters: Character[] = [
     "name": "Tusken Chieftain",
     "short": "TC",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_tuskenchieftain"
   },
@@ -2674,7 +2674,7 @@ export const catalogCharacters: Character[] = [
     "name": "Tusken Raider",
     "short": "TR",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_tuskenraider"
   },
@@ -2683,7 +2683,7 @@ export const catalogCharacters: Character[] = [
     "name": "Tusken Shaman",
     "short": "TS",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Healer",
     "factions": [],
     "image": "tex.charui_tuskenshaman"
   },
@@ -2692,7 +2692,7 @@ export const catalogCharacters: Character[] = [
     "name": "Tusken Warrior",
     "short": "TW",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_tuskenhuntress"
   },
@@ -2701,7 +2701,7 @@ export const catalogCharacters: Character[] = [
     "name": "Ugnaught",
     "short": "UGN",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_ugnaught"
   },
@@ -2710,7 +2710,7 @@ export const catalogCharacters: Character[] = [
     "name": "URoRRuR'R'R",
     "short": "URR",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_urorrurrr"
   },
@@ -2719,7 +2719,7 @@ export const catalogCharacters: Character[] = [
     "name": "Vandor Chewbacca",
     "short": "VC",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_chewbacca_vandor"
   },
@@ -2728,7 +2728,7 @@ export const catalogCharacters: Character[] = [
     "name": "Vane",
     "short": "VAN",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_vane"
   },
@@ -2737,7 +2737,7 @@ export const catalogCharacters: Character[] = [
     "name": "Vel Sartha",
     "short": "VS",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_vel"
   },
@@ -2746,7 +2746,7 @@ export const catalogCharacters: Character[] = [
     "name": "Veteran Smuggler Chewbacca",
     "short": "VSC",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_tfa_chewbacca"
   },
@@ -2755,7 +2755,7 @@ export const catalogCharacters: Character[] = [
     "name": "Veteran Smuggler Han Solo",
     "short": "VSH",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_tfa_han"
   },
@@ -2764,7 +2764,7 @@ export const catalogCharacters: Character[] = [
     "name": "Visas Marr",
     "short": "VM",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Healer",
     "factions": [],
     "image": "tex.charui_visas"
   },
@@ -2773,7 +2773,7 @@ export const catalogCharacters: Character[] = [
     "name": "Wampa",
     "short": "WAM",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_wampa"
   },
@@ -2782,7 +2782,7 @@ export const catalogCharacters: Character[] = [
     "name": "Wat Tambor",
     "short": "WT",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_wattambor"
   },
@@ -2791,7 +2791,7 @@ export const catalogCharacters: Character[] = [
     "name": "Wedge Antilles",
     "short": "WA",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_rebelpilot_wedge"
   },
@@ -2800,7 +2800,7 @@ export const catalogCharacters: Character[] = [
     "name": "Wicket",
     "short": "WIC",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_ewok_wicket"
   },
@@ -2809,7 +2809,7 @@ export const catalogCharacters: Character[] = [
     "name": "Wrecker",
     "short": "WRE",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_bb_wrecker"
   },
@@ -2818,7 +2818,7 @@ export const catalogCharacters: Character[] = [
     "name": "Wrecker (Mercenary)",
     "short": "WM",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_wreckers3"
   },
@@ -2827,7 +2827,7 @@ export const catalogCharacters: Character[] = [
     "name": "Yoda & Chewie",
     "short": "YC",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_yodachewbacca"
   },
@@ -2836,7 +2836,7 @@ export const catalogCharacters: Character[] = [
     "name": "Young Han Solo",
     "short": "YHS",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_han_young"
   },
@@ -2845,7 +2845,7 @@ export const catalogCharacters: Character[] = [
     "name": "Young Lando Calrissian",
     "short": "YLC",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_younglando"
   },
@@ -2854,7 +2854,7 @@ export const catalogCharacters: Character[] = [
     "name": "Zaalbar",
     "short": "ZAA",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_zaalbar"
   },
@@ -2863,7 +2863,7 @@ export const catalogCharacters: Character[] = [
     "name": "Zam Wesell",
     "short": "ZW",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Attacker",
     "factions": [],
     "image": "tex.charui_zamwesell"
   },
@@ -2872,7 +2872,7 @@ export const catalogCharacters: Character[] = [
     "name": "Zeb Orrelios (New Republic Pilot)",
     "short": "ZON",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_rangerzeb"
   },
@@ -2881,7 +2881,7 @@ export const catalogCharacters: Character[] = [
     "name": "Zorii Bliss",
     "short": "ZB",
     "alignment": "light",
-    "role": "Unclassified",
+    "role": "Support",
     "factions": [],
     "image": "tex.charui_zoriibliss"
   },
@@ -2890,7 +2890,7 @@ export const catalogCharacters: Character[] = [
     "name": "Zuckuss",
     "short": "ZUC",
     "alignment": "dark",
-    "role": "Unclassified",
+    "role": "Tank",
     "factions": [],
     "image": "tex.charui_zuckuss"
   },
