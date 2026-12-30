@@ -276,3 +276,10 @@ footer b { color: var(--red); }
   .admin-team-portraits .admin-portrait-wrap { width: 50px; flex-basis: 50px; }
   .admin-team-portraits .admin-portrait { width: 38px; height: 38px; flex-basis: 38px; }
 }
+
+
+/* Admin portraits reuse the public unit-intel tooltip. */
+.admin-portrait-wrap.character-tooltip-anchor { position: relative; cursor: help; outline: none; }
+.admin-portrait-wrap.character-tooltip-anchor:focus-visible .character-tooltip { opacity: 1; visibility: visible; transform: translate(-50%, 0); }
+.admin-portrait-wrap .character-tooltip { z-index: 30; }
+.admin-portrait-wrap.tooltip-leader .character-tooltip { border-left-color: #d6ad48; }
