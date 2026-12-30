@@ -1,22 +1,22 @@
 import type { Character, Counter, Team } from "./types";
 
 export const characters: Character[] = [
-  { id: "padme", name: "Padmé Amidala", short: "PA", alignment: "light", role: "Support" },
-  { id: "anakin", name: "Jedi Knight Anakin", short: "JA", alignment: "light", role: "Attacker" },
-  { id: "ahsoka", name: "Ahsoka Tano", short: "AT", alignment: "light", role: "Attacker" },
-  { id: "kenobi", name: "General Kenobi", short: "GK", alignment: "light", role: "Tank" },
-  { id: "c3po", name: "C-3PO", short: "3P", alignment: "light", role: "Support" },
-  { id: "barriss", name: "Barriss Offee", short: "BO", alignment: "light", role: "Healer" },
-  { id: "mace", name: "Mace Windu", short: "MW", alignment: "light", role: "Tank" },
-  { id: "rey", name: "Rey", short: "REY", alignment: "light", role: "Attacker", galacticLegend: true },
-  { id: "ben", name: "Ben Solo", short: "BS", alignment: "light", role: "Attacker" },
-  { id: "finn", name: "Finn", short: "FIN", alignment: "light", role: "Tank" },
-  { id: "vader", name: "Darth Vader", short: "DV", alignment: "dark", role: "Attacker" },
-  { id: "palp", name: "Emperor Palpatine", short: "EP", alignment: "dark", role: "Support" },
-  { id: "mara", name: "Mara Jade", short: "MJ", alignment: "dark", role: "Support" },
-  { id: "thrawn", name: "Grand Admiral Thrawn", short: "GAT", alignment: "dark", role: "Support" },
-  { id: "kru", name: "Kylo Ren (Unmasked)", short: "KRU", alignment: "dark", role: "Tank" },
-  { id: "hux", name: "General Hux", short: "HUX", alignment: "dark", role: "Support" },
+  { id: "padme", name: "Padmé Amidala", short: "PA", alignment: "light", role: "Support", factions: ["Galactic Republic"] },
+  { id: "anakin", name: "Jedi Knight Anakin", short: "JA", alignment: "light", role: "Attacker", factions: ["Jedi","Galactic Republic"] },
+  { id: "ahsoka", name: "Ahsoka Tano", short: "AT", alignment: "light", role: "Attacker", factions: ["Jedi","Galactic Republic"] },
+  { id: "kenobi", name: "General Kenobi", short: "GK", alignment: "light", role: "Tank", factions: ["Jedi","Galactic Republic"] },
+  { id: "c3po", name: "C-3PO", short: "3P", alignment: "light", role: "Support", factions: ["Galactic Republic"] },
+  { id: "barriss", name: "Barriss Offee", short: "BO", alignment: "light", role: "Healer", factions: ["Jedi","Galactic Republic"] },
+  { id: "mace", name: "Mace Windu", short: "MW", alignment: "light", role: "Tank", factions: ["Jedi","Galactic Republic"] },
+  { id: "rey", name: "Rey", short: "REY", alignment: "light", role: "Attacker", galacticLegend: true, factions: ["Resistance"] },
+  { id: "ben", name: "Ben Solo", short: "BS", alignment: "light", role: "Attacker", factions: ["Resistance"] },
+  { id: "finn", name: "Finn", short: "FIN", alignment: "light", role: "Tank", factions: ["Resistance"] },
+  { id: "vader", name: "Darth Vader", short: "DV", alignment: "dark", role: "Attacker", factions: ["Empire","Sith"] },
+  { id: "palp", name: "Emperor Palpatine", short: "EP", alignment: "dark", role: "Support", factions: ["Empire","Sith"] },
+  { id: "mara", name: "Mara Jade", short: "MJ", alignment: "dark", role: "Support", factions: ["Empire"] },
+  { id: "thrawn", name: "Grand Admiral Thrawn", short: "GAT", alignment: "dark", role: "Support", factions: ["Empire"] },
+  { id: "kru", name: "Kylo Ren (Unmasked)", short: "KRU", alignment: "dark", role: "Tank", factions: ["First Order"] },
+  { id: "hux", name: "General Hux", short: "HUX", alignment: "dark", role: "Support", factions: ["First Order"] },
 ];
 
 export const teams: Team[] = [
