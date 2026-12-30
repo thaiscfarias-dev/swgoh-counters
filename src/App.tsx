@@ -22,9 +22,10 @@ function getTeamCharacters(team: Team, characters: Character[]): Character[] {
 
 function Portrait({ character, leader = false }: { character: Character; leader?: boolean }) {
   const border = character.galacticLegend ? "legend" : character.alignment;
+  const image = character.image || catalogCharacters.find(item => normalizeSearch(item.name) === normalizeSearch(character.name))?.image;
   return <CharacterTooltip character={character} leader={leader}>
     <div className={`portrait ${border} ${leader ? "leader" : ""}`}>
-      {(() => { const image = character.image || catalogCharacters.find(item => normalizeSearch(item.name) === normalizeSearch(character.name))?.image; return image ? <img src={image} alt="" loading="lazy" /> : <span>{character.short}</span>; })()}
+      {image ? <img src={image} alt="" loading="lazy" /> : <span>{character.short}</span>}
     </div>
     {leader && <span className="leader-tag">L</span>}
     <span className="portrait-name">{character.name}</span>
