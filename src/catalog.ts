@@ -13,7 +13,7 @@ export const catalogCharacters: Character[] = [
       "Droid",
       "Scoundrel"
     ],
-    "image": "tex.charui_triplezero"
+    "image": "/images/icons/65px-Unit-Character-0-0-0-portrait.png"
   },
   {
     "id": "swgoh-4lom",
@@ -27,7 +27,7 @@ export const catalogCharacters: Character[] = [
       "Scoundrel",
       "Droid Destruction Raid"
     ],
-    "image": "tex.charui_4lom"
+    "image": ""
   },
   {
     "id": "swgoh-50rt",
@@ -39,7 +39,7 @@ export const catalogCharacters: Character[] = [
       "Droid",
       "Old Republic"
     ],
-    "image": "tex.charui_50rt"
+    "image": "/images/icons/65px-Unit-Character-50R-T-portrait.png"
   },
   {
     "id": "swgoh-aaylasecura",
@@ -52,7 +52,7 @@ export const catalogCharacters: Character[] = [
       "Jedi",
       "Jedi Vanguard"
     ],
-    "image": "tex.charui_aaylasecura"
+    "image": "/images/icons/65px-Unit-Character-Aayla_Secura-portrait.png"
   },
   {
     "id": "swgoh-admiralackbar",
@@ -63,7 +63,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Rebel"
     ],
-    "image": "tex.charui_ackbaradmiral"
+    "image": "/images/icons/65px-Unit-Character-Admiral_Ackbar-portrait.png"
   },
   {
     "id": "swgoh-admiralpiett",
@@ -75,7 +75,7 @@ export const catalogCharacters: Character[] = [
       "Empire",
       "Imperial Trooper"
     ],
-    "image": "tex.charui_piett"
+    "image": "/images/icons/65px-Unit-Character-Admiral_Piett-portrait.png"
   },
   {
     "id": "swgoh-admiralraddus",
@@ -87,7 +87,7 @@ export const catalogCharacters: Character[] = [
       "Rebel",
       "Rogue One"
     ],
-    "image": "tex.charui_admiralraddus"
+    "image": "/images/icons/65px-Unit-Character-Admiral_Raddus-portrait.png"
   },
   {
     "id": "swgoh-trench",
@@ -98,7 +98,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Separatist"
     ],
-    "image": "tex.charui_admiraltrench"
+    "image": "/images/icons/65px-Unit-Character-Admiral_Trench-portrait.png"
   },
   {
     "id": "swgoh-fulcrumahsoka",
@@ -111,7 +111,7 @@ export const catalogCharacters: Character[] = [
       "Spectre",
       "Unaligned Force User"
     ],
-    "image": "tex.charui_ahsokaadult"
+    "image": "/images/icons/65px-Unit-Character-Ahsoka_Tano_(Fulcrum)-portrait.png"
   },
   {
     "id": "swgoh-ahsokatano",
@@ -124,7 +124,7 @@ export const catalogCharacters: Character[] = [
       "Galactic Republic",
       "Jedi"
     ],
-    "image": "tex.charui_ahsoka"
+    "image": "/images/icons/65px-Unit-Character-Ahsoka_Tano_(Snips)-portrait.png"
   },
   {
     "id": "swgoh-amilynholdo",
@@ -135,7 +135,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Resistance"
     ],
-    "image": "tex.charui_holdo"
+    "image": "/images/icons/65px-Unit-Character-Amilyn_Holdo-portrait.png"
   },
   {
     "id": "swgoh-arctrooper501st",
@@ -148,7 +148,7 @@ export const catalogCharacters: Character[] = [
       "Clone Trooper",
       "Galactic Republic"
     ],
-    "image": "tex.charui_trooperclone_arc"
+    "image": "/images/icons/65px-Unit-Character-ARC_Trooper-portrait.png"
   },
   {
     "id": "swgoh-asajventress",
@@ -161,7 +161,7 @@ export const catalogCharacters: Character[] = [
       "Separatist",
       "Unaligned Force User"
     ],
-    "image": "tex.charui_ventress"
+    "image": "/images/icons/65px-Unit-Character-Asajj_Ventress-portrait.png"
   },
   {
     "id": "swgoh-asajjdarkdisciple",
@@ -175,7 +175,7 @@ export const catalogCharacters: Character[] = [
       "Unaligned Force User",
       "Droid Destruction Raid"
     ],
-    "image": "tex.charui_asajjdarkdisciple"
+    "image": ""
   },
   {
     "id": "swgoh-aurra_sing",
@@ -188,7 +188,7 @@ export const catalogCharacters: Character[] = [
       "Mercenary",
       "Scoundrel"
     ],
-    "image": "tex.charui_aurrasing"
+    "image": "/images/icons/65px-Unit-Character-Aurra_Sing-portrait.png"
   },
   {
     "id": "swgoh-b1battledroidv2",
@@ -200,7 +200,7 @@ export const catalogCharacters: Character[] = [
       "Droid",
       "Separatist"
     ],
-    "image": "tex.charui_b1"
+    "image": "/images/icons/65px-Unit-Character-B1_Battle_Droid-portrait.png"
   },
   {
     "id": "swgoh-b2superbattledroid",
@@ -212,7 +212,7 @@ export const catalogCharacters: Character[] = [
       "Droid",
       "Separatist"
     ],
-    "image": "tex.charui_b2"
+    "image": "/images/icons/65px-Unit-Character-B2_Super_Battle_Droid-portrait.png"
   },
   {
     "id": "swgoh-bastilashan",
@@ -224,7 +224,7 @@ export const catalogCharacters: Character[] = [
       "Jedi",
       "Old Republic"
     ],
-    "image": "tex.charui_bastilashan"
+    "image": "/images/icons/65px-Unit-Character-Bastila_Shan-portrait.png"
   },
   {
     "id": "swgoh-bastilashandark",
@@ -236,7 +236,7 @@ export const catalogCharacters: Character[] = [
       "Sith",
       "Sith Empire"
     ],
-    "image": "tex.charui_bastilashan_dark"
+    "image": "/images/icons/65px-Unit-Character-Bastila_Shan_(Fallen)-portrait.png"
   },
   {
     "id": "swgoh-batchers3",
@@ -247,7 +247,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Bad Batch"
     ],
-    "image": "tex.charui_batcher"
+    "image": ""
   },
   {
     "id": "swgoh-baylanskoll",
@@ -259,7 +259,7 @@ export const catalogCharacters: Character[] = [
       "Mercenary",
       "Unaligned Force User"
     ],
-    "image": "tex.charui_baylanskoll"
+    "image": ""
   },
   {
     "id": "swgoh-bazemalbus",
@@ -272,7 +272,7 @@ export const catalogCharacters: Character[] = [
       "Rebel Fighter",
       "Rogue One"
     ],
-    "image": "tex.charui_bazemalbus"
+    "image": "/images/icons/65px-Unit-Character-Baze_Malbus-portrait.png"
   },
   {
     "id": "swgoh-bb8",
@@ -284,7 +284,7 @@ export const catalogCharacters: Character[] = [
       "Droid",
       "Resistance"
     ],
-    "image": "tex.charui_bb8"
+    "image": "/images/icons/65px-Unit-Character-BB-8-portrait.png"
   },
   {
     "id": "swgoh-biggsdarklighter",
@@ -296,7 +296,7 @@ export const catalogCharacters: Character[] = [
       "Rebel",
       "Rebel Fighter"
     ],
-    "image": "tex.charui_rebelpilot_biggs"
+    "image": "/images/icons/65px-Unit-Character-Biggs_Darklighter-portrait.png"
   },
   {
     "id": "swgoh-bistan",
@@ -309,7 +309,7 @@ export const catalogCharacters: Character[] = [
       "Rebel Fighter",
       "Rogue One"
     ],
-    "image": "tex.charui_bistan"
+    "image": "/images/icons/65px-Unit-Character-Bistan-portrait.png"
   },
   {
     "id": "swgoh-mandalorbokatan",
@@ -320,7 +320,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Mandalorian"
     ],
-    "image": "tex.charui_mandalorbokatan"
+    "image": "/images/icons/65px-Unit-Character-Bo-Katan_(Mand'alor)-portrait.png"
   },
   {
     "id": "swgoh-bokatan",
@@ -332,7 +332,7 @@ export const catalogCharacters: Character[] = [
       "Mandalorian",
       "Scoundrel"
     ],
-    "image": "tex.charui_bokatan"
+    "image": "/images/icons/65px-Unit-Character-Bo-Katan_Kryze-portrait.png"
   },
   {
     "id": "swgoh-bobafett",
@@ -345,7 +345,7 @@ export const catalogCharacters: Character[] = [
       "Hutt Cartel",
       "Scoundrel"
     ],
-    "image": "tex.charui_bobafett"
+    "image": "/images/icons/65px-Unit-Character-Boba_Fett-portrait.png"
   },
   {
     "id": "swgoh-bobafettscion",
@@ -358,7 +358,7 @@ export const catalogCharacters: Character[] = [
       "Mercenary",
       "Scoundrel"
     ],
-    "image": "tex.charui_bobafettold"
+    "image": "/images/icons/65px-Unit-Character-Boba_Fett,_Scion_of_Jango-portrait.png"
   },
   {
     "id": "swgoh-bodhirook",
@@ -371,7 +371,7 @@ export const catalogCharacters: Character[] = [
       "Rebel Fighter",
       "Rogue One"
     ],
-    "image": "tex.charui_bodhi"
+    "image": "/images/icons/65px-Unit-Character-Bodhi_Rook-portrait.png"
   },
   {
     "id": "swgoh-bossnass",
@@ -382,7 +382,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Gungan"
     ],
-    "image": "tex.charui_bossnass"
+    "image": "/images/icons/65px-Unit-Character-Boss_Nass-portrait.png"
   },
   {
     "id": "swgoh-bossk",
@@ -394,7 +394,7 @@ export const catalogCharacters: Character[] = [
       "Bounty Hunter",
       "Scoundrel"
     ],
-    "image": "tex.charui_bossk"
+    "image": "/images/icons/65px-Unit-Character-Bossk-portrait.png"
   },
   {
     "id": "swgoh-boushh",
@@ -407,7 +407,7 @@ export const catalogCharacters: Character[] = [
       "Hutt Cartel",
       "Scoundrel"
     ],
-    "image": "tex.charui_boushh"
+    "image": "/images/icons/65px-Unit-Character-Boushh_(Leia_Organa)-portrait.png"
   },
   {
     "id": "swgoh-brutus",
@@ -419,7 +419,7 @@ export const catalogCharacters: Character[] = [
       "Pirate",
       "Scoundrel"
     ],
-    "image": "tex.charui_brutus"
+    "image": ""
   },
   {
     "id": "swgoh-bt1",
@@ -431,7 +431,7 @@ export const catalogCharacters: Character[] = [
       "Droid",
       "Scoundrel"
     ],
-    "image": "tex.charui_bt1"
+    "image": "/images/icons/65px-Unit-Character-BT-1-portrait.png"
   },
   {
     "id": "swgoh-cadbane",
@@ -445,7 +445,7 @@ export const catalogCharacters: Character[] = [
       "Mercenary",
       "Scoundrel"
     ],
-    "image": "tex.charui_cadbane"
+    "image": "/images/icons/65px-Unit-Character-Cad_Bane-portrait.png"
   },
   {
     "id": "swgoh-calkestis",
@@ -456,7 +456,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Unaligned Force User"
     ],
-    "image": "tex.charui_calkestis"
+    "image": "/images/icons/65px-Unit-Character-Cal_Kestis-portrait.png"
   },
   {
     "id": "swgoh-canderousordo",
@@ -470,7 +470,7 @@ export const catalogCharacters: Character[] = [
       "Old Republic",
       "Scoundrel"
     ],
-    "image": "tex.charui_canderous"
+    "image": "/images/icons/65px-Unit-Character-Canderous_Ordo-portrait.png"
   },
   {
     "id": "swgoh-carsonteva",
@@ -484,7 +484,7 @@ export const catalogCharacters: Character[] = [
       "Rebel",
       "Droid Destruction Raid"
     ],
-    "image": "tex.charui_carsonteva"
+    "image": ""
   },
   {
     "id": "swgoh-captaindrogan",
@@ -497,7 +497,7 @@ export const catalogCharacters: Character[] = [
       "Rebel",
       "Rebel Fighter"
     ],
-    "image": "tex.charui_captaindrogan"
+    "image": "/images/icons/65px-Unit-Character-Captain_Drogan-portrait.png"
   },
   {
     "id": "swgoh-captainenoch",
@@ -508,7 +508,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Imperial Remnant"
     ],
-    "image": "tex.charui_captainenoch"
+    "image": ""
   },
   {
     "id": "swgoh-hothhan",
@@ -520,7 +520,7 @@ export const catalogCharacters: Character[] = [
       "Rebel",
       "Scoundrel"
     ],
-    "image": "tex.charui_hoth_han"
+    "image": "/images/icons/65px-Unit-Character-Captain_Han_Solo-portrait.png"
   },
   {
     "id": "swgoh-ithano",
@@ -532,7 +532,7 @@ export const catalogCharacters: Character[] = [
       "Pirate",
       "Scoundrel"
     ],
-    "image": "tex.charui_ithano"
+    "image": ""
   },
   {
     "id": "swgoh-phasma",
@@ -543,7 +543,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "First Order"
     ],
-    "image": "tex.charui_phasma"
+    "image": "/images/icons/65px-Unit-Character-Captain_Phasma-portrait.png"
   },
   {
     "id": "swgoh-captainrex",
@@ -557,7 +557,7 @@ export const catalogCharacters: Character[] = [
       "Rebel",
       "Rebel Fighter"
     ],
-    "image": "tex.charui_captainrex"
+    "image": "/images/icons/65px-Unit-Character-Captain_Rex-portrait.png"
   },
   {
     "id": "swgoh-captainsilvo",
@@ -570,7 +570,7 @@ export const catalogCharacters: Character[] = [
       "Scoundrel",
       "Unaligned Force User"
     ],
-    "image": "tex.charui_captainsilvo"
+    "image": ""
   },
   {
     "id": "swgoh-captaintarpals",
@@ -581,7 +581,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Gungan"
     ],
-    "image": "tex.charui_captaintarpals"
+    "image": "/images/icons/65px-Unit-Character-Captain_Tarpals-portrait.png"
   },
   {
     "id": "swgoh-caradune",
@@ -597,7 +597,7 @@ export const catalogCharacters: Character[] = [
       "Rebel Fighter",
       "Scoundrel"
     ],
-    "image": "tex.charui_caradune"
+    "image": "/images/icons/65px-Unit-Character-Cara_Dune-portrait.png"
   },
   {
     "id": "swgoh-carthonasi",
@@ -608,7 +608,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Old Republic"
     ],
-    "image": "tex.charui_carth"
+    "image": "/images/icons/65px-Unit-Character-Carth_Onasi-portrait.png"
   },
   {
     "id": "swgoh-cassianandor",
@@ -621,7 +621,7 @@ export const catalogCharacters: Character[] = [
       "Rebel Fighter",
       "Rogue One"
     ],
-    "image": "tex.charui_cassian"
+    "image": "/images/icons/65px-Unit-Character-Cassian_Andor-portrait.png"
   },
   {
     "id": "swgoh-cassianundercover",
@@ -634,7 +634,7 @@ export const catalogCharacters: Character[] = [
       "Rebel Fighter",
       "Droid Destruction Raid"
     ],
-    "image": "tex.charui_cassianundercover"
+    "image": ""
   },
   {
     "id": "swgoh-appo",
@@ -646,7 +646,7 @@ export const catalogCharacters: Character[] = [
       "Clone Trooper",
       "Empire"
     ],
-    "image": "tex.charui_appo"
+    "image": ""
   },
   {
     "id": "swgoh-cc2224",
@@ -658,7 +658,7 @@ export const catalogCharacters: Character[] = [
       "Clone Trooper",
       "Galactic Republic"
     ],
-    "image": "tex.charui_trooperclone_cody"
+    "image": "/images/icons/65px-Unit-Character-CC-2224_\"Cody\"-portrait.png"
   },
   {
     "id": "swgoh-cerejunda",
@@ -670,7 +670,7 @@ export const catalogCharacters: Character[] = [
       "Scoundrel",
       "Unaligned Force User"
     ],
-    "image": "tex.charui_cerejunda"
+    "image": "/images/icons/65px-Unit-Character-Cere_Junda-portrait.png"
   },
   {
     "id": "swgoh-chewbaccalegendary",
@@ -684,7 +684,7 @@ export const catalogCharacters: Character[] = [
       "Smuggler",
       "Wookiee"
     ],
-    "image": "tex.charui_chewbacca_ot"
+    "image": "/images/icons/65px-Unit-Character-Chewbacca-portrait.png"
   },
   {
     "id": "swgoh-chiefchirpa",
@@ -695,7 +695,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Ewok"
     ],
-    "image": "tex.charui_ewok_chirpa"
+    "image": "/images/icons/65px-Unit-Character-Chief_Chirpa-portrait.png"
   },
   {
     "id": "swgoh-chiefnebit",
@@ -706,7 +706,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Jawa"
     ],
-    "image": "tex.charui_jawa_nebit"
+    "image": "/images/icons/65px-Unit-Character-Chief_Nebit-portrait.png"
   },
   {
     "id": "swgoh-chirrutimwe",
@@ -719,7 +719,7 @@ export const catalogCharacters: Character[] = [
       "Rebel Fighter",
       "Rogue One"
     ],
-    "image": "tex.charui_chirrut"
+    "image": ""
   },
   {
     "id": "swgoh-choppers3",
@@ -734,7 +734,7 @@ export const catalogCharacters: Character[] = [
       "Rebel",
       "Spectre"
     ],
-    "image": "tex.charui_chopper"
+    "image": "/images/icons/65px-Unit-Character-Chopper-portrait.png"
   },
   {
     "id": "swgoh-cinta",
@@ -747,7 +747,7 @@ export const catalogCharacters: Character[] = [
       "Rebel Fighter",
       "Droid Destruction Raid"
     ],
-    "image": "tex.charui_cinta"
+    "image": ""
   },
   {
     "id": "swgoh-clonetrooperp2forestscout_v2",
@@ -756,7 +756,7 @@ export const catalogCharacters: Character[] = [
     "alignment": "light",
     "role": "Support",
     "factions": [],
-    "image": "tex.charui_clonetrooperp2forestscout"
+    "image": ""
   },
   {
     "id": "swgoh-clonesergeantphasei",
@@ -768,7 +768,7 @@ export const catalogCharacters: Character[] = [
       "Clone Trooper",
       "Galactic Republic"
     ],
-    "image": "tex.charui_trooperclonegreen"
+    "image": "/images/icons/65px-Unit-Character-Clone_Sergeant_-_Phase_I-portrait.png"
   },
   {
     "id": "swgoh-clonewarschewbacca",
@@ -781,7 +781,7 @@ export const catalogCharacters: Character[] = [
       "Scoundrel",
       "Wookiee"
     ],
-    "image": "tex.charui_chewbacca"
+    "image": "/images/icons/65px-Unit-Character-Clone_Wars_Chewbacca-portrait.png"
   },
   {
     "id": "swgoh-cobbvanth",
@@ -792,7 +792,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Constable"
     ],
-    "image": "tex.charui_cobbvanth"
+    "image": ""
   },
   {
     "id": "swgoh-colonelstarck",
@@ -804,7 +804,7 @@ export const catalogCharacters: Character[] = [
       "Empire",
       "Imperial Trooper"
     ],
-    "image": "tex.charui_colonel_stark"
+    "image": "/images/icons/65px-Unit-Character-Colonel_Starck-portrait.png"
   },
   {
     "id": "swgoh-bishop",
@@ -816,7 +816,7 @@ export const catalogCharacters: Character[] = [
       "New Republic",
       "Droid Destruction Raid"
     ],
-    "image": "tex.charui_colonelward"
+    "image": ""
   },
   {
     "id": "swgoh-commanderahsoka",
@@ -829,7 +829,7 @@ export const catalogCharacters: Character[] = [
       "Scoundrel",
       "Unaligned Force User"
     ],
-    "image": "tex.charui_commanderahsokatano"
+    "image": "/images/icons/65px-Unit-Character-Commander_Ahsoka_Tano-portrait.png"
   },
   {
     "id": "swgoh-commanderlukeskywalker",
@@ -841,7 +841,7 @@ export const catalogCharacters: Character[] = [
       "Rebel",
       "Unaligned Force User"
     ],
-    "image": "tex.charui_lukebespin"
+    "image": "/images/icons/65px-Unit-Character-Commander_Luke_Skywalker-portrait.png"
   },
   {
     "id": "swgoh-coruscantunderworldpolice",
@@ -853,7 +853,7 @@ export const catalogCharacters: Character[] = [
       "Constable",
       "Galactic Republic"
     ],
-    "image": "tex.charui_coruscantpolice"
+    "image": "/images/icons/65px-Unit-Character-Coruscant_Underworld_Police-portrait.png"
   },
   {
     "id": "swgoh-countdooku",
@@ -865,7 +865,7 @@ export const catalogCharacters: Character[] = [
       "Separatist",
       "Sith"
     ],
-    "image": "tex.charui_dooku"
+    "image": "/images/icons/65px-Unit-Character-Count_Dooku-portrait.png"
   },
   {
     "id": "swgoh-crosshairs3",
@@ -876,7 +876,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Bad Batch"
     ],
-    "image": "tex.charui_crosshair_scarred"
+    "image": ""
   },
   {
     "id": "swgoh-ct210408",
@@ -889,7 +889,7 @@ export const catalogCharacters: Character[] = [
       "Clone Trooper",
       "Galactic Republic"
     ],
-    "image": "tex.charui_trooperclone_echo"
+    "image": "/images/icons/65px-Unit-Character-CT-21-0408_\"Echo\"-portrait.png"
   },
   {
     "id": "swgoh-ct5555",
@@ -902,7 +902,7 @@ export const catalogCharacters: Character[] = [
       "Clone Trooper",
       "Galactic Republic"
     ],
-    "image": "tex.charui_trooperclone_fives"
+    "image": "/images/icons/65px-Unit-Character-CT-5555_\"Fives\"-portrait.png"
   },
   {
     "id": "swgoh-ct7567",
@@ -915,7 +915,7 @@ export const catalogCharacters: Character[] = [
       "Clone Trooper",
       "Galactic Republic"
     ],
-    "image": "tex.charui_trooperclone_rex"
+    "image": "/images/icons/65px-Unit-Character-CT-7567_\"Rex\"-portrait.png"
   },
   {
     "id": "swgoh-operative",
@@ -927,7 +927,7 @@ export const catalogCharacters: Character[] = [
       "Clone Trooper",
       "Empire"
     ],
-    "image": "tex.charui_operative"
+    "image": ""
   },
   {
     "id": "swgoh-darktrooper",
@@ -941,7 +941,7 @@ export const catalogCharacters: Character[] = [
       "Imperial Remnant",
       "Imperial Trooper"
     ],
-    "image": "tex.charui_darktrooper"
+    "image": "/images/icons/65px-Unit-Character-Dark_Trooper-portrait.png"
   },
   {
     "id": "swgoh-moffgideons3",
@@ -953,7 +953,7 @@ export const catalogCharacters: Character[] = [
       "Empire",
       "Imperial Remnant"
     ],
-    "image": "tex.charui_moffgideons3"
+    "image": "/images/icons/65px-Unit-Character-Dark_Trooper_Moff_Gideon-portrait.png"
   },
   {
     "id": "swgoh-darthbane",
@@ -964,7 +964,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Sith"
     ],
-    "image": "tex.charui_darthbane"
+    "image": "/images/icons/65px-Unit-Character-Darth_Bane-portrait.png"
   },
   {
     "id": "swgoh-darthmalak",
@@ -976,7 +976,7 @@ export const catalogCharacters: Character[] = [
       "Sith",
       "Sith Empire"
     ],
-    "image": "tex.charui_darthmalak"
+    "image": "/images/icons/65px-Unit-Character-Darth_Malak-portrait.png"
   },
   {
     "id": "swgoh-darthmalgus",
@@ -988,7 +988,7 @@ export const catalogCharacters: Character[] = [
       "Sith",
       "Sith Empire"
     ],
-    "image": "tex.charui_darthmalgus"
+    "image": "/images/icons/65px-Unit-Character-Darth_Malgus-portrait.png"
   },
   {
     "id": "swgoh-maul",
@@ -999,7 +999,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Sith"
     ],
-    "image": "tex.charui_maul"
+    "image": "/images/icons/65px-Unit-Character-Darth_Maul-portrait.png"
   },
   {
     "id": "swgoh-darthnihilus",
@@ -1010,7 +1010,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Sith"
     ],
-    "image": "tex.charui_nihilus"
+    "image": "/images/icons/65px-Unit-Character-Darth_Nihilus-portrait.png"
   },
   {
     "id": "swgoh-darthrevan",
@@ -1022,7 +1022,7 @@ export const catalogCharacters: Character[] = [
       "Sith",
       "Sith Empire"
     ],
-    "image": "tex.charui_sithrevan"
+    "image": "/images/icons/65px-Unit-Character-Darth_Revan-portrait.png"
   },
   {
     "id": "swgoh-darthsidious",
@@ -1033,7 +1033,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Sith"
     ],
-    "image": "tex.charui_sidious"
+    "image": "/images/icons/65px-Unit-Character-Darth_Sidious-portrait.png"
   },
   {
     "id": "swgoh-darthsion",
@@ -1044,7 +1044,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Sith"
     ],
-    "image": "tex.charui_sion"
+    "image": "/images/icons/65px-Unit-Character-Darth_Sion-portrait.png"
   },
   {
     "id": "swgoh-darthtalon",
@@ -1055,7 +1055,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Sith"
     ],
-    "image": "tex.charui_darthtalon"
+    "image": "/images/icons/65px-Unit-Character-Darth_Talon-portrait.png"
   },
   {
     "id": "swgoh-darthtraya",
@@ -1066,7 +1066,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Sith"
     ],
-    "image": "tex.charui_traya"
+    "image": "/images/icons/65px-Unit-Character-Darth_Traya-portrait.png"
   },
   {
     "id": "swgoh-vaderduelsend",
@@ -1079,7 +1079,7 @@ export const catalogCharacters: Character[] = [
       "Sith",
       "Droid Destruction Raid"
     ],
-    "image": "tex.charui_vaderduelsend"
+    "image": ""
   },
   {
     "id": "swgoh-dashrendar",
@@ -1092,7 +1092,7 @@ export const catalogCharacters: Character[] = [
       "Scoundrel",
       "Smuggler"
     ],
-    "image": "tex.charui_dashrendar"
+    "image": "/images/icons/65px-Unit-Character-Dash_Rendar-portrait.png"
   },
   {
     "id": "swgoh-dathcha",
@@ -1103,7 +1103,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Jawa"
     ],
-    "image": "tex.charui_jawa_dathcha"
+    "image": "/images/icons/65px-Unit-Character-Dathcha-portrait.png"
   },
   {
     "id": "swgoh-deathtrooper",
@@ -1116,7 +1116,7 @@ export const catalogCharacters: Character[] = [
       "Imperial Remnant",
       "Imperial Trooper"
     ],
-    "image": "tex.charui_trooperdeath"
+    "image": "/images/icons/65px-Unit-Character-Death_Trooper-portrait.png"
   },
   {
     "id": "swgoh-deathtrooperperidea",
@@ -1128,7 +1128,7 @@ export const catalogCharacters: Character[] = [
       "Imperial Remnant",
       "Nightsister"
     ],
-    "image": "tex.charui_deathtrooperperidea"
+    "image": ""
   },
   {
     "id": "swgoh-dedrameero",
@@ -1141,7 +1141,7 @@ export const catalogCharacters: Character[] = [
       "ISB",
       "Droid Destruction Raid"
     ],
-    "image": "tex.charui_dedrameero"
+    "image": ""
   },
   {
     "id": "swgoh-dengar",
@@ -1154,7 +1154,7 @@ export const catalogCharacters: Character[] = [
       "Mercenary",
       "Scoundrel"
     ],
-    "image": "tex.charui_dengar"
+    "image": "/images/icons/65px-Unit-Character-Dengar-portrait.png"
   },
   {
     "id": "swgoh-depabillaba",
@@ -1167,7 +1167,7 @@ export const catalogCharacters: Character[] = [
       "Jedi",
       "Jedi Vanguard"
     ],
-    "image": "tex.charui_depabillaba"
+    "image": ""
   },
   {
     "id": "swgoh-directorkrennic",
@@ -1179,7 +1179,7 @@ export const catalogCharacters: Character[] = [
       "Empire",
       "ISB"
     ],
-    "image": "tex.charui_krennic"
+    "image": "/images/icons/65px-Unit-Character-Director_Krennic-portrait.png"
   },
   {
     "id": "swgoh-disguisedclonetrooper",
@@ -1191,7 +1191,7 @@ export const catalogCharacters: Character[] = [
       "Clone Trooper",
       "Empire"
     ],
-    "image": "tex.charui_disguisedclonetrooper"
+    "image": ""
   },
   {
     "id": "swgoh-doctoraphra",
@@ -1203,7 +1203,7 @@ export const catalogCharacters: Character[] = [
       "Mercenary",
       "Scoundrel"
     ],
-    "image": "tex.charui_doctoraphra"
+    "image": "/images/icons/65px-Unit-Character-Doctor_Aphra-portrait.png"
   },
   {
     "id": "swgoh-droideka",
@@ -1215,7 +1215,7 @@ export const catalogCharacters: Character[] = [
       "Droid",
       "Separatist"
     ],
-    "image": "tex.charui_droideka"
+    "image": "/images/icons/65px-Unit-Character-Droideka-portrait.png"
   },
   {
     "id": "swgoh-badbatchecho",
@@ -1228,7 +1228,7 @@ export const catalogCharacters: Character[] = [
       "Clone Trooper",
       "Galactic Republic"
     ],
-    "image": "tex.charui_bb_echo"
+    "image": "/images/icons/65px-Unit-Character-Echo-portrait.png"
   },
   {
     "id": "swgoh-eethkoth",
@@ -1241,7 +1241,7 @@ export const catalogCharacters: Character[] = [
       "Jedi",
       "Jedi Vanguard"
     ],
-    "image": "tex.charui_eethkoth"
+    "image": "/images/icons/65px-Unit-Character-Eeth_Koth-portrait.png"
   },
   {
     "id": "swgoh-eighthbrother",
@@ -1254,7 +1254,7 @@ export const catalogCharacters: Character[] = [
       "Inquisitorius",
       "Unaligned Force User"
     ],
-    "image": "tex.charui_eighthbrother"
+    "image": "/images/icons/65px-Unit-Character-Eighth_Brother-portrait.png"
   },
   {
     "id": "swgoh-embo",
@@ -1268,7 +1268,7 @@ export const catalogCharacters: Character[] = [
       "Mercenary",
       "Scoundrel"
     ],
-    "image": "tex.charui_embo"
+    "image": "/images/icons/65px-Unit-Character-Embo-portrait.png"
   },
   {
     "id": "swgoh-enfysnest",
@@ -1281,7 +1281,7 @@ export const catalogCharacters: Character[] = [
       "Scoundrel",
       "Smuggler"
     ],
-    "image": "tex.charui_enfys"
+    "image": "/images/icons/65px-Unit-Character-Enfys_Nest-portrait.png"
   },
   {
     "id": "swgoh-ewokelder",
@@ -1292,7 +1292,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Ewok"
     ],
-    "image": "tex.charui_ewok_chief"
+    "image": "/images/icons/65px-Unit-Character-Ewok_Elder-portrait.png"
   },
   {
     "id": "swgoh-ewokscout",
@@ -1303,7 +1303,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Ewok"
     ],
-    "image": "tex.charui_ewok_scout"
+    "image": "/images/icons/65px-Unit-Character-Ewok_Scout-portrait.png"
   },
   {
     "id": "swgoh-ezrabridgers3",
@@ -1316,7 +1316,7 @@ export const catalogCharacters: Character[] = [
       "Phoenix",
       "Rebel"
     ],
-    "image": "tex.charui_ezra_s3"
+    "image": "/images/icons/65px-Unit-Character-Ezra_Bridger-portrait.png"
   },
   {
     "id": "swgoh-ezraexile",
@@ -1328,7 +1328,7 @@ export const catalogCharacters: Character[] = [
       "Jedi",
       "Spectre"
     ],
-    "image": "tex.charui_ezraexile"
+    "image": ""
   },
   {
     "id": "swgoh-fennecshand",
@@ -1341,7 +1341,7 @@ export const catalogCharacters: Character[] = [
       "Mercenary",
       "Scoundrel"
     ],
-    "image": "tex.charui_fennec"
+    "image": "/images/icons/65px-Unit-Character-Fennec_Shand-portrait.png"
   },
   {
     "id": "swgoh-fifthbrother",
@@ -1354,7 +1354,7 @@ export const catalogCharacters: Character[] = [
       "Inquisitorius",
       "Unaligned Force User"
     ],
-    "image": "tex.charui_fifthbrother"
+    "image": "/images/icons/65px-Unit-Character-Fifth_Brother-portrait.png"
   },
   {
     "id": "swgoh-firstorderexecutioner",
@@ -1365,7 +1365,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "First Order"
     ],
-    "image": "tex.charui_firstorder_executioner"
+    "image": "/images/icons/65px-Unit-Character-First_Order_Executioner-portrait.png"
   },
   {
     "id": "swgoh-firstorderofficermale",
@@ -1376,7 +1376,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "First Order"
     ],
-    "image": "tex.charui_firstorderofficer"
+    "image": "/images/icons/65px-Unit-Character-First_Order_Officer-portrait.png"
   },
   {
     "id": "swgoh-firstorderspecialforcespilot",
@@ -1387,7 +1387,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "First Order"
     ],
-    "image": "tex.charui_firstorder_pilot"
+    "image": "/images/icons/65px-Unit-Character-First_Order_SF_TIE_Pilot-portrait.png"
   },
   {
     "id": "swgoh-firstordertrooper",
@@ -1398,7 +1398,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "First Order"
     ],
-    "image": "tex.charui_firstordertrooper"
+    "image": "/images/icons/65px-Unit-Character-First_Order_Stormtrooper-portrait.png"
   },
   {
     "id": "swgoh-firstordertiepilot",
@@ -1409,7 +1409,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "First Order"
     ],
-    "image": "tex.charui_firstordertiepilot"
+    "image": "/images/icons/65px-Unit-Character-First_Order_TIE_Pilot-portrait.png"
   },
   {
     "id": "swgoh-gamorreanguard",
@@ -1421,7 +1421,7 @@ export const catalogCharacters: Character[] = [
       "Hutt Cartel",
       "Scoundrel"
     ],
-    "image": "tex.charui_gamorreanguard"
+    "image": "/images/icons/65px-Unit-Character-Gamorrean_Guard-portrait.png"
   },
   {
     "id": "swgoh-garsaxon",
@@ -1433,7 +1433,7 @@ export const catalogCharacters: Character[] = [
       "Empire",
       "Mandalorian"
     ],
-    "image": "tex.charui_gar_saxon"
+    "image": "/images/icons/65px-Unit-Character-Gar_Saxon-portrait.png"
   },
   {
     "id": "swgoh-zebs3",
@@ -1445,7 +1445,7 @@ export const catalogCharacters: Character[] = [
       "Rebel",
       "Phoenix"
     ],
-    "image": "tex.charui_zeb_s3"
+    "image": "/images/icons/65px-Unit-Character-Garazeb_\"Zeb\"_Orrelios-portrait.png"
   },
   {
     "id": "swgoh-grievous",
@@ -1457,7 +1457,7 @@ export const catalogCharacters: Character[] = [
       "Droid",
       "Separatist"
     ],
-    "image": "tex.charui_grievous"
+    "image": "/images/icons/65px-Unit-Character-General_Grievous-portrait.png"
   },
   {
     "id": "swgoh-generalskywalker",
@@ -1470,7 +1470,7 @@ export const catalogCharacters: Character[] = [
       "Galactic Republic",
       "Jedi"
     ],
-    "image": "tex.charui_generalanakin"
+    "image": "/images/icons/65px-Unit-Character-General_Skywalker-portrait.png"
   },
   {
     "id": "swgoh-generalsyndulla",
@@ -1482,7 +1482,7 @@ export const catalogCharacters: Character[] = [
       "New Republic",
       "Spectre"
     ],
-    "image": "tex.charui_generalsyndulla"
+    "image": ""
   },
   {
     "id": "swgoh-veers",
@@ -1494,7 +1494,7 @@ export const catalogCharacters: Character[] = [
       "Empire",
       "Imperial Trooper"
     ],
-    "image": "tex.charui_veers"
+    "image": "/images/icons/65px-Unit-Character-General_Veers-portrait.png"
   },
   {
     "id": "swgoh-geonosianbroodalpha",
@@ -1506,7 +1506,7 @@ export const catalogCharacters: Character[] = [
       "Geonosian",
       "Separatist"
     ],
-    "image": "tex.charui_geonosian_broodalpha"
+    "image": "/images/icons/65px-Unit-Character-Geonosian_Brood_Alpha-portrait.png"
   },
   {
     "id": "swgoh-geonosiansoldier",
@@ -1518,7 +1518,7 @@ export const catalogCharacters: Character[] = [
       "Geonosian",
       "Separatist"
     ],
-    "image": "tex.charui_geonosian_soldier"
+    "image": "/images/icons/65px-Unit-Character-Geonosian_Soldier-portrait.png"
   },
   {
     "id": "swgoh-geonosianspy",
@@ -1530,7 +1530,7 @@ export const catalogCharacters: Character[] = [
       "Geonosian",
       "Separatist"
     ],
-    "image": "tex.charui_geonosian_spy"
+    "image": "/images/icons/65px-Unit-Character-Geonosian_Spy-portrait.png"
   },
   {
     "id": "swgoh-grandinquisitor",
@@ -1543,7 +1543,7 @@ export const catalogCharacters: Character[] = [
       "Inquisitorius",
       "Unaligned Force User"
     ],
-    "image": "tex.charui_grandinquisitor"
+    "image": "/images/icons/65px-Unit-Character-Grand_Inquisitor-portrait.png"
   },
   {
     "id": "swgoh-grandmasteryoda",
@@ -1555,7 +1555,7 @@ export const catalogCharacters: Character[] = [
       "Galactic Republic",
       "Jedi"
     ],
-    "image": "tex.charui_yodagrandmaster"
+    "image": "/images/icons/65px-Unit-Character-Grand_Master_Yoda-portrait.png"
   },
   {
     "id": "swgoh-grandmofftarkin",
@@ -1566,7 +1566,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Empire"
     ],
-    "image": "tex.charui_tarkinadmiral"
+    "image": "/images/icons/65px-Unit-Character-Grand_Moff_Tarkin-portrait.png"
   },
   {
     "id": "swgoh-greatmothers",
@@ -1577,7 +1577,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Nightsister"
     ],
-    "image": "tex.charui_greatmothers"
+    "image": ""
   },
   {
     "id": "swgoh-greedo",
@@ -1590,7 +1590,7 @@ export const catalogCharacters: Character[] = [
       "Hutt Cartel",
       "Scoundrel"
     ],
-    "image": "tex.charui_greedo"
+    "image": "/images/icons/65px-Unit-Character-Greedo-portrait.png"
   },
   {
     "id": "swgoh-greefkarga",
@@ -1602,7 +1602,7 @@ export const catalogCharacters: Character[] = [
       "Bounty Hunter",
       "Scoundrel"
     ],
-    "image": "tex.charui_greefkarga"
+    "image": "/images/icons/65px-Unit-Character-Greef_Karga-portrait.png"
   },
   {
     "id": "swgoh-gopherants",
@@ -1616,7 +1616,7 @@ export const catalogCharacters: Character[] = [
       "Unaligned Force User",
       "Droid Destruction Raid"
     ],
-    "image": "tex.charui_groguanz"
+    "image": ""
   },
   {
     "id": "swgoh-boomadier",
@@ -1627,7 +1627,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Gungan"
     ],
-    "image": "tex.charui_gunganboomadier"
+    "image": "/images/icons/65px-Unit-Character-Gungan_Boomadier-portrait.png"
   },
   {
     "id": "swgoh-gunganphalanx",
@@ -1638,7 +1638,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Gungan"
     ],
-    "image": "tex.charui_gunganphalanx"
+    "image": "/images/icons/65px-Unit-Character-Gungan_Phalanx-portrait.png"
   },
   {
     "id": "swgoh-hansolo",
@@ -1652,7 +1652,7 @@ export const catalogCharacters: Character[] = [
       "Scoundrel",
       "Smuggler"
     ],
-    "image": "tex.charui_han"
+    "image": "/images/icons/65px-Unit-Character-Han_Solo-portrait.png"
   },
   {
     "id": "swgoh-herasyndullas3",
@@ -1664,7 +1664,7 @@ export const catalogCharacters: Character[] = [
       "Phoenix",
       "Rebel"
     ],
-    "image": "tex.charui_hera_s3"
+    "image": "/images/icons/65px-Unit-Character-Hera_Syndulla-portrait.png"
   },
   {
     "id": "swgoh-hermityoda",
@@ -1675,7 +1675,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Jedi"
     ],
-    "image": "tex.charui_yodahermit"
+    "image": "/images/icons/65px-Unit-Character-Hermit_Yoda-portrait.png"
   },
   {
     "id": "swgoh-hk47",
@@ -1687,7 +1687,7 @@ export const catalogCharacters: Character[] = [
       "Droid",
       "Sith Empire"
     ],
-    "image": "tex.charui_hk47"
+    "image": "/images/icons/65px-Unit-Character-HK-47-portrait.png"
   },
   {
     "id": "swgoh-hondo",
@@ -1701,7 +1701,7 @@ export const catalogCharacters: Character[] = [
       "Scoundrel",
       "Smuggler"
     ],
-    "image": "tex.charui_hondoohnaka"
+    "image": "/images/icons/65px-Unit-Character-Hondo_Ohnaka-portrait.png"
   },
   {
     "id": "swgoh-hothrebelscout",
@@ -1713,7 +1713,7 @@ export const catalogCharacters: Character[] = [
       "Rebel",
       "Rebel Fighter"
     ],
-    "image": "tex.charui_rebelhothscout"
+    "image": "/images/icons/65px-Unit-Character-Hoth_Rebel_Scout-portrait.png"
   },
   {
     "id": "swgoh-hothrebelsoldier",
@@ -1725,7 +1725,7 @@ export const catalogCharacters: Character[] = [
       "Rebel",
       "Rebel Fighter"
     ],
-    "image": "tex.charui_rebelhoth"
+    "image": "/images/icons/65px-Unit-Character-Hoth_Rebel_Soldier-portrait.png"
   },
   {
     "id": "swgoh-badbatchhunter",
@@ -1738,7 +1738,7 @@ export const catalogCharacters: Character[] = [
       "Clone Trooper",
       "Galactic Republic"
     ],
-    "image": "tex.charui_bb_hunter"
+    "image": "/images/icons/65px-Unit-Character-Hunter-portrait.png"
   },
   {
     "id": "swgoh-hunters3",
@@ -1750,7 +1750,7 @@ export const catalogCharacters: Character[] = [
       "Bad Batch",
       "Mercenary"
     ],
-    "image": "tex.charui_hunters3"
+    "image": ""
   },
   {
     "id": "swgoh-huyang",
@@ -1762,7 +1762,7 @@ export const catalogCharacters: Character[] = [
       "Droid",
       "Spectre"
     ],
-    "image": "tex.charui_huyang"
+    "image": ""
   },
   {
     "id": "swgoh-idenversioempire",
@@ -1774,7 +1774,7 @@ export const catalogCharacters: Character[] = [
       "Empire",
       "Imperial Trooper"
     ],
-    "image": "tex.charui_idenversioempire"
+    "image": "/images/icons/65px-Unit-Character-Iden_Versio-portrait.png"
   },
   {
     "id": "swgoh-magnaguard",
@@ -1786,7 +1786,7 @@ export const catalogCharacters: Character[] = [
       "Droid",
       "Separatist"
     ],
-    "image": "tex.charui_magnaguard"
+    "image": "/images/icons/65px-Unit-Character-IG-100_MagnaGuard-portrait.png"
   },
   {
     "id": "swgoh-ig11",
@@ -1798,7 +1798,7 @@ export const catalogCharacters: Character[] = [
       "Droid",
       "Scoundrel"
     ],
-    "image": "tex.charui_ig11_nurse"
+    "image": "/images/icons/65px-Unit-Character-IG-11-portrait.png"
   },
   {
     "id": "swgoh-ig12",
@@ -1809,7 +1809,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Mandalorian"
     ],
-    "image": "tex.charui_ig12"
+    "image": "/images/icons/65px-Unit-Character-IG-12_&_Grogu-portrait.png"
   },
   {
     "id": "swgoh-ig86sentineldroid",
@@ -1820,7 +1820,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Droid"
     ],
-    "image": "tex.charui_ig86"
+    "image": "/images/icons/65px-Unit-Character-IG-86_Sentinel_Droid-portrait.png"
   },
   {
     "id": "swgoh-ig88",
@@ -1833,7 +1833,7 @@ export const catalogCharacters: Character[] = [
       "Droid",
       "Scoundrel"
     ],
-    "image": "tex.charui_ig88"
+    "image": "/images/icons/65px-Unit-Character-IG-88-portrait.png"
   },
   {
     "id": "swgoh-ig90",
@@ -1847,7 +1847,7 @@ export const catalogCharacters: Character[] = [
       "Scoundrel",
       "Droid Destruction Raid"
     ],
-    "image": "tex.charui_ig-90"
+    "image": ""
   },
   {
     "id": "swgoh-imagundi",
@@ -1860,7 +1860,7 @@ export const catalogCharacters: Character[] = [
       "Jedi",
       "Jedi Vanguard"
     ],
-    "image": "tex.charui_imagundi"
+    "image": "/images/icons/65px-Unit-Character-Ima-Gun_Di-portrait.png"
   },
   {
     "id": "swgoh-imperialprobedroid",
@@ -1873,7 +1873,7 @@ export const catalogCharacters: Character[] = [
       "Empire",
       "ISB"
     ],
-    "image": "tex.charui_probedroid"
+    "image": "/images/icons/65px-Unit-Character-Imperial_Probe_Droid-portrait.png"
   },
   {
     "id": "swgoh-imperialsupercommando",
@@ -1885,7 +1885,7 @@ export const catalogCharacters: Character[] = [
       "Empire",
       "Mandalorian"
     ],
-    "image": "tex.charui_imperial_super_commando"
+    "image": "/images/icons/65px-Unit-Character-Imperial_Super_Commando-portrait.png"
   },
   {
     "id": "swgoh-inquisitorbarriss",
@@ -1899,7 +1899,7 @@ export const catalogCharacters: Character[] = [
       "Unaligned Force User",
       "Droid Destruction Raid"
     ],
-    "image": "tex.charui_inquisitorbarriss"
+    "image": ""
   },
   {
     "id": "swgoh-jabbathehutt",
@@ -1914,7 +1914,7 @@ export const catalogCharacters: Character[] = [
       "Hutt Cartel",
       "Smuggler"
     ],
-    "image": "tex.charui_jabbathehutt"
+    "image": "/images/icons/65px-Unit-Character-Jabba_the_Hutt-portrait.png"
   },
   {
     "id": "swgoh-jangofett",
@@ -1929,7 +1929,7 @@ export const catalogCharacters: Character[] = [
       "Scoundrel",
       "Separatist"
     ],
-    "image": "tex.charui_jangofett"
+    "image": "/images/icons/65px-Unit-Character-Jango_Fett-portrait.png"
   },
   {
     "id": "swgoh-jarjarbinks",
@@ -1940,7 +1940,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Gungan"
     ],
-    "image": "tex.charui_jarjarbinks"
+    "image": "/images/icons/65px-Unit-Character-Jar_Jar_Binks-portrait.png"
   },
   {
     "id": "swgoh-jawa",
@@ -1951,7 +1951,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Jawa"
     ],
-    "image": "tex.charui_jawa_jawa"
+    "image": "/images/icons/65px-Unit-Character-Jawa-portrait.png"
   },
   {
     "id": "swgoh-jawaengineer",
@@ -1962,7 +1962,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Jawa"
     ],
-    "image": "tex.charui_jawa_engineer"
+    "image": "/images/icons/65px-Unit-Character-Jawa_Engineer-portrait.png"
   },
   {
     "id": "swgoh-jawascavenger",
@@ -1973,7 +1973,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Jawa"
     ],
-    "image": "tex.charui_jawa_scavenger"
+    "image": "/images/icons/65px-Unit-Character-Jawa_Scavenger-portrait.png"
   },
   {
     "id": "swgoh-jediknightconsular",
@@ -1986,7 +1986,7 @@ export const catalogCharacters: Character[] = [
       "Jedi",
       "Jedi Vanguard"
     ],
-    "image": "tex.charui_jedi_consular_03"
+    "image": "/images/icons/65px-Unit-Character-Jedi_Consular-portrait.png"
   },
   {
     "id": "swgoh-jediknightcal",
@@ -1998,7 +1998,7 @@ export const catalogCharacters: Character[] = [
       "Jedi",
       "Mercenary"
     ],
-    "image": "tex.charui_jediknightcal"
+    "image": "/images/icons/65px-Unit-Character-Jedi_Knight_Cal_Kestis-portrait.png"
   },
   {
     "id": "swgoh-jediknightguardian",
@@ -2011,7 +2011,7 @@ export const catalogCharacters: Character[] = [
       "Jedi",
       "Jedi Vanguard"
     ],
-    "image": "tex.charui_jedi_guardian_01"
+    "image": "/images/icons/65px-Unit-Character-Jedi_Knight_Guardian-portrait.png"
   },
   {
     "id": "swgoh-jediknightluke",
@@ -2022,7 +2022,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Jedi"
     ],
-    "image": "tex.charui_luke_jediknight"
+    "image": "/images/icons/65px-Unit-Character-Jedi_Knight_Luke_Skywalker-portrait.png"
   },
   {
     "id": "swgoh-jediknightrevan",
@@ -2034,7 +2034,7 @@ export const catalogCharacters: Character[] = [
       "Jedi",
       "Old Republic"
     ],
-    "image": "tex.charui_jedirevan"
+    "image": "/images/icons/65px-Unit-Character-Jedi_Knight_Revan-portrait.png"
   },
   {
     "id": "swgoh-jedimasterkenobi",
@@ -2048,7 +2048,7 @@ export const catalogCharacters: Character[] = [
       "Galactic Republic",
       "Jedi"
     ],
-    "image": "tex.charui_globiwan"
+    "image": "/images/icons/65px-Unit-Character-Jedi_Master_Kenobi-portrait.png"
   },
   {
     "id": "swgoh-grandmasterluke",
@@ -2061,7 +2061,7 @@ export const catalogCharacters: Character[] = [
       "Galactic Legend",
       "Jedi"
     ],
-    "image": "tex.charui_luke_jml"
+    "image": "/images/icons/65px-Unit-Character-Jedi_Master_Luke_Skywalker-portrait.png"
   },
   {
     "id": "swgoh-jedimastermacewindu",
@@ -2074,7 +2074,7 @@ export const catalogCharacters: Character[] = [
       "Jedi",
       "Jedi Vanguard"
     ],
-    "image": "tex.charui_jedimastermacewindu"
+    "image": ""
   },
   {
     "id": "swgoh-jocastanu",
@@ -2087,7 +2087,7 @@ export const catalogCharacters: Character[] = [
       "Jedi",
       "Jedi Vanguard"
     ],
-    "image": "tex.charui_jocastanu_blaster"
+    "image": ""
   },
   {
     "id": "swgoh-joleebindo",
@@ -2099,7 +2099,7 @@ export const catalogCharacters: Character[] = [
       "Jedi",
       "Old Republic"
     ],
-    "image": "tex.charui_joleebindo"
+    "image": "/images/icons/65px-Unit-Character-Jolee_Bindo-portrait.png"
   },
   {
     "id": "swgoh-juhani",
@@ -2111,7 +2111,7 @@ export const catalogCharacters: Character[] = [
       "Jedi",
       "Old Republic"
     ],
-    "image": "tex.charui_juhani"
+    "image": "/images/icons/65px-Unit-Character-Juhani-portrait.png"
   },
   {
     "id": "swgoh-jynerso",
@@ -2124,7 +2124,7 @@ export const catalogCharacters: Character[] = [
       "Rebel Fighter",
       "Rogue One"
     ],
-    "image": "tex.charui_jyn"
+    "image": "/images/icons/65px-Unit-Character-Jyn_Erso-portrait.png"
   },
   {
     "id": "swgoh-k2so",
@@ -2138,7 +2138,7 @@ export const catalogCharacters: Character[] = [
       "Rebel Fighter",
       "Rogue One"
     ],
-    "image": "tex.charui_k2so"
+    "image": "/images/icons/65px-Unit-Character-K-2SO-portrait.png"
   },
   {
     "id": "swgoh-kananjarruss3",
@@ -2151,7 +2151,7 @@ export const catalogCharacters: Character[] = [
       "Phoenix",
       "Rebel"
     ],
-    "image": "tex.charui_kanan_s3"
+    "image": "/images/icons/65px-Unit-Character-Kanan_Jarrus-portrait.png"
   },
   {
     "id": "swgoh-kelleranbeq",
@@ -2164,7 +2164,7 @@ export const catalogCharacters: Character[] = [
       "Jedi",
       "Jedi Vanguard"
     ],
-    "image": "tex.charui_kelleranbeq"
+    "image": "/images/icons/65px-Unit-Character-Kelleran_Beq-portrait.png"
   },
   {
     "id": "swgoh-kiadimundi",
@@ -2176,7 +2176,7 @@ export const catalogCharacters: Character[] = [
       "Galactic Republic",
       "Jedi"
     ],
-    "image": "tex.charui_kiadimundi"
+    "image": "/images/icons/65px-Unit-Character-Ki-Adi-Mundi-portrait.png"
   },
   {
     "id": "swgoh-kitfisto",
@@ -2189,7 +2189,7 @@ export const catalogCharacters: Character[] = [
       "Jedi",
       "Jedi Vanguard"
     ],
-    "image": "tex.charui_kitfisto"
+    "image": "/images/icons/65px-Unit-Character-Kit_Fisto-portrait.png"
   },
   {
     "id": "swgoh-kix",
@@ -2202,7 +2202,7 @@ export const catalogCharacters: Character[] = [
       "Pirate",
       "Scoundrel"
     ],
-    "image": "tex.charui_kix"
+    "image": ""
   },
   {
     "id": "swgoh-kleya",
@@ -2215,7 +2215,7 @@ export const catalogCharacters: Character[] = [
       "Rebel Fighter",
       "Droid Destruction Raid"
     ],
-    "image": "tex.charui_kleya"
+    "image": ""
   },
   {
     "id": "swgoh-krrsantan",
@@ -2230,7 +2230,7 @@ export const catalogCharacters: Character[] = [
       "Scoundrel",
       "Wookiee"
     ],
-    "image": "tex.charui_krrsantan"
+    "image": "/images/icons/65px-Unit-Character-Krrsantan-portrait.png"
   },
   {
     "id": "swgoh-kuiil",
@@ -2241,7 +2241,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Scoundrel"
     ],
-    "image": "tex.charui_kuiil"
+    "image": "/images/icons/65px-Unit-Character-Kuiil-portrait.png"
   },
   {
     "id": "swgoh-kxsecuritydroid",
@@ -2255,7 +2255,7 @@ export const catalogCharacters: Character[] = [
       "ISB",
       "Droid Destruction Raid"
     ],
-    "image": "tex.charui_kxsecuritydroid"
+    "image": ""
   },
   {
     "id": "swgoh-kylekatarn",
@@ -2270,7 +2270,7 @@ export const catalogCharacters: Character[] = [
       "Rebel",
       "Rebel Fighter"
     ],
-    "image": "tex.charui_kylekatarn"
+    "image": "/images/icons/65px-Unit-Character-Kyle_Katarn-portrait.png"
   },
   {
     "id": "swgoh-kyloren",
@@ -2282,7 +2282,7 @@ export const catalogCharacters: Character[] = [
       "First Order",
       "Unaligned Force User"
     ],
-    "image": "tex.charui_kyloren"
+    "image": "/images/icons/65px-Unit-Character-Kylo_Ren-portrait.png"
   },
   {
     "id": "swgoh-l3_37",
@@ -2296,7 +2296,7 @@ export const catalogCharacters: Character[] = [
       "Scoundrel",
       "Smuggler"
     ],
-    "image": "tex.charui_l337"
+    "image": "/images/icons/65px-Unit-Character-L3-37-portrait.png"
   },
   {
     "id": "swgoh-administratorlando",
@@ -2309,7 +2309,7 @@ export const catalogCharacters: Character[] = [
       "Rebel Fighter",
       "Scoundrel"
     ],
-    "image": "tex.charui_landobespin"
+    "image": "/images/icons/65px-Unit-Character-Lando_Calrissian-portrait.png"
   },
   {
     "id": "swgoh-glleia",
@@ -2322,7 +2322,7 @@ export const catalogCharacters: Character[] = [
       "Galactic Legend",
       "Rebel"
     ],
-    "image": "tex.charui_leiaendor"
+    "image": "/images/icons/65px-Unit-Character-Leia_Organa-portrait.png"
   },
   {
     "id": "swgoh-lobot",
@@ -2334,7 +2334,7 @@ export const catalogCharacters: Character[] = [
       "Constable",
       "Rebel"
     ],
-    "image": "tex.charui_lobot"
+    "image": "/images/icons/65px-Unit-Character-Lobot-portrait.png"
   },
   {
     "id": "swgoh-logray",
@@ -2345,7 +2345,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Ewok"
     ],
-    "image": "tex.charui_ewok_logray"
+    "image": "/images/icons/65px-Unit-Character-Logray-portrait.png"
   },
   {
     "id": "swgoh-lordvader",
@@ -2359,7 +2359,7 @@ export const catalogCharacters: Character[] = [
       "Empire",
       "Sith"
     ],
-    "image": "tex.charui_lordvader"
+    "image": "/images/icons/65px-Unit-Character-Lord_Vader-portrait.png"
   },
   {
     "id": "swgoh-lukeskywalker",
@@ -2370,7 +2370,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Rebel"
     ],
-    "image": "tex.charui_luke_ep4"
+    "image": "/images/icons/65px-Unit-Character-Luke_Skywalker_(Farmboy)-portrait.png"
   },
   {
     "id": "swgoh-luminaraunduli",
@@ -2383,7 +2383,7 @@ export const catalogCharacters: Character[] = [
       "Jedi",
       "Jedi Vanguard"
     ],
-    "image": "tex.charui_luminara"
+    "image": "/images/icons/65px-Unit-Character-Luminara_Unduli-portrait.png"
   },
   {
     "id": "swgoh-luthenrael",
@@ -2395,7 +2395,7 @@ export const catalogCharacters: Character[] = [
       "Rebel",
       "Rebel Fighter"
     ],
-    "image": "tex.charui_luthenrael"
+    "image": ""
   },
   {
     "id": "swgoh-magmatrooper",
@@ -2407,7 +2407,7 @@ export const catalogCharacters: Character[] = [
       "Empire",
       "Imperial Trooper"
     ],
-    "image": "tex.charui_trooperstorm_magma"
+    "image": "/images/icons/65px-Unit-Character-Magmatrooper-portrait.png"
   },
   {
     "id": "swgoh-majorpartagaz",
@@ -2420,7 +2420,7 @@ export const catalogCharacters: Character[] = [
       "ISB",
       "Droid Destruction Raid"
     ],
-    "image": "tex.charui_majorpartagaz"
+    "image": ""
   },
   {
     "id": "swgoh-marajade",
@@ -2432,7 +2432,7 @@ export const catalogCharacters: Character[] = [
       "Empire",
       "Unaligned Force User"
     ],
-    "image": "tex.charui_marajade"
+    "image": "/images/icons/65px-Unit-Character-Mara_Jade,_The_Emperor's_Hand-portrait.png"
   },
   {
     "id": "swgoh-marrok",
@@ -2445,7 +2445,7 @@ export const catalogCharacters: Character[] = [
       "Mercenary",
       "Unaligned Force User"
     ],
-    "image": "tex.charui_marrok"
+    "image": ""
   },
   {
     "id": "swgoh-masterquigon",
@@ -2457,7 +2457,7 @@ export const catalogCharacters: Character[] = [
       "Galactic Republic",
       "Jedi"
     ],
-    "image": "tex.charui_masterquigon"
+    "image": "/images/icons/65px-Unit-Character-Master_Qui-Gon-portrait.png"
   },
   {
     "id": "swgoh-mauls7",
@@ -2469,7 +2469,7 @@ export const catalogCharacters: Character[] = [
       "Mandalorian",
       "Unaligned Force User"
     ],
-    "image": "tex.charui_maul_cyborg"
+    "image": "/images/icons/65px-Unit-Character-Maul-portrait.png"
   },
   {
     "id": "swgoh-maulhatefueled",
@@ -2481,7 +2481,7 @@ export const catalogCharacters: Character[] = [
       "Unaligned Force User",
       "Droid Destruction Raid"
     ],
-    "image": "tex.charui_maulhatefueled"
+    "image": ""
   },
   {
     "id": "swgoh-mazkanata",
@@ -2495,7 +2495,7 @@ export const catalogCharacters: Character[] = [
       "Smuggler",
       "Unaligned Force User"
     ],
-    "image": "tex.charui_mazkanata"
+    "image": ""
   },
   {
     "id": "swgoh-merrin",
@@ -2506,7 +2506,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Nightsister"
     ],
-    "image": "tex.charui_merrin"
+    "image": "/images/icons/65px-Unit-Character-Merrin-portrait.png"
   },
   {
     "id": "swgoh-missionvao",
@@ -2519,7 +2519,7 @@ export const catalogCharacters: Character[] = [
       "Old Republic",
       "Scoundrel"
     ],
-    "image": "tex.charui_mission"
+    "image": "/images/icons/65px-Unit-Character-Mission_Vao-portrait.png"
   },
   {
     "id": "swgoh-humanthug",
@@ -2531,7 +2531,7 @@ export const catalogCharacters: Character[] = [
       "Hutt Cartel",
       "Scoundrel"
     ],
-    "image": "tex.charui_mob_enforcer"
+    "image": "/images/icons/65px-Unit-Character-Mob_Enforcer-portrait.png"
   },
   {
     "id": "swgoh-moffgideons1",
@@ -2544,7 +2544,7 @@ export const catalogCharacters: Character[] = [
       "Imperial Remnant",
       "Imperial Trooper"
     ],
-    "image": "tex.charui_moffgideon"
+    "image": "/images/icons/65px-Unit-Character-Moff_Gideon-portrait.png"
   },
   {
     "id": "swgoh-monmothma",
@@ -2556,7 +2556,7 @@ export const catalogCharacters: Character[] = [
       "New Republic",
       "Rebel"
     ],
-    "image": "tex.charui_monmothma"
+    "image": "/images/icons/65px-Unit-Character-Mon_Mothma-portrait.png"
   },
   {
     "id": "swgoh-morganelsbeth",
@@ -2567,7 +2567,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Nightsister"
     ],
-    "image": "tex.charui_morganelsbeth"
+    "image": ""
   },
   {
     "id": "swgoh-mothertalzin",
@@ -2578,7 +2578,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Nightsister"
     ],
-    "image": "tex.charui_nightsisters_talzin"
+    "image": "/images/icons/65px-Unit-Character-Mother_Talzin-portrait.png"
   },
   {
     "id": "swgoh-nighttrooper",
@@ -2590,7 +2590,7 @@ export const catalogCharacters: Character[] = [
       "Imperial Remnant",
       "Nightsister"
     ],
-    "image": "tex.charui_nighttrooper_a"
+    "image": ""
   },
   {
     "id": "swgoh-nightsisteracolyte",
@@ -2601,7 +2601,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Nightsister"
     ],
-    "image": "tex.charui_nightsister_acolyte"
+    "image": "/images/icons/65px-Unit-Character-Nightsister_Acolyte-portrait.png"
   },
   {
     "id": "swgoh-nightsisterinitiate",
@@ -2612,7 +2612,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Nightsister"
     ],
-    "image": "tex.charui_nightsister_initiate"
+    "image": "/images/icons/65px-Unit-Character-Nightsister_Initiate-portrait.png"
   },
   {
     "id": "swgoh-nightsisterspirit",
@@ -2623,7 +2623,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Nightsister"
     ],
-    "image": "tex.charui_nightsisters_wraith"
+    "image": "/images/icons/65px-Unit-Character-Nightsister_Spirit-portrait.png"
   },
   {
     "id": "swgoh-nightsisterzombie",
@@ -2634,7 +2634,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Nightsister"
     ],
-    "image": "tex.charui_nightsisters_zombie"
+    "image": "/images/icons/65px-Unit-Character-Nightsister_Zombie-portrait.png"
   },
   {
     "id": "swgoh-ninthsister",
@@ -2647,7 +2647,7 @@ export const catalogCharacters: Character[] = [
       "Inquisitorius",
       "Unaligned Force User"
     ],
-    "image": "tex.charui_ninthsister"
+    "image": "/images/icons/65px-Unit-Character-Ninth_Sister-portrait.png"
   },
   {
     "id": "swgoh-nutegunray",
@@ -2659,7 +2659,7 @@ export const catalogCharacters: Character[] = [
       "Scoundrel",
       "Separatist"
     ],
-    "image": "tex.charui_nutegunray"
+    "image": "/images/icons/65px-Unit-Character-Nute_Gunray-portrait.png"
   },
   {
     "id": "swgoh-oldbenkenobi",
@@ -2671,7 +2671,7 @@ export const catalogCharacters: Character[] = [
       "Jedi",
       "Rebel"
     ],
-    "image": "tex.charui_obiwanep4"
+    "image": "/images/icons/65px-Unit-Character-Obi-Wan_Kenobi_(Old_Ben)-portrait.png"
   },
   {
     "id": "swgoh-daka",
@@ -2682,7 +2682,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Nightsister"
     ],
-    "image": "tex.charui_daka"
+    "image": "/images/icons/65px-Unit-Character-Old_Daka-portrait.png"
   },
   {
     "id": "swgoh-badbatchomega",
@@ -2694,7 +2694,7 @@ export const catalogCharacters: Character[] = [
       "Bad Batch",
       "Clone Trooper"
     ],
-    "image": "tex.charui_badbatchomega"
+    "image": "/images/icons/65px-Unit-Character-Omega-portrait.png"
   },
   {
     "id": "swgoh-omegas3",
@@ -2705,7 +2705,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Bad Batch"
     ],
-    "image": "tex.charui_omegas3"
+    "image": ""
   },
   {
     "id": "swgoh-padawanobiwan",
@@ -2717,7 +2717,7 @@ export const catalogCharacters: Character[] = [
       "Galactic Republic",
       "Jedi"
     ],
-    "image": "tex.charui_padawanobiwan"
+    "image": "/images/icons/65px-Unit-Character-Padawan_Obi-Wan-portrait.png"
   },
   {
     "id": "swgoh-padawansabine",
@@ -2730,7 +2730,7 @@ export const catalogCharacters: Character[] = [
       "Spectre",
       "Unaligned Force User"
     ],
-    "image": "tex.charui_padawansabine"
+    "image": ""
   },
   {
     "id": "swgoh-pao",
@@ -2743,7 +2743,7 @@ export const catalogCharacters: Character[] = [
       "Rebel Fighter",
       "Rogue One"
     ],
-    "image": "tex.charui_pao"
+    "image": "/images/icons/65px-Unit-Character-Pao-portrait.png"
   },
   {
     "id": "swgoh-paploo",
@@ -2754,7 +2754,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Ewok"
     ],
-    "image": "tex.charui_ewok_paploo"
+    "image": "/images/icons/65px-Unit-Character-Paploo-portrait.png"
   },
   {
     "id": "swgoh-pazvizsla",
@@ -2765,7 +2765,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Mandalorian"
     ],
-    "image": "tex.charui_pazvizsla"
+    "image": "/images/icons/65px-Unit-Character-Paz_Vizsla-portrait.png"
   },
   {
     "id": "swgoh-glhondo",
@@ -2779,7 +2779,7 @@ export const catalogCharacters: Character[] = [
       "Scoundrel",
       "Smuggler"
     ],
-    "image": "tex.charui_glhondo",
+    "image": "",
     "galacticLegend": true
   },
   {
@@ -2793,7 +2793,7 @@ export const catalogCharacters: Character[] = [
       "Jedi",
       "Jedi Vanguard"
     ],
-    "image": "tex.charui_plokoon"
+    "image": "/images/icons/65px-Unit-Character-Plo_Koon-portrait.png"
   },
   {
     "id": "swgoh-poe",
@@ -2804,7 +2804,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Resistance"
     ],
-    "image": "tex.charui_poe"
+    "image": "/images/icons/65px-Unit-Character-Poe_Dameron-portrait.png"
   },
   {
     "id": "swgoh-pogglethelesser",
@@ -2816,7 +2816,7 @@ export const catalogCharacters: Character[] = [
       "Geonosian",
       "Separatist"
     ],
-    "image": "tex.charui_geonosian_poggle"
+    "image": "/images/icons/65px-Unit-Character-Poggle_the_Lesser-portrait.png"
   },
   {
     "id": "swgoh-princesskneesaa",
@@ -2827,7 +2827,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Ewok"
     ],
-    "image": "tex.charui_princesskneesaa"
+    "image": "/images/icons/65px-Unit-Character-Princess_Kneesaa-portrait.png"
   },
   {
     "id": "swgoh-princessleia",
@@ -2838,7 +2838,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Rebel"
     ],
-    "image": "tex.charui_leia_princess"
+    "image": "/images/icons/65px-Unit-Character-Princess_Leia-portrait.png"
   },
   {
     "id": "swgoh-qira",
@@ -2851,7 +2851,7 @@ export const catalogCharacters: Character[] = [
       "Scoundrel",
       "Smuggler"
     ],
-    "image": "tex.charui_qira"
+    "image": "/images/icons/65px-Unit-Character-Qi'ra-portrait.png"
   },
   {
     "id": "swgoh-queenamidala",
@@ -2862,7 +2862,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Galactic Republic"
     ],
-    "image": "tex.charui_queenamidala"
+    "image": "/images/icons/65px-Unit-Character-Queen_Amidala-portrait.png"
   },
   {
     "id": "swgoh-quigonjinn",
@@ -2875,7 +2875,7 @@ export const catalogCharacters: Character[] = [
       "Jedi",
       "Jedi Vanguard"
     ],
-    "image": "tex.charui_quigon"
+    "image": "/images/icons/65px-Unit-Character-Qui-Gon_Jinn-portrait.png"
   },
   {
     "id": "swgoh-quiggold",
@@ -2887,7 +2887,7 @@ export const catalogCharacters: Character[] = [
       "Pirate",
       "Scoundrel"
     ],
-    "image": "tex.charui_quiggold"
+    "image": ""
   },
   {
     "id": "swgoh-r2d2_legendary",
@@ -2901,7 +2901,7 @@ export const catalogCharacters: Character[] = [
       "Rebel",
       "Resistance"
     ],
-    "image": "tex.charui_astromech_r2d2"
+    "image": "/images/icons/65px-Unit-Character-R2-D2-portrait.png"
   },
   {
     "id": "swgoh-r5d4",
@@ -2916,7 +2916,7 @@ export const catalogCharacters: Character[] = [
       "Rebel Fighter",
       "Droid Destruction Raid"
     ],
-    "image": "tex.charui_r5d4"
+    "image": ""
   },
   {
     "id": "swgoh-rangetrooper",
@@ -2928,7 +2928,7 @@ export const catalogCharacters: Character[] = [
       "Empire",
       "Imperial Trooper"
     ],
-    "image": "tex.charui_trooperranger"
+    "image": "/images/icons/65px-Unit-Character-Range_Trooper-portrait.png"
   },
   {
     "id": "swgoh-scorch",
@@ -2940,7 +2940,7 @@ export const catalogCharacters: Character[] = [
       "Clone Trooper",
       "Empire"
     ],
-    "image": "tex.charui_scorch"
+    "image": ""
   },
   {
     "id": "swgoh-hothleia",
@@ -2951,7 +2951,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Rebel"
     ],
-    "image": "tex.charui_leiahoth"
+    "image": "/images/icons/65px-Unit-Character-Rebel_Officer_Leia_Organa-portrait.png"
   },
   {
     "id": "swgoh-epixfinn",
@@ -2962,7 +2962,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Resistance"
     ],
-    "image": "tex.charui_finn"
+    "image": "/images/icons/65px-Unit-Character-Resistance_Hero_Finn-portrait.png"
   },
   {
     "id": "swgoh-epixpoe",
@@ -2973,7 +2973,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Resistance"
     ],
-    "image": "tex.charui_poe_tros"
+    "image": "/images/icons/65px-Unit-Character-Resistance_Hero_Poe-portrait.png"
   },
   {
     "id": "swgoh-resistancepilot",
@@ -2984,7 +2984,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Resistance"
     ],
-    "image": "tex.charui_resistancepilot"
+    "image": "/images/icons/65px-Unit-Character-Resistance_Pilot-portrait.png"
   },
   {
     "id": "swgoh-resistancetrooper",
@@ -2995,7 +2995,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Resistance"
     ],
-    "image": "tex.charui_resistancetrooper"
+    "image": "/images/icons/65px-Unit-Character-Resistance_Trooper-portrait.png"
   },
   {
     "id": "swgoh-darkrey",
@@ -3007,7 +3007,7 @@ export const catalogCharacters: Character[] = [
       "First Order",
       "Sith"
     ],
-    "image": "tex.charui_darkrey"
+    "image": ""
   },
   {
     "id": "swgoh-reyjeditraining",
@@ -3019,7 +3019,7 @@ export const catalogCharacters: Character[] = [
       "Resistance",
       "Unaligned Force User"
     ],
-    "image": "tex.charui_rey_tlj"
+    "image": "/images/icons/65px-Unit-Character-Rey_(Jedi_Training)-portrait.png"
   },
   {
     "id": "swgoh-rey",
@@ -3031,7 +3031,7 @@ export const catalogCharacters: Character[] = [
       "Resistance",
       "Unaligned Force User"
     ],
-    "image": "tex.charui_reyjakku"
+    "image": "/images/icons/65px-Unit-Character-Rey_(Scavenger)-portrait.png"
   },
   {
     "id": "swgoh-rosetico",
@@ -3042,7 +3042,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Resistance"
     ],
-    "image": "tex.charui_rose"
+    "image": "/images/icons/65px-Unit-Character-Rose_Tico-portrait.png"
   },
   {
     "id": "swgoh-raccoon",
@@ -3054,7 +3054,7 @@ export const catalogCharacters: Character[] = [
       "Hutt Cartel",
       "Droid Destruction Raid"
     ],
-    "image": "tex.charui_rotta"
+    "image": ""
   },
   {
     "id": "swgoh-royalguard",
@@ -3065,7 +3065,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Empire"
     ],
-    "image": "tex.charui_royalguard"
+    "image": "/images/icons/65px-Unit-Character-Royal_Guard-portrait.png"
   },
   {
     "id": "swgoh-sabinewrens3",
@@ -3078,7 +3078,7 @@ export const catalogCharacters: Character[] = [
       "Phoenix",
       "Rebel"
     ],
-    "image": "tex.charui_sabine_s3"
+    "image": "/images/icons/65px-Unit-Character-Sabine_Wren-portrait.png"
   },
   {
     "id": "swgoh-sanastarros",
@@ -3092,7 +3092,7 @@ export const catalogCharacters: Character[] = [
       "Scoundrel",
       "Smuggler"
     ],
-    "image": "tex.charui_sanastarros"
+    "image": "/images/icons/65px-Unit-Character-Sana_Starros-portrait.png"
   },
   {
     "id": "swgoh-sateleshan",
@@ -3104,7 +3104,7 @@ export const catalogCharacters: Character[] = [
       "Jedi",
       "Old Republic"
     ],
-    "image": "tex.charui_sateleshan"
+    "image": ""
   },
   {
     "id": "swgoh-savageopress",
@@ -3115,7 +3115,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Sith"
     ],
-    "image": "tex.charui_savageopress"
+    "image": "/images/icons/65px-Unit-Character-Savage_Opress-portrait.png"
   },
   {
     "id": "swgoh-sawgerrera",
@@ -3127,7 +3127,7 @@ export const catalogCharacters: Character[] = [
       "Rebel",
       "Rebel Fighter"
     ],
-    "image": "tex.charui_sawgerrera"
+    "image": "/images/icons/65px-Unit-Character-Saw_Gerrera-portrait.png"
   },
   {
     "id": "swgoh-scarifrebel",
@@ -3140,7 +3140,7 @@ export const catalogCharacters: Character[] = [
       "Rebel Fighter",
       "Rogue One"
     ],
-    "image": "tex.charui_rebel_scarif"
+    "image": "/images/icons/65px-Unit-Character-Scarif_Rebel_Pathfinder-portrait.png"
   },
   {
     "id": "swgoh-scouttrooper_v3",
@@ -3153,7 +3153,7 @@ export const catalogCharacters: Character[] = [
       "Imperial Remnant",
       "Imperial Trooper"
     ],
-    "image": "tex.charui_trooperscout"
+    "image": "/images/icons/65px-Unit-Character-Scout_Trooper-portrait.png"
   },
   {
     "id": "swgoh-secondsister",
@@ -3166,7 +3166,7 @@ export const catalogCharacters: Character[] = [
       "Inquisitorius",
       "Unaligned Force User"
     ],
-    "image": "tex.charui_secondsister"
+    "image": "/images/icons/65px-Unit-Character-Second_Sister-portrait.png"
   },
   {
     "id": "swgoh-seventhsister",
@@ -3179,7 +3179,7 @@ export const catalogCharacters: Character[] = [
       "Inquisitorius",
       "Unaligned Force User"
     ],
-    "image": "tex.charui_seventhsister"
+    "image": "/images/icons/65px-Unit-Character-Seventh_Sister-portrait.png"
   },
   {
     "id": "swgoh-shaakti",
@@ -3192,7 +3192,7 @@ export const catalogCharacters: Character[] = [
       "Jedi",
       "Jedi Vanguard"
     ],
-    "image": "tex.charui_shaakti"
+    "image": "/images/icons/65px-Unit-Character-Shaak_Ti-portrait.png"
   },
   {
     "id": "swgoh-shinhati",
@@ -3204,7 +3204,7 @@ export const catalogCharacters: Character[] = [
       "Mercenary",
       "Unaligned Force User"
     ],
-    "image": "tex.charui_shinhati"
+    "image": ""
   },
   {
     "id": "swgoh-shoretrooper",
@@ -3216,7 +3216,7 @@ export const catalogCharacters: Character[] = [
       "Empire",
       "Imperial Trooper"
     ],
-    "image": "tex.charui_troopershore"
+    "image": "/images/icons/65px-Unit-Character-Shoretrooper-portrait.png"
   },
   {
     "id": "swgoh-sithassassin",
@@ -3228,7 +3228,7 @@ export const catalogCharacters: Character[] = [
       "Sith",
       "Sith Empire"
     ],
-    "image": "tex.charui_sithassassin"
+    "image": "/images/icons/65px-Unit-Character-Sith_Assassin-portrait.png"
   },
   {
     "id": "swgoh-sithtrooper",
@@ -3240,7 +3240,7 @@ export const catalogCharacters: Character[] = [
       "Sith",
       "Sith Empire"
     ],
-    "image": "tex.charui_sithtrooper"
+    "image": "/images/icons/65px-Unit-Character-Sith_Empire_Trooper-portrait.png"
   },
   {
     "id": "swgoh-sithpalpatine",
@@ -3253,7 +3253,7 @@ export const catalogCharacters: Character[] = [
       "Galactic Legend",
       "Sith"
     ],
-    "image": "tex.charui_espalpatine_pre"
+    "image": "/images/icons/65px-Unit-Character-Sith_Eternal_Emperor-portrait.png"
   },
   {
     "id": "swgoh-sithmarauder",
@@ -3265,7 +3265,7 @@ export const catalogCharacters: Character[] = [
       "Sith",
       "Sith Empire"
     ],
-    "image": "tex.charui_sithmarauder"
+    "image": "/images/icons/65px-Unit-Character-Sith_Marauder-portrait.png"
   },
   {
     "id": "swgoh-fosithtrooper",
@@ -3277,7 +3277,7 @@ export const catalogCharacters: Character[] = [
       "First Order",
       "Sith"
     ],
-    "image": "tex.charui_firstorder_sithtrooper"
+    "image": "/images/icons/65px-Unit-Character-Sith_Trooper-portrait.png"
   },
   {
     "id": "swgoh-undercoverlando",
@@ -3290,7 +3290,7 @@ export const catalogCharacters: Character[] = [
       "Scoundrel",
       "Smuggler"
     ],
-    "image": "tex.charui_undercoverlando"
+    "image": "/images/icons/65px-Unit-Character-Skiff_Guard_(Lando_Calrissian)-portrait.png"
   },
   {
     "id": "swgoh-sm33",
@@ -3303,7 +3303,7 @@ export const catalogCharacters: Character[] = [
       "Pirate",
       "Scoundrel"
     ],
-    "image": "tex.charui_sm33"
+    "image": ""
   },
   {
     "id": "swgoh-snowtrooper",
@@ -3316,7 +3316,7 @@ export const catalogCharacters: Character[] = [
       "Imperial Trooper",
       "Imperial Remnant"
     ],
-    "image": "tex.charui_troopersnow"
+    "image": "/images/icons/65px-Unit-Character-Snowtrooper-portrait.png"
   },
   {
     "id": "swgoh-remnantsnowcommander",
@@ -3330,7 +3330,7 @@ export const catalogCharacters: Character[] = [
       "Imperial Trooper",
       "Droid Destruction Raid"
     ],
-    "image": "tex.charui_remnantsnowcommander"
+    "image": ""
   },
   {
     "id": "swgoh-stap",
@@ -3342,7 +3342,7 @@ export const catalogCharacters: Character[] = [
       "Droid",
       "Separatist"
     ],
-    "image": "tex.charui_stap"
+    "image": "/images/icons/65px-Unit-Character-STAP-portrait.png"
   },
   {
     "id": "swgoh-starkiller",
@@ -3353,7 +3353,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Unaligned Force User"
     ],
-    "image": "tex.charui_starkiller"
+    "image": "/images/icons/65px-Unit-Character-Starkiller-portrait.png"
   },
   {
     "id": "swgoh-stormtrooper",
@@ -3366,7 +3366,7 @@ export const catalogCharacters: Character[] = [
       "Imperial Remnant",
       "Imperial Trooper"
     ],
-    "image": "tex.charui_trooperstorm"
+    "image": "/images/icons/65px-Unit-Character-Stormtrooper-portrait.png"
   },
   {
     "id": "swgoh-stormtrooperhan",
@@ -3378,7 +3378,7 @@ export const catalogCharacters: Character[] = [
       "Rebel",
       "Scoundrel"
     ],
-    "image": "tex.charui_trooperstorm_han"
+    "image": "/images/icons/65px-Unit-Character-Stormtrooper_Han-portrait.png"
   },
   {
     "id": "swgoh-stormtrooperluke",
@@ -3390,7 +3390,7 @@ export const catalogCharacters: Character[] = [
       "Rebel",
       "Droid Destruction Raid"
     ],
-    "image": "tex.charui_stormtrooperluke"
+    "image": ""
   },
   {
     "id": "swgoh-sunfac",
@@ -3402,7 +3402,7 @@ export const catalogCharacters: Character[] = [
       "Geonosian",
       "Separatist"
     ],
-    "image": "tex.charui_geonosian_sunfac"
+    "image": "/images/icons/65px-Unit-Character-Sun_Fac-portrait.png"
   },
   {
     "id": "swgoh-supremeleaderkyloren",
@@ -3416,7 +3416,7 @@ export const catalogCharacters: Character[] = [
       "Galactic Legend",
       "Unaligned Force User"
     ],
-    "image": "tex.charui_kyloren_tros"
+    "image": "/images/icons/65px-Unit-Character-Supreme_Leader_Kylo_Ren-portrait.png"
   },
   {
     "id": "swgoh-t3_m4",
@@ -3428,7 +3428,7 @@ export const catalogCharacters: Character[] = [
       "Droid",
       "Old Republic"
     ],
-    "image": "tex.charui_t3m4"
+    "image": "/images/icons/65px-Unit-Character-T3-M4-portrait.png"
   },
   {
     "id": "swgoh-talia",
@@ -3439,7 +3439,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Nightsister"
     ],
-    "image": "tex.charui_nightsister_talia"
+    "image": "/images/icons/65px-Unit-Character-Talia-portrait.png"
   },
   {
     "id": "swgoh-tarfful",
@@ -3450,7 +3450,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Wookiee"
     ],
-    "image": "tex.charui_tarfful"
+    "image": "/images/icons/65px-Unit-Character-Tarfful-portrait.png"
   },
   {
     "id": "swgoh-taronmalicos",
@@ -3461,7 +3461,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Unaligned Force User"
     ],
-    "image": "tex.charui_taronmalicos"
+    "image": "/images/icons/65px-Unit-Character-Taron_Malicos-portrait.png"
   },
   {
     "id": "swgoh-badbatchtech",
@@ -3474,7 +3474,7 @@ export const catalogCharacters: Character[] = [
       "Clone Trooper",
       "Galactic Republic"
     ],
-    "image": "tex.charui_bb_tech"
+    "image": "/images/icons/65px-Unit-Character-Tech-portrait.png"
   },
   {
     "id": "swgoh-teebo",
@@ -3485,7 +3485,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Ewok"
     ],
-    "image": "tex.charui_ewok_teebo"
+    "image": "/images/icons/65px-Unit-Character-Teebo-portrait.png"
   },
   {
     "id": "swgoh-vanguardtempleguard",
@@ -3498,7 +3498,7 @@ export const catalogCharacters: Character[] = [
       "Jedi",
       "Jedi Vanguard"
     ],
-    "image": "tex.charui_vanguardtempleguard"
+    "image": ""
   },
   {
     "id": "swgoh-armorer",
@@ -3509,7 +3509,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Mandalorian"
     ],
-    "image": "tex.charui_armorer"
+    "image": "/images/icons/65px-Unit-Character-The_Armorer-portrait.png"
   },
   {
     "id": "swgoh-themandalorian",
@@ -3522,7 +3522,7 @@ export const catalogCharacters: Character[] = [
       "Mandalorian",
       "Scoundrel"
     ],
-    "image": "tex.charui_mandalorian"
+    "image": "/images/icons/65px-Unit-Character-The_Mandalorian-portrait.png"
   },
   {
     "id": "swgoh-themandalorianbeskararmor",
@@ -3535,7 +3535,7 @@ export const catalogCharacters: Character[] = [
       "Mercenary",
       "Scoundrel"
     ],
-    "image": "tex.charui_mandobeskar"
+    "image": "/images/icons/65px-Unit-Character-The_Mandalorian_(Beskar_Armor)-portrait.png"
   },
   {
     "id": "swgoh-stranger",
@@ -3546,7 +3546,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Sith"
     ],
-    "image": "tex.charui_stranger"
+    "image": ""
   },
   {
     "id": "swgoh-thirdsister",
@@ -3559,7 +3559,7 @@ export const catalogCharacters: Character[] = [
       "Inquisitorius",
       "Unaligned Force User"
     ],
-    "image": "tex.charui_thirdsister"
+    "image": "/images/icons/65px-Unit-Character-Third_Sister-portrait.png"
   },
   {
     "id": "swgoh-c3pochewbacca",
@@ -3572,7 +3572,7 @@ export const catalogCharacters: Character[] = [
       "Rebel",
       "Wookiee"
     ],
-    "image": "tex.charui_chewbacca_c3po"
+    "image": "/images/icons/65px-Unit-Character-Threepio_&_Chewie-portrait.png"
   },
   {
     "id": "swgoh-tiefighterpilot",
@@ -3584,7 +3584,7 @@ export const catalogCharacters: Character[] = [
       "Empire",
       "Imperial Remnant"
     ],
-    "image": "tex.charui_tiepilot"
+    "image": "/images/icons/65px-Unit-Character-TIE_Fighter_Pilot-portrait.png"
   },
   {
     "id": "swgoh-tuskenchieftain",
@@ -3595,7 +3595,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Tusken"
     ],
-    "image": "tex.charui_tuskenchieftain"
+    "image": "/images/icons/65px-Unit-Character-Tusken_Chieftain-portrait.png"
   },
   {
     "id": "swgoh-tuskenraider",
@@ -3606,7 +3606,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Tusken"
     ],
-    "image": "tex.charui_tuskenraider"
+    "image": "/images/icons/65px-Unit-Character-Tusken_Raider-portrait.png"
   },
   {
     "id": "swgoh-tuskenshaman",
@@ -3617,7 +3617,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Tusken"
     ],
-    "image": "tex.charui_tuskenshaman"
+    "image": "/images/icons/65px-Unit-Character-Tusken_Shaman-portrait.png"
   },
   {
     "id": "swgoh-tuskenhuntress",
@@ -3628,7 +3628,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Tusken"
     ],
-    "image": "tex.charui_tuskenhuntress"
+    "image": "/images/icons/65px-Unit-Character-Tusken_Warrior-portrait.png"
   },
   {
     "id": "swgoh-ugnaught",
@@ -3637,7 +3637,7 @@ export const catalogCharacters: Character[] = [
     "alignment": "light",
     "role": "Support",
     "factions": [],
-    "image": "tex.charui_ugnaught"
+    "image": "/images/icons/65px-Unit-Character-Ugnaught-portrait.png"
   },
   {
     "id": "swgoh-urorrurrr",
@@ -3648,7 +3648,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Tusken"
     ],
-    "image": "tex.charui_urorrurrr"
+    "image": "/images/icons/65px-Unit-Character-URoRRuR'R'R-portrait.png"
   },
   {
     "id": "swgoh-youngchewbacca",
@@ -3662,7 +3662,7 @@ export const catalogCharacters: Character[] = [
       "Smuggler",
       "Wookiee"
     ],
-    "image": "tex.charui_chewbacca_vandor"
+    "image": "/images/icons/65px-Unit-Character-Vandor_Chewbacca-portrait.png"
   },
   {
     "id": "swgoh-vane",
@@ -3674,7 +3674,7 @@ export const catalogCharacters: Character[] = [
       "Pirate",
       "Scoundrel"
     ],
-    "image": "tex.charui_vane"
+    "image": ""
   },
   {
     "id": "swgoh-vel",
@@ -3687,7 +3687,7 @@ export const catalogCharacters: Character[] = [
       "Rebel Fighter",
       "Droid Destruction Raid"
     ],
-    "image": "tex.charui_vel"
+    "image": ""
   },
   {
     "id": "swgoh-smugglerchewbacca",
@@ -3701,7 +3701,7 @@ export const catalogCharacters: Character[] = [
       "Wookiee",
       "Smuggler"
     ],
-    "image": "tex.charui_tfa_chewbacca"
+    "image": "/images/icons/65px-Unit-Character-Veteran_Smuggler_Chewbacca-portrait.png"
   },
   {
     "id": "swgoh-smugglerhan",
@@ -3715,7 +3715,7 @@ export const catalogCharacters: Character[] = [
       "Scoundrel",
       "Smuggler"
     ],
-    "image": "tex.charui_tfa_han"
+    "image": "/images/icons/65px-Unit-Character-Veteran_Smuggler_Han_Solo-portrait.png"
   },
   {
     "id": "swgoh-visasmarr",
@@ -3726,7 +3726,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Unaligned Force User"
     ],
-    "image": "tex.charui_visas"
+    "image": "/images/icons/65px-Unit-Character-Visas_Marr-portrait.png"
   },
   {
     "id": "swgoh-wampa",
@@ -3735,7 +3735,7 @@ export const catalogCharacters: Character[] = [
     "alignment": "dark",
     "role": "Attacker",
     "factions": [],
-    "image": "tex.charui_wampa"
+    "image": "/images/icons/65px-Unit-Character-Wampa-portrait.png"
   },
   {
     "id": "swgoh-wattambor",
@@ -3746,7 +3746,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Separatist"
     ],
-    "image": "tex.charui_wattambor"
+    "image": "/images/icons/65px-Unit-Character-Wat_Tambor-portrait.png"
   },
   {
     "id": "swgoh-wedgeantilles",
@@ -3758,7 +3758,7 @@ export const catalogCharacters: Character[] = [
       "Rebel",
       "Rebel Fighter"
     ],
-    "image": "tex.charui_rebelpilot_wedge"
+    "image": "/images/icons/65px-Unit-Character-Wedge_Antilles-portrait.png"
   },
   {
     "id": "swgoh-wicket",
@@ -3769,7 +3769,7 @@ export const catalogCharacters: Character[] = [
     "factions": [
       "Ewok"
     ],
-    "image": "tex.charui_ewok_wicket"
+    "image": "/images/icons/65px-Unit-Character-Wicket-portrait.png"
   },
   {
     "id": "swgoh-badbatchwrecker",
@@ -3782,7 +3782,7 @@ export const catalogCharacters: Character[] = [
       "Clone Trooper",
       "Galactic Republic"
     ],
-    "image": "tex.charui_bb_wrecker"
+    "image": "/images/icons/65px-Unit-Character-Wrecker-portrait.png"
   },
   {
     "id": "swgoh-wreckers3",
@@ -3794,7 +3794,7 @@ export const catalogCharacters: Character[] = [
       "Bad Batch",
       "Mercenary"
     ],
-    "image": "tex.charui_wreckers3"
+    "image": ""
   },
   {
     "id": "swgoh-yodachewbacca",
@@ -3808,7 +3808,7 @@ export const catalogCharacters: Character[] = [
       "Wookiee",
       "Droid Destruction Raid"
     ],
-    "image": "tex.charui_yodachewbacca"
+    "image": ""
   },
   {
     "id": "swgoh-younghan",
@@ -3821,7 +3821,7 @@ export const catalogCharacters: Character[] = [
       "Scoundrel",
       "Smuggler"
     ],
-    "image": "tex.charui_han_young"
+    "image": "/images/icons/65px-Unit-Character-Young_Han_Solo-portrait.png"
   },
   {
     "id": "swgoh-younglando",
@@ -3834,7 +3834,7 @@ export const catalogCharacters: Character[] = [
       "Scoundrel",
       "Smuggler"
     ],
-    "image": "tex.charui_younglando"
+    "image": "/images/icons/65px-Unit-Character-Young_Lando_Calrissian-portrait.png"
   },
   {
     "id": "swgoh-zaalbar",
@@ -3848,7 +3848,7 @@ export const catalogCharacters: Character[] = [
       "Scoundrel",
       "Wookiee"
     ],
-    "image": "tex.charui_zaalbar"
+    "image": "/images/icons/65px-Unit-Character-Zaalbar-portrait.png"
   },
   {
     "id": "swgoh-zamwesell",
@@ -3861,7 +3861,7 @@ export const catalogCharacters: Character[] = [
       "Mercenary",
       "Scoundrel"
     ],
-    "image": "tex.charui_zamwesell"
+    "image": "/images/icons/65px-Unit-Character-Zam_Wesell-portrait.png"
   },
   {
     "id": "swgoh-rangerzeb",
@@ -3873,7 +3873,7 @@ export const catalogCharacters: Character[] = [
       "New Republic",
       "Droid Destruction Raid"
     ],
-    "image": "tex.charui_rangerzeb"
+    "image": ""
   },
   {
     "id": "swgoh-zoriibliss_v2",
@@ -3886,7 +3886,7 @@ export const catalogCharacters: Character[] = [
       "Scoundrel",
       "Smuggler"
     ],
-    "image": "tex.charui_zoriibliss"
+    "image": "/images/icons/65px-Unit-Character-Zorii_Bliss-portrait.png"
   },
   {
     "id": "swgoh-zuckuss",
@@ -3900,13 +3900,13 @@ export const catalogCharacters: Character[] = [
       "Unaligned Force User",
       "Droid Destruction Raid"
     ],
-    "image": "tex.charui_zuckuss"
+    "image": ""
   },
   {
     "id": "swgoh-glahsokatano",
     "name": "Ahsoka Tano",
     "short": "AT",
-    "image": "tex.charui_ahsokatanogray",
+    "image": "",
     "alignment": "light",
     "role": "Tank",
     "galacticLegend": true,
@@ -3941,7 +3941,7 @@ export const ships: Ship[] = [
     "id": "swgoh-jedistarfighterahsokatano",
     "name": "Ahsoka Tano's Jedi Starfighter",
     "short": "ATS",
-    "image": "tex.charui_jedi_fighter_ahsoka",
+    "image": "/images/icons/50px-Unit-Ship-Ahsoka_Tano's_Jedi_Starfighter-portrait.png",
     "capitalShip": false,
     "alignment": "light",
     "factions": []
@@ -3950,7 +3950,7 @@ export const ships: Ship[] = [
     "id": "swgoh-jedistarfighteranakin",
     "name": "Anakin's Eta-2 Starfighter",
     "short": "ASE",
-    "image": "tex.charui_jedi_fighter_anakin",
+    "image": "/images/icons/50px-Unit-Ship-Anakin's_Eta-2_Starfighter-portrait.png",
     "capitalShip": false,
     "alignment": "light",
     "factions": []
@@ -3959,7 +3959,7 @@ export const ships: Ship[] = [
     "id": "swgoh-sithbomber",
     "name": "B-28 Extinction-class Bomber",
     "short": "B2E",
-    "image": "tex.charui_b28extinctionclassbomber",
+    "image": "/images/icons/50px-Unit-Ship-B-28_Extinction-class_Bomber-portrait.png",
     "capitalShip": false,
     "alignment": "dark",
     "factions": []
@@ -3968,7 +3968,7 @@ export const ships: Ship[] = [
     "id": "swgoh-xwingred3",
     "name": "Biggs Darklighter's X-wing",
     "short": "BDS",
-    "image": "tex.charui_xwing_red3",
+    "image": "/images/icons/50px-Unit-Ship-Biggs_Darklighter's_X-wing-portrait.png",
     "capitalShip": false,
     "alignment": "light",
     "factions": []
@@ -3977,7 +3977,7 @@ export const ships: Ship[] = [
     "id": "swgoh-uwingscarif",
     "name": "Bistan's U-wing",
     "short": "BSU",
-    "image": "tex.charui_uwing",
+    "image": "/images/icons/50px-Unit-Ship-Bistan's_U-wing-portrait.png",
     "capitalShip": false,
     "alignment": "light",
     "factions": []
@@ -3986,7 +3986,7 @@ export const ships: Ship[] = [
     "id": "swgoh-ywingclonewars",
     "name": "BTL-B Y-wing Starfighter",
     "short": "BBY",
-    "image": "tex.charui_ywing_btlb",
+    "image": "",
     "capitalShip": false,
     "alignment": "light",
     "factions": []
@@ -3995,7 +3995,7 @@ export const ships: Ship[] = [
     "id": "swgoh-uwingrogueone",
     "name": "Cassian's U-wing",
     "short": "CSU",
-    "image": "tex.charui_uwing_hero",
+    "image": "/images/icons/50px-Unit-Ship-Cassian's_U-wing-portrait.png",
     "capitalShip": false,
     "alignment": "light",
     "factions": []
@@ -4004,7 +4004,7 @@ export const ships: Ship[] = [
     "id": "swgoh-capitalchimaera",
     "name": "Chimaera",
     "short": "CHI",
-    "image": "tex.charui_chimaera",
+    "image": "/images/icons/50px-Unit-Ship-Chimaera-portrait.png",
     "capitalShip": true,
     "alignment": "dark",
     "factions": []
@@ -4013,7 +4013,7 @@ export const ships: Ship[] = [
     "id": "swgoh-arc170clonesergeant",
     "name": "Clone Sergeant's ARC-170",
     "short": "CSS",
-    "image": "tex.charui_arc170",
+    "image": "/images/icons/50px-Unit-Ship-Clone_Sergeant's_ARC-170-portrait.png",
     "capitalShip": false,
     "alignment": "light",
     "factions": []
@@ -4022,7 +4022,7 @@ export const ships: Ship[] = [
     "id": "swgoh-comeuppance",
     "name": "Comeuppance",
     "short": "COM",
-    "image": "tex.charui_comeuppance",
+    "image": "/images/icons/50px-Unit-Ship-Comeuppance-portrait.png",
     "capitalShip": false,
     "alignment": "light",
     "factions": []
@@ -4031,7 +4031,7 @@ export const ships: Ship[] = [
     "id": "swgoh-fotf_devastator",
     "name": "Devastator",
     "short": "DEV",
-    "image": "tex.charui_stardestroyer_vader",
+    "image": "",
     "capitalShip": true,
     "alignment": "dark",
     "factions": []
@@ -4040,7 +4040,7 @@ export const ships: Ship[] = [
     "id": "swgoh-ebonhawk",
     "name": "Ebon Hawk",
     "short": "EH",
-    "image": "tex.charui_ebonhawk",
+    "image": "/images/icons/50px-Unit-Ship-Ebon_Hawk-portrait.png",
     "capitalShip": false,
     "alignment": "light",
     "factions": []
@@ -4049,7 +4049,7 @@ export const ships: Ship[] = [
     "id": "swgoh-emperorsshuttle",
     "name": "Emperor's Shuttle",
     "short": "ESS",
-    "image": "tex.charui_imperialshuttle",
+    "image": "/images/icons/50px-Unit-Ship-Emperor's_Shuttle-portrait.png",
     "capitalShip": false,
     "alignment": "dark",
     "factions": []
@@ -4058,7 +4058,7 @@ export const ships: Ship[] = [
     "id": "swgoh-capitaljedicruiser",
     "name": "Endurance",
     "short": "END",
-    "image": "tex.charui_venator",
+    "image": "/images/icons/50px-Unit-Ship-Endurance-portrait.png",
     "capitalShip": true,
     "alignment": "light",
     "factions": []
@@ -4067,7 +4067,7 @@ export const ships: Ship[] = [
     "id": "swgoh-capitalexecutor",
     "name": "Executor",
     "short": "EXE",
-    "image": "tex.charui_executor",
+    "image": "",
     "capitalShip": true,
     "alignment": "dark",
     "factions": []
@@ -4076,7 +4076,7 @@ export const ships: Ship[] = [
     "id": "swgoh-capitalstardestroyer",
     "name": "Executrix",
     "short": "EXE",
-    "image": "tex.charui_stardestroyer",
+    "image": "/images/icons/50px-Unit-Ship-Executrix-portrait.png",
     "capitalShip": true,
     "alignment": "dark",
     "factions": []
@@ -4085,7 +4085,7 @@ export const ships: Ship[] = [
     "id": "swgoh-capitalfinalizer",
     "name": "Finalizer",
     "short": "FIN",
-    "image": "tex.charui_finalizer",
+    "image": "/images/icons/50px-Unit-Ship-Finalizer-portrait.png",
     "capitalShip": true,
     "alignment": "dark",
     "factions": []
@@ -4094,7 +4094,7 @@ export const ships: Ship[] = [
     "id": "swgoh-tiefighterfosf",
     "name": "First Order SF TIE Fighter",
     "short": "FOS",
-    "image": "tex.charui_fosf_tie_fighter",
+    "image": "/images/icons/50px-Unit-Ship-First_Order_SF_TIE_Fighter-portrait.png",
     "capitalShip": false,
     "alignment": "dark",
     "factions": []
@@ -4103,7 +4103,7 @@ export const ships: Ship[] = [
     "id": "swgoh-tiefighterfirstorder",
     "name": "First Order TIE Fighter",
     "short": "FOT",
-    "image": "tex.charui_firstorder_tiefighter",
+    "image": "/images/icons/50px-Unit-Ship-First_Order_TIE_Fighter-portrait.png",
     "capitalShip": false,
     "alignment": "dark",
     "factions": []
@@ -4112,7 +4112,7 @@ export const ships: Ship[] = [
     "id": "swgoh-furyclassinterceptor",
     "name": "Fury-class Interceptor",
     "short": "FCI",
-    "image": "tex.charui_furyclassinterceptor",
+    "image": "/images/icons/50px-Unit-Ship-Fury-class_Interceptor-portrait.png",
     "capitalShip": false,
     "alignment": "dark",
     "factions": []
@@ -4121,7 +4121,7 @@ export const ships: Ship[] = [
     "id": "swgoh-gauntletstarfighter",
     "name": "Gauntlet Starfighter",
     "short": "GS",
-    "image": "tex.charui_gauntlet",
+    "image": "/images/icons/50px-Unit-Ship-Gauntlet_Starfighter-portrait.png",
     "capitalShip": false,
     "alignment": "dark",
     "factions": []
@@ -4130,7 +4130,7 @@ export const ships: Ship[] = [
     "id": "swgoh-geonosianstarfighter2",
     "name": "Geonosian Soldier's Starfighter",
     "short": "GSS",
-    "image": "tex.charui_geonosis_fighter_soldier",
+    "image": "/images/icons/50px-Unit-Ship-Geonosian_Soldier's_Starfighter-portrait.png",
     "capitalShip": false,
     "alignment": "dark",
     "factions": []
@@ -4139,7 +4139,7 @@ export const ships: Ship[] = [
     "id": "swgoh-geonosianstarfighter3",
     "name": "Geonosian Spy's Starfighter",
     "short": "GSS",
-    "image": "tex.charui_geonosis_fighter_spy",
+    "image": "/images/icons/50px-Unit-Ship-Geonosian_Spy's_Starfighter-portrait.png",
     "capitalShip": false,
     "alignment": "dark",
     "factions": []
@@ -4148,7 +4148,7 @@ export const ships: Ship[] = [
     "id": "swgoh-ghost",
     "name": "Ghost",
     "short": "GHO",
-    "image": "tex.charui_ghost",
+    "image": "/images/icons/50px-Unit-Ship-Ghost-portrait.png",
     "capitalShip": false,
     "alignment": "light",
     "factions": []
@@ -4157,7 +4157,7 @@ export const ships: Ship[] = [
     "id": "swgoh-jkl_gr75",
     "name": "GR-75",
     "short": "G7",
-    "image": "tex.charui_gr75",
+    "image": "",
     "capitalShip": false,
     "alignment": "light",
     "factions": []
@@ -4166,7 +4166,7 @@ export const ships: Ship[] = [
     "id": "swgoh-millenniumfalcon",
     "name": "Han's Millennium Falcon",
     "short": "HSM",
-    "image": "tex.charui_mfalcon",
+    "image": "/images/icons/50px-Unit-Ship-Han's_Millennium_Falcon-portrait.png",
     "capitalShip": false,
     "alignment": "light",
     "factions": []
@@ -4175,7 +4175,7 @@ export const ships: Ship[] = [
     "id": "swgoh-capitalmoncalamaricruiser",
     "name": "Home One",
     "short": "HO",
-    "image": "tex.charui_moncalamarilibertycruiser",
+    "image": "/images/icons/50px-Unit-Ship-Home_One-portrait.png",
     "capitalShip": true,
     "alignment": "light",
     "factions": []
@@ -4184,7 +4184,7 @@ export const ships: Ship[] = [
     "id": "swgoh-houndstooth",
     "name": "Hound's Tooth",
     "short": "HST",
-    "image": "tex.charui_houndstooth",
+    "image": "/images/icons/50px-Unit-Ship-Hound's_Tooth-portrait.png",
     "capitalShip": false,
     "alignment": "dark",
     "factions": []
@@ -4193,7 +4193,7 @@ export const ships: Ship[] = [
     "id": "swgoh-hyenabomber",
     "name": "Hyena Bomber",
     "short": "HB",
-    "image": "tex.charui_hyenabomber",
+    "image": "",
     "capitalShip": false,
     "alignment": "dark",
     "factions": []
@@ -4202,7 +4202,7 @@ export const ships: Ship[] = [
     "id": "swgoh-ig2000",
     "name": "IG-2000",
     "short": "I2",
-    "image": "tex.charui_ig2000",
+    "image": "/images/icons/50px-Unit-Ship-IG-2000-portrait.png",
     "capitalShip": false,
     "alignment": "dark",
     "factions": []
@@ -4211,7 +4211,7 @@ export const ships: Ship[] = [
     "id": "swgoh-tiebomberimperial",
     "name": "Imperial TIE Bomber",
     "short": "ITB",
-    "image": "tex.charui_tiebomber",
+    "image": "",
     "capitalShip": false,
     "alignment": "dark",
     "factions": []
@@ -4220,7 +4220,7 @@ export const ships: Ship[] = [
     "id": "swgoh-tiefighterimperial",
     "name": "Imperial TIE Fighter",
     "short": "ITF",
-    "image": "tex.charui_tiefighter",
+    "image": "/images/icons/50px-Unit-Ship-Imperial_TIE_Fighter-portrait.png",
     "capitalShip": false,
     "alignment": "dark",
     "factions": []
@@ -4229,7 +4229,7 @@ export const ships: Ship[] = [
     "id": "swgoh-jedistarfighterconsular",
     "name": "Jedi Consular's Starfighter",
     "short": "JCS",
-    "image": "tex.charui_jedi_fighter",
+    "image": "/images/icons/50px-Unit-Ship-Jedi_Consular's_Starfighter-portrait.png",
     "capitalShip": false,
     "alignment": "light",
     "factions": []
@@ -4238,7 +4238,7 @@ export const ships: Ship[] = [
     "id": "swgoh-commandshuttle",
     "name": "Kylo Ren's Command Shuttle",
     "short": "KRS",
-    "image": "tex.charui_upsilon_shuttle_kylo",
+    "image": "/images/icons/50px-Unit-Ship-Kylo_Ren's_Command_Shuttle-portrait.png",
     "capitalShip": false,
     "alignment": "dark",
     "factions": []
@@ -4247,7 +4247,7 @@ export const ships: Ship[] = [
     "id": "swgoh-millenniumfalconpristine",
     "name": "Lando's Millennium Falcon",
     "short": "LSM",
-    "image": "tex.charui_mil_fal_pristine",
+    "image": "/images/icons/50px-Unit-Ship-Lando's_Millennium_Falcon-portrait.png",
     "capitalShip": false,
     "alignment": "light",
     "factions": []
@@ -4256,7 +4256,7 @@ export const ships: Ship[] = [
     "id": "swgoh-capitalleviathan",
     "name": "Leviathan",
     "short": "LEV",
-    "image": "tex.charui_leviathan",
+    "image": "/images/icons/50px-Unit-Ship-Leviathan-portrait.png",
     "capitalShip": true,
     "alignment": "dark",
     "factions": []
@@ -4265,7 +4265,7 @@ export const ships: Ship[] = [
     "id": "swgoh-capitalmalevolence",
     "name": "Malevolence",
     "short": "MAL",
-    "image": "tex.charui_malevolence",
+    "image": "/images/icons/50px-Unit-Ship-Malevolence-portrait.png",
     "capitalShip": true,
     "alignment": "dark",
     "factions": []
@@ -4274,7 +4274,7 @@ export const ships: Ship[] = [
     "id": "swgoh-marauder",
     "name": "Marauder",
     "short": "MAR",
-    "image": "tex.charui_marauder",
+    "image": "",
     "capitalShip": false,
     "alignment": "light",
     "factions": []
@@ -4283,7 +4283,7 @@ export const ships: Ship[] = [
     "id": "swgoh-sithsupremacyclass",
     "name": "Mark VI Interceptor",
     "short": "MVI",
-    "image": "tex.charui_sithsupremacyclass",
+    "image": "/images/icons/50px-Unit-Ship-Mark_VI_Interceptor-portrait.png",
     "capitalShip": false,
     "alignment": "dark",
     "factions": []
@@ -4292,7 +4292,7 @@ export const ships: Ship[] = [
     "id": "swgoh-mg100starfortresssf17",
     "name": "MG-100 StarFortress SF-17",
     "short": "M1S",
-    "image": "tex.charui_mg100",
+    "image": "/images/icons/50px-Unit-Ship-MG-100_StarFortress_SF-17-portrait.png",
     "capitalShip": false,
     "alignment": "light",
     "factions": []
@@ -4301,7 +4301,7 @@ export const ships: Ship[] = [
     "id": "swgoh-capitalnegotiator",
     "name": "Negotiator",
     "short": "NEG",
-    "image": "tex.charui_negotiator",
+    "image": "/images/icons/50px-Unit-Ship-Negotiator-portrait.png",
     "capitalShip": true,
     "alignment": "light",
     "factions": []
@@ -4310,7 +4310,7 @@ export const ships: Ship[] = [
     "id": "swgoh-outrider",
     "name": "Outrider",
     "short": "OUT",
-    "image": "tex.charui_outrider",
+    "image": "/images/icons/50px-Unit-Ship-Outrider-portrait.png",
     "capitalShip": false,
     "alignment": "light",
     "factions": []
@@ -4319,7 +4319,7 @@ export const ships: Ship[] = [
     "id": "swgoh-phantom2",
     "name": "Phantom II",
     "short": "PI",
-    "image": "tex.charui_phantom2",
+    "image": "/images/icons/50px-Unit-Ship-Phantom_II-portrait.png",
     "capitalShip": false,
     "alignment": "light",
     "factions": []
@@ -4328,7 +4328,7 @@ export const ships: Ship[] = [
     "id": "swgoh-bladeofdorin",
     "name": "Plo Koon's Jedi Starfighter",
     "short": "PKS",
-    "image": "tex.charui_jedi_fighter_bladeofdorin",
+    "image": "/images/icons/50px-Unit-Ship-Plo_Koon's_Jedi_Starfighter-portrait.png",
     "capitalShip": false,
     "alignment": "light",
     "factions": []
@@ -4337,7 +4337,7 @@ export const ships: Ship[] = [
     "id": "swgoh-xwingblackone",
     "name": "Poe Dameron's X-wing",
     "short": "PDS",
-    "image": "tex.charui_xwing_blackone",
+    "image": "/images/icons/50px-Unit-Ship-Poe_Dameron's_X-wing-portrait.png",
     "capitalShip": false,
     "alignment": "light",
     "factions": []
@@ -4346,7 +4346,7 @@ export const ships: Ship[] = [
     "id": "swgoh-capitalprofundity",
     "name": "Profundity",
     "short": "PRO",
-    "image": "tex.charui_profundity",
+    "image": "/images/icons/50px-Unit-Ship-Profundity-portrait.png",
     "capitalShip": true,
     "alignment": "light",
     "factions": []
@@ -4355,7 +4355,7 @@ export const ships: Ship[] = [
     "id": "swgoh-punishingone",
     "name": "Punishing One",
     "short": "PO",
-    "image": "tex.charui_punishingone",
+    "image": "",
     "capitalShip": false,
     "alignment": "dark",
     "factions": []
@@ -4364,7 +4364,7 @@ export const ships: Ship[] = [
     "id": "swgoh-capitalraddus",
     "name": "Raddus",
     "short": "RAD",
-    "image": "tex.charui_raddus",
+    "image": "/images/icons/50px-Unit-Ship-Raddus-portrait.png",
     "capitalShip": true,
     "alignment": "light",
     "factions": []
@@ -4373,7 +4373,7 @@ export const ships: Ship[] = [
     "id": "swgoh-ravensclaw",
     "name": "Raven's Claw",
     "short": "RSC",
-    "image": "tex.charui_ravensclaw",
+    "image": "/images/icons/50px-Unit-Ship-Raven's_Claw-portrait.png",
     "capitalShip": false,
     "alignment": "light",
     "factions": []
@@ -4382,7 +4382,7 @@ export const ships: Ship[] = [
     "id": "swgoh-razorcrest",
     "name": "Razor Crest",
     "short": "RC",
-    "image": "tex.charui_razorcrest",
+    "image": "/images/icons/50px-Unit-Ship-Razor_Crest-portrait.png",
     "capitalShip": false,
     "alignment": "light",
     "factions": []
@@ -4391,7 +4391,7 @@ export const ships: Ship[] = [
     "id": "swgoh-bwingrebel",
     "name": "Rebel B-wing",
     "short": "RBW",
-    "image": "tex.charui_bwingrebel",
+    "image": "",
     "capitalShip": false,
     "alignment": "light",
     "factions": []
@@ -4400,7 +4400,7 @@ export const ships: Ship[] = [
     "id": "swgoh-ywingrebel",
     "name": "Rebel Y-wing",
     "short": "RYW",
-    "image": "tex.charui_ywing",
+    "image": "",
     "capitalShip": false,
     "alignment": "light",
     "factions": []
@@ -4409,7 +4409,7 @@ export const ships: Ship[] = [
     "id": "swgoh-xwingresistance",
     "name": "Resistance X-wing",
     "short": "RXW",
-    "image": "tex.charui_xwing_resistance",
+    "image": "/images/icons/50px-Unit-Ship-Resistance_X-wing-portrait.png",
     "capitalShip": false,
     "alignment": "light",
     "factions": []
@@ -4418,7 +4418,7 @@ export const ships: Ship[] = [
     "id": "swgoh-arc170rex",
     "name": "Rex's ARC-170",
     "short": "RSA",
-    "image": "tex.charui_arc170_02",
+    "image": "/images/icons/50px-Unit-Ship-Rex's_ARC-170-portrait.png",
     "capitalShip": false,
     "alignment": "light",
     "factions": []
@@ -4427,7 +4427,7 @@ export const ships: Ship[] = [
     "id": "swgoh-millenniumfalconep7",
     "name": "Rey's Millennium Falcon",
     "short": "RSM",
-    "image": "tex.charui_mfalcon_ep7",
+    "image": "/images/icons/50px-Unit-Ship-Rey's_Millennium_Falcon-portrait.png",
     "capitalShip": false,
     "alignment": "light",
     "factions": []
@@ -4436,7 +4436,7 @@ export const ships: Ship[] = [
     "id": "swgoh-rogueoneship",
     "name": "Rogue One",
     "short": "RO",
-    "image": "tex.charui_rogueoneship",
+    "image": "",
     "capitalShip": false,
     "alignment": "light",
     "factions": []
@@ -4445,7 +4445,7 @@ export const ships: Ship[] = [
     "id": "swgoh-sithinfiltrator",
     "name": "Scimitar",
     "short": "SCI",
-    "image": "tex.charui_sithinfiltrator",
+    "image": "/images/icons/50px-Unit-Ship-Scimitar-portrait.png",
     "capitalShip": false,
     "alignment": "dark",
     "factions": []
@@ -4454,7 +4454,7 @@ export const ships: Ship[] = [
     "id": "swgoh-scythe",
     "name": "Scythe",
     "short": "SCY",
-    "image": "tex.charui_scythe",
+    "image": "/images/icons/50px-Unit-Ship-Scythe-portrait.png",
     "capitalShip": false,
     "alignment": "dark",
     "factions": []
@@ -4463,7 +4463,7 @@ export const ships: Ship[] = [
     "id": "swgoh-sithfighter",
     "name": "Sith Fighter",
     "short": "SF",
-    "image": "tex.charui_sithfighter",
+    "image": "/images/icons/50px-Unit-Ship-Sith_Fighter-portrait.png",
     "capitalShip": false,
     "alignment": "dark",
     "factions": []
@@ -4472,7 +4472,7 @@ export const ships: Ship[] = [
     "id": "swgoh-slave1",
     "name": "Slave I",
     "short": "SI",
-    "image": "tex.charui_slave1",
+    "image": "/images/icons/50px-Unit-Ship-Slave_I-portrait.png",
     "capitalShip": false,
     "alignment": "dark",
     "factions": []
@@ -4481,7 +4481,7 @@ export const ships: Ship[] = [
     "id": "swgoh-geonosianstarfighter1",
     "name": "Sun Fac's Geonosian Starfighter",
     "short": "SFS",
-    "image": "tex.charui_geonosis_fighter_sunfac",
+    "image": "/images/icons/50px-Unit-Ship-Sun_Fac's_Geonosian_Starfighter-portrait.png",
     "capitalShip": false,
     "alignment": "dark",
     "factions": []
@@ -4490,7 +4490,7 @@ export const ships: Ship[] = [
     "id": "swgoh-tieadvanced",
     "name": "TIE Advanced x1",
     "short": "TAX",
-    "image": "tex.charui_tieadvanced",
+    "image": "/images/icons/50px-Unit-Ship-TIE_Advanced_x1-portrait.png",
     "capitalShip": false,
     "alignment": "dark",
     "factions": []
@@ -4499,7 +4499,7 @@ export const ships: Ship[] = [
     "id": "swgoh-tiedagger",
     "name": "TIE Dagger",
     "short": "TD",
-    "image": "tex.charui_tiedagger",
+    "image": "/images/icons/50px-Unit-Ship-TIE_Dagger-portrait.png",
     "capitalShip": false,
     "alignment": "dark",
     "factions": []
@@ -4508,7 +4508,7 @@ export const ships: Ship[] = [
     "id": "swgoh-tiedefender",
     "name": "TIE Defender",
     "short": "TD",
-    "image": "tex.charui_tiedefender",
+    "image": "/images/icons/50px-Unit-Ship-TIE_Defender-portrait.png",
     "capitalShip": false,
     "alignment": "dark",
     "factions": []
@@ -4517,7 +4517,7 @@ export const ships: Ship[] = [
     "id": "swgoh-firstordertieechelon",
     "name": "TIE Echelon",
     "short": "TE",
-    "image": "tex.charui_firstordertieechelon",
+    "image": "/images/icons/50px-Unit-Ship-TIE_Echelon-portrait.png",
     "capitalShip": false,
     "alignment": "dark",
     "factions": []
@@ -4526,7 +4526,7 @@ export const ships: Ship[] = [
     "id": "swgoh-tiereaper",
     "name": "TIE Reaper",
     "short": "TR",
-    "image": "tex.charui_tiereaper",
+    "image": "/images/icons/50px-Unit-Ship-TIE_Reaper-portrait.png",
     "capitalShip": false,
     "alignment": "dark",
     "factions": []
@@ -4535,7 +4535,7 @@ export const ships: Ship[] = [
     "id": "swgoh-tiesilencer",
     "name": "TIE Silencer",
     "short": "TS",
-    "image": "tex.charui_tie_silencer",
+    "image": "/images/icons/50px-Unit-Ship-TIE_Silencer-portrait.png",
     "capitalShip": false,
     "alignment": "dark",
     "factions": []
@@ -4544,7 +4544,7 @@ export const ships: Ship[] = [
     "id": "swgoh-tieinterceptor",
     "name": "TIE/IN Interceptor Prototype",
     "short": "TII",
-    "image": "tex.charui_tie_interceptor_prototype",
+    "image": "",
     "capitalShip": false,
     "alignment": "dark",
     "factions": []
@@ -4553,7 +4553,7 @@ export const ships: Ship[] = [
     "id": "swgoh-umbaranstarfighter",
     "name": "Umbaran Starfighter",
     "short": "US",
-    "image": "tex.charui_umbaran_star_fighter",
+    "image": "/images/icons/50px-Unit-Ship-Umbaran_Starfighter-portrait.png",
     "capitalShip": false,
     "alignment": "light",
     "factions": []
@@ -4562,7 +4562,7 @@ export const ships: Ship[] = [
     "id": "swgoh-vulturedroid_tb",
     "name": "Vulture Droid",
     "short": "VD",
-    "image": "tex.charui_vulturedroid",
+    "image": "",
     "capitalShip": false,
     "alignment": "dark",
     "factions": []
@@ -4571,7 +4571,7 @@ export const ships: Ship[] = [
     "id": "swgoh-xwingred2",
     "name": "Wedge Antilles's X-wing",
     "short": "WAS",
-    "image": "tex.charui_xwing_red2",
+    "image": "/images/icons/50px-Unit-Ship-Wedge_Antilles's_X-wing-portrait.png",
     "capitalShip": false,
     "alignment": "light",
     "factions": []
@@ -4580,7 +4580,7 @@ export const ships: Ship[] = [
     "id": "swgoh-xanadublood",
     "name": "Xanadu Blood",
     "short": "XB",
-    "image": "tex.charui_xanadublood",
+    "image": "/images/icons/50px-Unit-Ship-Xanadu_Blood-portrait.png",
     "capitalShip": false,
     "alignment": "dark",
     "factions": []
