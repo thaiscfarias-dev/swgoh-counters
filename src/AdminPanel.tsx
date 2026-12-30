@@ -47,6 +47,8 @@ export default function AdminPanel({ characters, ships, teams, counters, onSave,
   const [shipSearch, setShipSearch] = useState("");
   const [teamSearch, setTeamSearch] = useState("");
   const [counterSearch, setCounterSearch] = useState("");
+  const [defendingTeamSearch, setDefendingTeamSearch] = useState("");
+  const [attackingTeamSearch, setAttackingTeamSearch] = useState("");
   const [factionFilter, setFactionFilter] = useState("All");
   const [teamForm, setTeamForm] = useState<Team>({ id: "", mode: "GAC", format: "5v5", characterIds: [] });
   const [counterForm, setCounterForm] = useState<Counter>({ id: "", defensiveTeamId: "", attackingTeamId: "", category: "Recommended" });
@@ -62,6 +64,8 @@ export default function AdminPanel({ characters, ships, teams, counters, onSave,
     setShipSearch("");
     setTeamSearch("");
     setCounterSearch("");
+    setDefendingTeamSearch("");
+    setAttackingTeamSearch("");
     setFactionFilter("All");
     setTeamForm({ id: "", mode: "GAC", format: "5v5", characterIds: [] });
     setCounterForm({ id: "", defensiveTeamId: teams[0]?.id ?? "", attackingTeamId: teams[1]?.id ?? teams[0]?.id ?? "", category: "Recommended" });
@@ -148,6 +152,8 @@ export default function AdminPanel({ characters, ships, teams, counters, onSave,
   const filteredShips = shipSearch.trim() ? ships.filter(ship => normalizeSearch(ship.name).includes(normalizeSearch(shipSearch))) : [];
   const filteredTeams = teamSearch.trim() ? teams.filter(team => normalizeSearch(`${teamMembers(team)} ${team.mode} ${team.format}`).includes(normalizeSearch(teamSearch))) : [];
   const filteredCounters = counterSearch.trim() ? counters.filter(counter => normalizeSearch(`${teamMembers(teams.find(team => team.id === counter.attackingTeamId) ?? { characterIds: [] } as Team)} ${teamMembers(teams.find(team => team.id === counter.defensiveTeamId) ?? { characterIds: [] } as Team)} ${counter.category}`).includes(normalizeSearch(counterSearch))) : [];
+  const filteredDefendingTeams = teams.filter(team => normalizeSearch(`${teamMembers(team)} ${team.mode} ${team.format}`).includes(normalizeSearch(defendingTeamSearch)));
+  const filteredAttackingTeams = teams.filter(team => normalizeSearch(`${teamMembers(team)} ${team.mode} ${team.format}`).includes(normalizeSearch(attackingTeamSearch)));
   const filteredCharacters = characters.filter(character => {
     const search = normalizeSearch(characterSearch);
     const matchesSearch = !search || normalizeSearch(character.name).includes(search);
@@ -227,8 +233,16 @@ export default function AdminPanel({ characters, ships, teams, counters, onSave,
           <button className="save-button" disabled={teamForm.characterIds.length < 3 || teamForm.characterIds.length > 5} onClick={saveTeam}><Plus size={16}/>{editingId ? "SAVE TEAM" : "ADD TEAM"}</button>
         </div>}
         {tab === "counters" && <div className="form-fields">
-          <label>DEFENDING TEAM<select value={counterForm.defensiveTeamId} onChange={e=>setCounterForm({...counterForm,defensiveTeamId:e.target.value})}><option value="">Select a defensive team</option>{teams.map(t=><option key={t.id} value={t.id}>{teamMembers(t)} ({t.mode} {t.format})</option>)}</select></label>
-          <label>ATTACKING TEAM<select value={counterForm.attackingTeamId} onChange={e=>setCounterForm({...counterForm,attackingTeamId:e.target.value})}><option value="">Select an attacking team</option>{teams.map(t=><option key={t.id} value={t.id}>{teamMembers(t)} ({t.mode} {t.format})</option>)}</select></label>
+          <label>DEFENDING TEAM
+            <div className="member-search"><Search size={14}/><input value={defendingTeamSearch} onChange={e=>setDefendingTeamSearch(e.target.value)} placeholder="Search defensive team by character..."/></div>
+            <select value={counterForm.defensiveTeamId} onChange={e=>setCounterForm({...counterForm,defensiveTeamId:e.target.value})}><option value="">Select a defensive team</option>{filteredDefendingTeams.map(t=><option key={t.id} value={t.id}>{teamMembers(t)} ({t.mode} {t.format})</option>)}</select>
+            {defendingTeamSearch && filteredDefendingTeams.length===0 && <small className="admin-empty">No defensive teams match this search.</small>}
+          </label>
+          <label>ATTACKING TEAM
+            <div className="member-search"><Search size={14}/><input value={attackingTeamSearch} onChange={e=>setAttackingTeamSearch(e.target.value)} placeholder="Search attacking team by character..."/></div>
+            <select value={counterForm.attackingTeamId} onChange={e=>setCounterForm({...counterForm,attackingTeamId:e.target.value})}><option value="">Select an attacking team</option>{filteredAttackingTeams.map(t=><option key={t.id} value={t.id}>{teamMembers(t)} ({t.mode} {t.format})</option>)}</select>
+            {attackingTeamSearch && filteredAttackingTeams.length===0 && <small className="admin-empty">No attacking teams match this search.</small>}
+          </label>
           <label>CATEGORY<select value={counterForm.category} onChange={e=>setCounterForm({...counterForm,category:e.target.value as CounterCategory})}><option value="Recommended">Recommended</option><option value="Avoid">Avoid</option></select></label>
           <button className="save-button" disabled={!counterForm.defensiveTeamId || !counterForm.attackingTeamId || counterForm.defensiveTeamId === counterForm.attackingTeamId} onClick={saveCounter}><Plus size={16}/>{editingId ? "SAVE COUNTER" : "ADD COUNTER"}</button>
         </div>}
