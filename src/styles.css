@@ -168,3 +168,23 @@ footer b { color: var(--red); }
 .portrait.unknown { border-color: #92999f; border-style: dashed; }
 
 .counter-attacking-team { color: #f2c94c; }
+
+
+/* Searchable multi-select faction dropdowns */
+.faction-picker { display: grid; gap: 7px; }
+.faction-picker-label { color: #92999f; font: 9px 'DM Mono', monospace; letter-spacing: .8px; }
+.faction-dropdown { position: relative; }
+.faction-dropdown > summary { min-height: 39px; display: flex; align-items: center; justify-content: space-between; padding: 9px 10px; border: 1px solid #414950; color: #e9ebec; background: #22272b; cursor: pointer; font: 11px Inter, sans-serif; list-style: none; }
+.faction-dropdown > summary::-webkit-details-marker { display: none; }
+.faction-dropdown[open] > summary { border-color: var(--red); }
+.faction-dropdown-panel { position: absolute; z-index: 20; top: calc(100% + 4px); left: 0; right: 0; padding: 9px; border: 1px solid #414950; background: #22272b; box-shadow: 0 12px 28px #0008; }
+.faction-dropdown-panel .member-search { min-height: 34px; }
+.faction-options { max-height: 190px; overflow-y: auto; display: grid; gap: 2px; padding-top: 7px; }
+.faction-option { display: flex; align-items: center; gap: 8px; padding: 7px 5px; color: #d1d5d8; cursor: pointer; font: 10px Inter, sans-serif; }
+.faction-option:hover { background: #30373d; }
+.faction-option input { accent-color: var(--red); }
+.faction-options > small { padding: 8px 4px; color: #92999f; font-size: 10px; }
+.faction-selected { display: flex; flex-wrap: wrap; gap: 5px; }
+.faction-selected button { padding: 5px 7px; border: 1px solid #555e65; color: #e9ebec; background: #30373d; cursor: pointer; font: 9px Inter, sans-serif; }
+.faction-selected button span { margin-left: 4px; color: #f2c94c; }
+.faction-picker > small { color: #7f8990; font: 8px/1.5 'DM Mono', monospace; }
