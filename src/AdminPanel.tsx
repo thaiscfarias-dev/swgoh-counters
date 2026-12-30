@@ -22,6 +22,8 @@ export default function AdminPanel({ characters, ships, teams, counters, onSave,
   const [characterForm, setCharacterForm] = useState<Character>({ id: "", name: "", short: "", alignment: "light", role: "Attacker" });
   const [factionsInput, setFactionsInput] = useState("");
   const [characterSearch, setCharacterSearch] = useState("");
+  const [catalogCharacterSearch, setCatalogCharacterSearch] = useState("");
+  const [shipSearch, setShipSearch] = useState("");
   const [factionFilter, setFactionFilter] = useState("All");
   const [teamForm, setTeamForm] = useState<Team>({ id: "", name: "", mode: "GAC", format: "5v5", characterIds: [] });
   const [counterForm, setCounterForm] = useState<Counter>({ id: "", defensiveTeamId: "", attackingTeamId: "", category: "Recommended" });
@@ -32,15 +34,17 @@ export default function AdminPanel({ characters, ships, teams, counters, onSave,
     setCharacterForm({ id: "", name: "", short: "", alignment: "light", role: "Attacker" });
     setFactionsInput("");
     setCharacterSearch("");
+    setCatalogCharacterSearch("");
+    setShipSearch("");
     setFactionFilter("All");
     setTeamForm({ id: "", name: "", mode: "GAC", format: "5v5", characterIds: [] });
     setCounterForm({ id: "", defensiveTeamId: teams[0]?.id ?? "", attackingTeamId: teams[1]?.id ?? teams[0]?.id ?? "", category: "Recommended" });
     setShipForm({ id: "", name: "", short: "", capitalShip: false, factions: [] });
   };
-  const beginEditCharacter = (item: Character) => { setTab("characters"); setEditingId(item.id); setCharacterForm({ ...item }); setFactionsInput((item.factions ?? []).join(", ")); };
+  const beginEditCharacter = (item: Character) => { setTab("characters"); setEditingId(item.id); setCatalogCharacterSearch(item.name); setCharacterForm({ ...item }); setFactionsInput((item.factions ?? []).join(", ")); };
   const beginEditTeam = (item: Team) => { setTab("teams"); setEditingId(item.id); setTeamForm({ ...item, characterIds: [...item.characterIds] }); };
   const beginEditCounter = (item: Counter) => { setTab("counters"); setEditingId(item.id); setCounterForm({ ...item }); };
-  const beginEditShip = (item: Ship) => { setTab("ships"); setEditingId(item.id); setShipForm({ ...item }); };
+  const beginEditShip = (item: Ship) => { setTab("ships"); setEditingId(item.id); setShipSearch(item.name); setShipForm({ ...item }); };
 
   const saveCharacter = () => {
     if (!characterForm.name.trim()) return;
@@ -94,6 +98,8 @@ export default function AdminPanel({ characters, ships, teams, counters, onSave,
   const teamName = (id: string) => teams.find(x => x.id === id)?.name ?? "Unknown team";
   const teamMembers = (team: Team) => team.characterIds.map(id => characters.find(character => character.id === id)?.name).filter((name): name is string => Boolean(name)).join(" · ");
   const factionOptions = [...new Set([...factionPresets, ...characters.flatMap(character => character.factions ?? [])])].sort();
+  const filteredCatalogCharacters = catalogCharacterSearch.trim() ? characters.filter(character => normalizeSearch(character.name).includes(normalizeSearch(catalogCharacterSearch))) : [];
+  const filteredShips = shipSearch.trim() ? ships.filter(ship => normalizeSearch(ship.name).includes(normalizeSearch(shipSearch))) : [];
   const filteredCharacters = characters.filter(character => {
     const search = normalizeSearch(characterSearch);
     const matchesSearch = !search || normalizeSearch(character.name).includes(search);
@@ -125,11 +131,15 @@ export default function AdminPanel({ characters, ships, teams, counters, onSave,
     <div className="admin-content">
       <section className="admin-list">
         <div className="admin-list-heading"><div><span className="eyebrow">DATABASE</span><h2>{tab}</h2></div><span>{tab === "characters" ? characters.length : tab === "ships" ? ships.length : tab === "teams" ? teams.length : counters.length} RECORDS</span></div>
-        {tab === "ships" && ships.map(item => <article className="admin-record" key={item.id}><div><strong>{item.name}</strong><small>{item.capitalShip ? "CAPITAL SHIP" : "FIGHTER"}{item.factions?.length ? ` · ${item.factions.join(" · ")}` : ""}</small></div><div className="record-actions"><button onClick={() => beginEditShip(item)} aria-label="Edit ship"><Pencil size={15}/></button><button onClick={() => deleteShip(item.id)} aria-label="Delete ship"><Trash2 size={15}/></button></div></article>)}
-        {tab === "characters" && characters.map(item => <article className="admin-record" key={item.id}><div><strong>{item.name}</strong><small>{item.alignment.toUpperCase()} · {item.role}{item.galacticLegend ? " · GALACTIC LEGEND" : ""}</small></div><div className="record-actions"><button onClick={() => beginEditCharacter(item)} aria-label="Edit character"><Pencil size={15}/></button><button onClick={() => deleteCharacter(item.id)} aria-label="Delete character"><Trash2 size={15}/></button></div></article>)}
+        {tab === "ships" && <label className="member-search catalog-search"><Search size={14}/><input value={shipSearch} onChange={e => setShipSearch(e.target.value)} placeholder="Search ships by name..."/></label>}
+        {tab === "ships" && filteredShips.map(item => <article className="admin-record" key={item.id}><div><strong>{item.name}</strong><small>{item.capitalShip ? "CAPITAL SHIP" : "FIGHTER"}{item.factions?.length ? ` · ${item.factions.join(" · ")}` : ""}</small></div><div className="record-actions"><button onClick={() => beginEditShip(item)} aria-label="Edit ship"><Pencil size={15}/></button><button onClick={() => deleteShip(item.id)} aria-label="Delete ship"><Trash2 size={15}/></button></div></article>)}
+        {tab === "characters" && <label className="member-search catalog-search"><Search size={14}/><input value={catalogCharacterSearch} onChange={e => setCatalogCharacterSearch(e.target.value)} placeholder="Search characters by name..."/></label>}
+        {tab === "characters" && filteredCatalogCharacters.map(item => <article className="admin-record" key={item.id}><div><strong>{item.name}</strong><small>{item.alignment.toUpperCase()} · {item.role}{item.galacticLegend ? " · GALACTIC LEGEND" : ""}</small></div><div className="record-actions"><button onClick={() => beginEditCharacter(item)} aria-label="Edit character"><Pencil size={15}/></button><button onClick={() => deleteCharacter(item.id)} aria-label="Delete character"><Trash2 size={15}/></button></div></article>)}
         {tab === "teams" && teams.map(item => <article className="admin-record" key={item.id}><div><strong>{teamMembers(item) || "No characters"}</strong><small>{item.mode} · {item.format} · {item.characterIds.length} CHARACTERS</small></div><div className="record-actions"><button onClick={() => beginEditTeam(item)} aria-label="Edit team"><Pencil size={15}/></button><button onClick={() => deleteTeam(item.id)} aria-label="Delete team"><Trash2 size={15}/></button></div></article>)}
         {tab === "counters" && counters.map(item => <article className="admin-record" key={item.id}><div><strong>{teamName(item.attackingTeamId)} <span className="record-arrow">→</span> {teamName(item.defensiveTeamId)}</strong><small>{item.category.toUpperCase()}</small></div><div className="record-actions"><button onClick={() => beginEditCounter(item)} aria-label="Edit counter"><Pencil size={15}/></button><button onClick={() => deleteCounter(item.id)} aria-label="Delete counter"><Trash2 size={15}/></button></div></article>)}
         {((tab === "characters" && !characters.length) || (tab === "ships" && !ships.length) || (tab === "teams" && !teams.length) || (tab === "counters" && !counters.length)) && <p className="admin-empty">No records yet. Add the first one using the form.</p>}
+        {tab === "characters" && characters.length > 0 && catalogCharacterSearch.trim() && filteredCatalogCharacters.length === 0 && <p className="admin-empty">No characters match this search.</p>}
+        {tab === "ships" && ships.length > 0 && shipSearch.trim() && filteredShips.length === 0 && <p className="admin-empty">No ships match this search.</p>}
       </section>
       <section className="admin-form">
         <div className="admin-list-heading"><div><span className="eyebrow">{editingId ? "UPDATE RECORD" : "NEW RECORD"}</span><h2>{editingId ? "Edit" : "Add"} {tab.slice(0, -1)}</h2></div>{editingId && <button className="text-button" onClick={resetForms}>CANCEL EDIT</button>}</div>
