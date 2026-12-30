@@ -1,5 +1,6 @@
 import { useMemo, useState } from "react";
-import { Search, ChevronDown, Shield, Crosshair, Database, SlidersHorizontal, Swords, X } from "lucide-react";
+import type { ReactNode } from "react";
+import { Search, Shield, Crosshair, Database, SlidersHorizontal, Swords, X } from "lucide-react";
 
 type Alignment = "light" | "dark" | "neutral";
 type Role = "Support" | "Tank" | "Attacker" | "Healer";
@@ -158,7 +159,7 @@ function App() {
   );
 }
 
-function CounterSection({ title, subtitle, icon, counters, empty }: { title: string; subtitle: string; icon: React.ReactNode; counters: Counter[]; empty: string }) {
+function CounterSection({ title, subtitle, icon, counters, empty }: { title: string; subtitle: string; icon: ReactNode; counters: Counter[]; empty: string }) {
   return (
     <section className="counter-section">
       <div className="counter-heading"><div className="counter-icon">{icon}</div><div><h4>{title}</h4><span>{subtitle}</span></div><b>{counters.length.toString().padStart(2, "0")}</b></div>
