@@ -32,7 +32,7 @@ export default function CharacterTooltip({ character, leader = false, children }
       tabIndex={0}
       aria-label={`${character.name}, ${character.role ?? "Unclassified"}`}
       aria-expanded={pinned}
-      onClick={event => { event.stopPropagation(); setPinned(value => !value); }}
+      onClick={() => setPinned(value => !value)}
       onKeyDown={handleKeyDown}
       onBlur={() => setPinned(false)}
     >
