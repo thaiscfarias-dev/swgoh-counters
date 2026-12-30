@@ -105,6 +105,7 @@ footer b { color: var(--red); }
 @media (max-width: 950px) { .app-shell { padding: 0 28px; } .content-grid { grid-template-columns: 1fr; } .counter-panel { min-height: 0; } }
 @media (max-width: 600px) { .portrait-role { display: block; } .app-shell { padding: 0 16px; } .topbar { height: 70px; } .topbar-right { font-size: 0; } .admin-link { font-size: 9px; } .hero { padding: 55px 0 42px; } .hero p { font-size: 12px; line-height: 1.6; } .filters { gap: 13px; } .filter-label { border: 0; padding: 0; } .filter-group { flex-wrap: wrap; } .filter-group > span { width: 100%; } .squad-card { padding: 13px 10px; } .team-strip { gap: 4px; } .portrait-wrap { width: 48px; flex-basis: 48px; } .portrait { width: 43px; height: 43px; } .portrait.leader { width: 43px; height: 43px; } .leader-wrap { width: 48px; flex-basis: 48px; } .squad-card-top { align-items: flex-start; font-size: 10px; } .mode-tag { white-space: nowrap; font-size: 8px; } footer { align-items: flex-start; flex-direction: column; justify-content: center; padding: 16px 0; } }
 
+
 /* Admin panel */
 .admin-shell { max-width: 1440px; margin: 0 auto; padding: 34px 54px 60px; }
 .admin-header { position: relative; padding: 0 0 28px; border-bottom: 1px solid var(--line); }
@@ -165,7 +166,9 @@ footer b { color: var(--red); }
 @media (max-width: 600px) { .member-filters { grid-template-columns: 1fr; } .member-results { grid-template-columns: 1fr; } }
 
 .portrait.unknown { border-color: #92999f; border-style: dashed; }
+
 .counter-attacking-team { color: #f2c94c; }
+
 
 /* Searchable multi-select faction dropdowns */
 .faction-picker { display: grid; gap: 7px; }
@@ -246,56 +249,4 @@ footer b { color: var(--red); }
   .character-tooltip { left: 50%; bottom: calc(100% + 9px); width: 230px; padding: 13px 14px; }
   .tooltip-name { font-size: 20px; }
   .tooltip-role { font-size: 12px; }
-}
-
-/* Global typography pass: larger, more comfortable reading sizes */
-.hero p { font-size: 16px; line-height: 1.65; }
-.search-panel input { font-size: 16px; }
-.squad-card-top { font-size: 14px; }
-.portrait-name { max-width: 78px; font-size: 10px; line-height: 1.25; }
-.portrait-role { max-width: 78px; font-size: 9px; line-height: 1.25; }
-.counter-heading h4 { font-size: 20px; }
-.counter-heading span { font-size: 10px; }
-.counter-heading b { font-size: 12px; }
-.counter-empty, .empty-state span, .admin-empty { font-size: 13px; }
-.counter-row > span { font-size: 12px; line-height: 1.45; }
-.demo-note { font-size: 10px; }
-.brand small, .topbar-right, .admin-link, .hero-kicker, .search-panel kbd,
-.search-hint, .eyebrow, .mini-label, .result-count, .selected-mode,
-.filter-label, .filter-group, .filter, .mode-tag, .back-button, .text-button,
-.admin-warning, .admin-stats span, .admin-tabs button, .admin-list-heading > span,
-.admin-record small, .form-fields > label, .save-button, .member-picker > span,
-.member-picker > small, .admin-footnote, .member-search input, .member-filters select,
-.member-option small, .form-fields > label > small, .faction-picker-label,
-.faction-dropdown > summary, .faction-option, .faction-selected button,
-.faction-picker > small, .tooltip-kicker, .tooltip-alignment, .tooltip-legend,
-.tooltip-factions span, footer {
-  font-size: 11px;
-}
-.admin-title p { font-size: 15px; line-height: 1.6; }
-.admin-record strong { font-size: 13px; }
-.admin-record small { font-size: 10px; }
-.form-fields input:not([type="checkbox"]), .form-fields select,
-.member-search input, .member-filters select { font-size: 13px; }
-.member-picker p, .member-option, .faction-options > small { font-size: 12px; }
-.member-option small, .form-fields > label > small, .faction-picker > small { font-size: 10px; line-height: 1.5; }
-.faction-selected button { font-size: 11px; }
-.tooltip-role { font-size: 14px; }
-.tooltip-alignment, .tooltip-legend, .tooltip-factions span { font-size: 10px; padding: 5px 7px; }
-.counter-portraits .portrait-name { font-size: 9px; }
-.counter-portraits .portrait-role { font-size: 8px; }
-
-@media (max-width: 600px) {
-  .topbar-right { font-size: 0; }
-  .hero p { font-size: 15px; }
-  .search-panel input { font-size: 15px; }
-  .squad-card-top { font-size: 13px; }
-  .mode-tag { font-size: 10px; }
-  .portrait-name { max-width: 68px; font-size: 9px; }
-  .portrait-role { max-width: 68px; font-size: 8px; }
-  .counter-empty, .empty-state span { font-size: 12px; }
-  .admin-title p { font-size: 14px; }
-  .admin-tabs button { font-size: 10px; }
-  .filter-label, .filter-group, .filter { font-size: 10px; }
-  .tooltip-role { font-size: 13px; }
 }
