@@ -283,3 +283,22 @@ footer b { color: var(--red); }
 .admin-portrait-wrap.character-tooltip-anchor:focus-visible .character-tooltip { opacity: 1; visibility: visible; transform: translate(-50%, 0); }
 .admin-portrait-wrap .character-tooltip { z-index: 30; }
 .admin-portrait-wrap.tooltip-leader .character-tooltip { border-left-color: #d6ad48; }
+
+
+/* Compact horizontal unit preview shared by public and admin tooltips. */
+.character-tooltip .tooltip-main { display: flex; align-items: center; gap: 12px; min-width: 0; }
+.character-tooltip .tooltip-portrait { width: 76px; height: 76px; min-width: 76px; flex: 0 0 76px; display: grid; place-items: center; overflow: hidden; border: 2px solid #59636b; background: #20262b; color: #e1e5e8; font: 700 18px 'Barlow Condensed', sans-serif; }
+.character-tooltip .tooltip-portrait.light { border-color: #4d9bd5; }
+.character-tooltip .tooltip-portrait.dark { border-color: #c83e43; }
+.character-tooltip .tooltip-portrait.neutral, .character-tooltip .tooltip-portrait.unknown { border-color: #92999f; }
+.character-tooltip .tooltip-portrait.legend { border-color: #e5bd4d; }
+.character-tooltip .tooltip-portrait img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.character-tooltip .tooltip-unit-info { display: flex; flex: 1; min-width: 0; flex-direction: column; gap: 5px; }
+.character-tooltip .tooltip-name { font-size: 20px; line-height: 1.05; }
+.character-tooltip .tooltip-meta { margin-top: 1px; }
+.character-tooltip .tooltip-factions { padding-top: 7px; border-top: 1px solid #ffffff18; }
+@media (max-width: 600px) {
+  .character-tooltip { width: 260px; }
+  .character-tooltip .tooltip-portrait { width: 68px; height: 68px; min-width: 68px; flex-basis: 68px; }
+  .character-tooltip .tooltip-name { font-size: 18px; }
+}
