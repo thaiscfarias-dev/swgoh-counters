@@ -55,7 +55,7 @@ function App() {
   const recommendedCounters = selectedCounters.filter(counter => counter.category === "Recommended");
   const avoidedCounters = selectedCounters.filter(counter => counter.category === "Avoid");
 
-  if (adminOpen) return <AdminPanel characters={characters} teams={teams} counters={counters} onBack={() => setAdminOpen(false)} onSave={data => { setCharacters(data.characters); setTeams(data.teams); setCounters(data.counters); setShips(data.ships); }}/>;
+  if (adminOpen) return <AdminPanel characters={characters} ships={ships} teams={teams} counters={counters} onBack={() => setAdminOpen(false)} onSave={data => { setCharacters(data.characters); setTeams(data.teams); setCounters(data.counters); setShips(data.ships); }}/>;
 
   return <main className="app-shell">
     <header className="topbar">
