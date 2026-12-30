@@ -163,3 +163,5 @@ footer b { color: var(--red); }
 .member-option small { color: #7f8990; font: 8px 'DM Mono', monospace; line-height: 1.4; }
 .form-fields > label > small { color: #7f8990; font: 8px/1.5 'DM Mono', monospace; letter-spacing: 0; }
 @media (max-width: 600px) { .member-filters { grid-template-columns: 1fr; } .member-results { grid-template-columns: 1fr; } }
+
+.portrait.unknown { border-color: #92999f; border-style: dashed; }
