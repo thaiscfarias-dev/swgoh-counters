@@ -43,7 +43,7 @@ function App() {
   const [query, setQuery] = useState("Padme");
   const [mode, setMode] = useState<"All" | "GAC" | "TW">("All");
   const [format, setFormat] = useState<"All" | "3v3" | "5v5">("All");
-  const [selectedTeamId, setSelectedTeamId] = useState("padme-5");
+  const [selectedTeamId, setSelectedTeamId] = useState(initialTeams[0]?.id ?? "");
   const teamsById = useMemo(() => Object.fromEntries(teams.map(team => [team.id, team])), [teams]);
 
   const results = useMemo(() => teams.filter(team => {
@@ -85,6 +85,6 @@ function App() {
   </main>;
 }
 function CounterSection({ title, subtitle, icon, counterRecords, teamsById, characters }: { title: string; subtitle: string; icon: ReactNode; counterRecords: Counter[]; teamsById: Record<string, Team>; characters: Character[] }) {
-  return <section className="counter-section"><div className="counter-heading"><div className="counter-icon">{icon}</div><div><h4>{title}</h4><span>{subtitle}</span></div><b>{counterRecords.length.toString().padStart(2,"0")}</b></div>{counterRecords.length===0?<p className="counter-empty">No {title.toLowerCase()} matchups have been registered for this squad yet.</p>:counterRecords.map(counter=>{const attackingTeam=teamsById[counter.attackingTeamId];return attackingTeam?<div className="counter-row" key={counter.id}><span>{attackingTeam.name}</span><div className="counter-portraits"><TeamStrip team={attackingTeam} characters={characters}/></div></div>:null;})}</section>;
+  return <section className="counter-section"><div className="counter-heading"><div className="counter-icon">{icon}</div><div><h4>{title}</h4><span>{subtitle}</span></div><b>{counterRecords.length.toString().padStart(2,"0")}</b></div>{counterRecords.length===0?<p className="counter-empty">No {title.toLowerCase()} matchups have been registered for this squad yet.</p>:counterRecords.map(counter=>{const attackingTeam=teamsById[counter.attackingTeamId];return attackingTeam?<div className="counter-row" key={counter.id}><div className="counter-portraits"><TeamStrip team={attackingTeam} characters={characters}/></div></div>:null;})}</section>;
 }
 export default App;
