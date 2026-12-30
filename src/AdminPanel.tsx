@@ -47,7 +47,10 @@ export default function AdminPanel({ characters, teams, counters, onSave, onBack
   };
   const saveTeam = () => {
     if (!teamForm.name.trim() || teamForm.characterIds.length < 3) return;
-    const item = { ...teamForm, id: editingId || makeId("team"), format: teamForm.mode === "TW" ? "5v5" : teamForm.format };
+    const format = teamForm.mode === "TW" ? "5v5" : teamForm.format;
+    const leader = characters.find(character => character.id === teamForm.characterIds[0]);
+    const generatedName = leader ? `${leader.name} (${teamForm.mode} ${format})` : `${teamForm.mode} ${format} team`;
+    const item = { ...teamForm, id: editingId || makeId("team"), name: generatedName, format };
     onSave({ characters, teams: editingId ? teams.map(x => x.id === editingId ? item : x) : [...teams, item], counters });
     resetForms();
   };
@@ -122,7 +125,6 @@ export default function AdminPanel({ characters, teams, counters, onSave, onBack
           <button className="save-button" onClick={saveCharacter}><Plus size={16}/>{editingId ? "SAVE CHARACTER" : "ADD CHARACTER"}</button>
         </div>}
         {tab === "teams" && <div className="form-fields">
-          <label>TEAM NAME<input value={teamForm.name} onChange={e => setTeamForm({...teamForm, name:e.target.value})} placeholder="e.g. Galactic Republic"/></label>
           <label>GAME MODE<select value={teamForm.mode} onChange={e => setTeamForm({...teamForm, mode:e.target.value as GameMode, format:e.target.value === "TW" ? "5v5" : teamForm.format})}><option value="GAC">Grand Arena (GAC)</option><option value="TW">Territory Wars (TW)</option></select></label>
           {teamForm.mode === "GAC" && <label>FORMAT<select value={teamForm.format} onChange={e => setTeamForm({...teamForm, format:e.target.value as Team["format"], characterIds:e.target.value === "3v3" ? teamForm.characterIds.slice(0,3) : teamForm.characterIds})}><option value="3v3">3v3</option><option value="5v5">5v5</option></select></label>}
           <div className="member-picker"><span>CHARACTERS · SELECT IN LEADER-FIRST ORDER</span><p>The first selected character becomes the leader. Select 3 to 5 characters.</p>
