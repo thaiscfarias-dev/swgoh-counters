@@ -286,6 +286,7 @@ footer b { color: var(--red); }
 .counter-portraits .portrait-role { font-size: 8px; }
 
 @media (max-width: 600px) {
+  .topbar-right { font-size: 0; }
   .hero p { font-size: 15px; }
   .search-panel input { font-size: 15px; }
   .squad-card-top { font-size: 13px; }
