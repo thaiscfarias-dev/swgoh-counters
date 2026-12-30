@@ -1,63 +1,15 @@
 import { useMemo, useState } from "react";
 import type { ReactNode } from "react";
 import { Search, Shield, Crosshair, Database, SlidersHorizontal, Swords, X } from "lucide-react";
+import { characters, counters, teams } from "./data";
+import type { Character, Counter, Team } from "./types";
 
-type Alignment = "light" | "dark" | "neutral";
-type Role = "Support" | "Tank" | "Attacker" | "Healer";
-type Character = {
-  id: string;
-  name: string;
-  short: string;
-  alignment: Alignment;
-  role: Role;
-  galacticLegend?: boolean;
-};
-type Team = {
-  id: string;
-  name: string;
-  mode: "GAC" | "TW";
-  format: "3v3" | "5v5";
-  characters: Character[];
-};
-type Counter = { name: string; characters: Character[] };
+const charactersById = Object.fromEntries(characters.map((character) => [character.id, character]));
+const teamsById = Object.fromEntries(teams.map((team) => [team.id, team]));
 
-const characters: Record<string, Character> = {
-  padme: { id: "padme", name: "Padmé Amidala", short: "PA", alignment: "light", role: "Support" },
-  anakin: { id: "anakin", name: "Jedi Knight Anakin", short: "JA", alignment: "light", role: "Attacker" },
-  ahsoka: { id: "ahsoka", name: "Ahsoka Tano", short: "AT", alignment: "light", role: "Attacker" },
-  kenobi: { id: "kenobi", name: "General Kenobi", short: "GK", alignment: "light", role: "Tank" },
-  c3po: { id: "c3po", name: "C-3PO", short: "3P", alignment: "light", role: "Support" },
-  barriss: { id: "barriss", name: "Barriss Offee", short: "BO", alignment: "light", role: "Healer" },
-  mace: { id: "mace", name: "Mace Windu", short: "MW", alignment: "light", role: "Tank" },
-  rey: { id: "rey", name: "Rey", short: "REY", alignment: "light", role: "Attacker", galacticLegend: true },
-  ben: { id: "ben", name: "Ben Solo", short: "BS", alignment: "light", role: "Attacker" },
-  finn: { id: "finn", name: "Finn", short: "FIN", alignment: "light", role: "Tank" },
-  vader: { id: "vader", name: "Darth Vader", short: "DV", alignment: "dark", role: "Attacker" },
-  palp: { id: "palp", name: "Emperor Palpatine", short: "EP", alignment: "dark", role: "Support" },
-  mara: { id: "mara", name: "Mara Jade", short: "MJ", alignment: "dark", role: "Support" },
-  thrawn: { id: "thrawn", name: "Grand Admiral Thrawn", short: "GAT", alignment: "dark", role: "Support" },
-  kru: { id: "kru", name: "Kylo Ren (Unmasked)", short: "KRU", alignment: "dark", role: "Tank" },
-  hux: { id: "hux", name: "General Hux", short: "HUX", alignment: "dark", role: "Support" },
-};
-
-const teams: Team[] = [
-  { id: "padme-5", name: "Padmé Galactic Republic", mode: "GAC", format: "5v5", characters: [characters.padme, characters.anakin, characters.ahsoka, characters.kenobi, characters.c3po] },
-  { id: "padme-4", name: "Padmé - 4 characters", mode: "GAC", format: "5v5", characters: [characters.padme, characters.anakin, characters.kenobi, characters.barriss] },
-  { id: "padme-3", name: "Padmé Trio", mode: "GAC", format: "3v3", characters: [characters.padme, characters.anakin, characters.ahsoka] },
-  { id: "padme-tw", name: "Padmé Territory War", mode: "TW", format: "5v5", characters: [characters.padme, characters.anakin, characters.ahsoka, characters.mace, characters.barriss] },
-  { id: "rey-5", name: "Rey Resistance", mode: "GAC", format: "5v5", characters: [characters.rey, characters.ben, characters.finn, characters.kenobi, characters.c3po] },
-];
-
-const demoCounters: Record<string, { high: Counter[]; avoid: Counter[] }> = {
-  "padme-5": {
-    high: [{ name: "Empire control", characters: [characters.vader, characters.palp, characters.mara, characters.thrawn, characters.kru] }],
-    avoid: [{ name: "First Order", characters: [characters.kru, characters.hux, characters.thrawn, characters.vader, characters.palp] }],
-  },
-  "padme-4": { high: [], avoid: [] },
-  "padme-3": { high: [], avoid: [] },
-  "padme-tw": { high: [], avoid: [] },
-  "rey-5": { high: [], avoid: [] },
-};
+function getTeamCharacters(team: Team): Character[] {
+  return team.characterIds.map((characterId) => charactersById[characterId]).filter(Boolean);
+}
 
 function Portrait({ character, leader = false }: { character: Character; leader?: boolean }) {
   const border = character.galacticLegend ? "legend" : character.alignment;
@@ -74,9 +26,10 @@ function Portrait({ character, leader = false }: { character: Character; leader?
 }
 
 function TeamStrip({ team }: { team: Team }) {
+  const teamCharacters = getTeamCharacters(team);
   return (
     <div className="team-strip">
-      {team.characters.map((character, index) => (
+      {teamCharacters.map((character, index) => (
         <Portrait key={character.id} character={character} leader={index === 0} />
       ))}
     </div>
@@ -90,14 +43,18 @@ function App() {
   const [selectedTeamId, setSelectedTeamId] = useState("padme-5");
 
   const results = useMemo(() => teams.filter((team) => {
-    const matchesName = team.characters.some((character) =>
-      character.name.toLowerCase().includes(query.trim().toLowerCase()),
+    const matchesName = team.characterIds.some((characterId) =>
+      charactersById[characterId]?.name.toLowerCase().includes(query.trim().toLowerCase()),
     );
     return matchesName && (mode === "All" || team.mode === mode) && (format === "All" || team.format === format);
   }), [query, mode, format]);
 
   const selectedTeam = results.find((team) => team.id === selectedTeamId) ?? results[0];
-  const counters = selectedTeam ? demoCounters[selectedTeam.id] : undefined;
+  const selectedCounters = selectedTeam
+    ? counters.filter((counter) => counter.defensiveTeamId === selectedTeam.id)
+    : [];
+  const recommendedCounters = selectedCounters.filter((counter) => counter.category === "Recommended");
+  const avoidedCounters = selectedCounters.filter((counter) => counter.category === "Avoid");
 
   return (
     <main className="app-shell">
@@ -144,12 +101,12 @@ function App() {
           </section>
 
           <aside className="counter-panel">
-            {selectedTeam && counters ? <>
+            {selectedTeam ? <>
               <div className="panel-top"><div><span className="eyebrow">02 / COUNTER INTELLIGENCE</span><h3>Counter options</h3></div><span className="selected-mode">{selectedTeam.mode} · {selectedTeam.format}</span></div>
               <div className="selected-squad"><span className="mini-label">SELECTED DEFENDING SQUAD</span><TeamStrip team={selectedTeam} /></div>
-              <CounterSection title="High confidence" subtitle="MATCHUPS TO CONSIDER" icon={<Shield size={16} />} counters={counters.high} empty="No high-confidence counters have been registered for this squad yet." />
-              <CounterSection title="Avoid" subtitle="UNFAVOURABLE MATCHUPS" icon={<Crosshair size={16} />} counters={counters.avoid} empty="No avoid recommendations have been registered for this squad yet." />
-              <p className="demo-note">Preview data only. Matchups shown here are illustrative and are not verified game recommendations.</p>
+              <CounterSection title="Recommended" subtitle="SUGGESTED MATCHUPS" icon={<Shield size={16} />} counterRecords={recommendedCounters} />
+              <CounterSection title="Avoid" subtitle="UNFAVOURABLE MATCHUPS" icon={<Crosshair size={16} />} counterRecords={avoidedCounters} />
+              <p className="demo-note">Preview data only. Matchup classifications are manually curated and are not guarantees of victory.</p>
             </> : <div className="empty-state panel-empty"><Database size={28} /><strong>Select a squad</strong><span>Choose a registered squad to inspect its counter options.</span></div>}
           </aside>
         </div>
@@ -159,11 +116,19 @@ function App() {
   );
 }
 
-function CounterSection({ title, subtitle, icon, counters, empty }: { title: string; subtitle: string; icon: ReactNode; counters: Counter[]; empty: string }) {
+function CounterSection({ title, subtitle, icon, counterRecords }: { title: string; subtitle: string; icon: ReactNode; counterRecords: Counter[] }) {
   return (
     <section className="counter-section">
-      <div className="counter-heading"><div className="counter-icon">{icon}</div><div><h4>{title}</h4><span>{subtitle}</span></div><b>{counters.length.toString().padStart(2, "0")}</b></div>
-      {counters.length === 0 ? <p className="counter-empty">{empty}</p> : counters.map((counter) => <div className="counter-row" key={counter.name}><span>{counter.name}</span><div className="counter-portraits">{counter.characters.map((character, index) => <Portrait key={character.id} character={character} leader={index === 0} />)}</div></div>)}
+      <div className="counter-heading"><div className="counter-icon">{icon}</div><div><h4>{title}</h4><span>{subtitle}</span></div><b>{counterRecords.length.toString().padStart(2, "0")}</b></div>
+      {counterRecords.length === 0 ? <p className="counter-empty">No {title.toLowerCase()} matchups have been registered for this squad yet.</p> : counterRecords.map((counter) => {
+        const attackingTeam = teamsById[counter.attackingTeamId];
+        return attackingTeam ? (
+          <div className="counter-row" key={counter.id}>
+            <span>{attackingTeam.name}</span>
+            <div className="counter-portraits"><TeamStrip team={attackingTeam} /></div>
+          </div>
+        ) : null;
+      })}
     </section>
   );
 }
