@@ -26,6 +26,8 @@ function Portrait({ character, leader = false }: { character: Character; leader?
       {character.image ? <img src={character.image} alt="" loading="lazy" /> : <span>{character.short}</span>}
     </div>
     {leader && <span className="leader-tag">L</span>}
+    <span className="portrait-name">{character.name}</span>
+    <span className="portrait-role">{character.role ?? "Unclassified"}</span>
   </CharacterTooltip>;
 }
 function TeamStrip({ team, characters }: { team: Team; characters: Character[] }) {
