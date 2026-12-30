@@ -1,6 +1,6 @@
 import { useState } from "react";
-import { ArrowLeft, Plus, Pencil, Trash2, Users, Shield, Swords } from "lucide-react";
-import type { Character, Counter, GameMode, Role, Team } from "./types";
+import { ArrowLeft, Plus, Pencil, Trash2, Users, Shield, Swords, Search } from "lucide-react";
+import type { Character, Counter, CounterCategory, GameMode, Role, Team } from "./types";
 
 type Props = {
   characters: Character[];
@@ -12,27 +12,36 @@ type Props = {
 
 type Tab = "characters" | "teams" | "counters";
 const makeId = (prefix: string) => `${prefix}-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`;
+const factionPresets = ["Bounty Hunter", "Clone Trooper", "Droid", "Empire", "First Order", "Galactic Republic", "Geonosian", "Jedi", "Mandalorian", "Nightsister", "Rebel", "Resistance", "Scoundrel", "Separatist", "Sith"];
+const normalizeSearch = (value: string) => value.normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
 
 export default function AdminPanel({ characters, teams, counters, onSave, onBack }: Props) {
   const [tab, setTab] = useState<Tab>("characters");
   const [editingId, setEditingId] = useState("");
   const [characterForm, setCharacterForm] = useState<Character>({ id: "", name: "", short: "", alignment: "light", role: "Attacker" });
+  const [factionsInput, setFactionsInput] = useState("");
+  const [characterSearch, setCharacterSearch] = useState("");
+  const [factionFilter, setFactionFilter] = useState("All");
   const [teamForm, setTeamForm] = useState<Team>({ id: "", name: "", mode: "GAC", format: "5v5", characterIds: [] });
   const [counterForm, setCounterForm] = useState<Counter>({ id: "", defensiveTeamId: "", attackingTeamId: "", category: "Recommended" });
 
   const resetForms = () => {
     setEditingId("");
     setCharacterForm({ id: "", name: "", short: "", alignment: "light", role: "Attacker" });
+    setFactionsInput("");
+    setCharacterSearch("");
+    setFactionFilter("All");
     setTeamForm({ id: "", name: "", mode: "GAC", format: "5v5", characterIds: [] });
     setCounterForm({ id: "", defensiveTeamId: teams[0]?.id ?? "", attackingTeamId: teams[1]?.id ?? teams[0]?.id ?? "", category: "Recommended" });
   };
-  const beginEditCharacter = (item: Character) => { setTab("characters"); setEditingId(item.id); setCharacterForm({ ...item }); };
+  const beginEditCharacter = (item: Character) => { setTab("characters"); setEditingId(item.id); setCharacterForm({ ...item }); setFactionsInput((item.factions ?? []).join(", ")); };
   const beginEditTeam = (item: Team) => { setTab("teams"); setEditingId(item.id); setTeamForm({ ...item, characterIds: [...item.characterIds] }); };
   const beginEditCounter = (item: Counter) => { setTab("counters"); setEditingId(item.id); setCounterForm({ ...item }); };
 
   const saveCharacter = () => {
     if (!characterForm.name.trim()) return;
-    const item = { ...characterForm, id: editingId || makeId("character"), short: characterForm.short.trim() || characterForm.name.trim().slice(0, 3).toUpperCase() };
+    const factions = [...new Set(factionsInput.split(",").map(value => value.trim()).filter(Boolean))];
+    const item = { ...characterForm, id: editingId || makeId("character"), short: characterForm.short.trim() || characterForm.name.trim().slice(0, 3).toUpperCase(), factions };
     onSave({ characters: editingId ? characters.map(x => x.id === editingId ? item : x) : [...characters, item], teams, counters });
     resetForms();
   };
@@ -65,6 +74,13 @@ export default function AdminPanel({ characters, teams, counters, onSave, onBack
     if (editingId === id) resetForms();
   };
   const teamName = (id: string) => teams.find(x => x.id === id)?.name ?? "Unknown team";
+  const factionOptions = [...new Set([...factionPresets, ...characters.flatMap(character => character.factions ?? [])])].sort();
+  const filteredCharacters = characters.filter(character => {
+    const search = normalizeSearch(characterSearch);
+    const matchesSearch = !search || normalizeSearch(character.name).includes(search);
+    const matchesFaction = factionFilter === "All" || (character.factions ?? []).includes(factionFilter);
+    return (matchesSearch && matchesFaction) || teamForm.characterIds.includes(character.id);
+  });
   const toggleMember = (id: string) => setTeamForm(current => {
     if (current.characterIds.includes(id)) return { ...current, characterIds: current.characterIds.filter(x => x !== id) };
     const limit = current.format === "3v3" ? 3 : 5;
@@ -101,6 +117,7 @@ export default function AdminPanel({ characters, teams, counters, onSave, onBack
           <label>THUMBNAIL LABEL<input maxLength={4} value={characterForm.short} onChange={e => setCharacterForm({...characterForm, short:e.target.value.toUpperCase()})} placeholder="e.g. AT"/></label>
           <label>ALIGNMENT<select value={characterForm.alignment} onChange={e => setCharacterForm({...characterForm, alignment:e.target.value as Character["alignment"]})}><option value="light">Light Side</option><option value="dark">Dark Side</option><option value="neutral">Neutral</option></select></label>
           <label>ROLE<select value={characterForm.role} onChange={e => setCharacterForm({...characterForm, role:e.target.value as Role})}>{(["Support","Tank","Attacker","Healer"] as Role[]).map(x=><option key={x}>{x}</option>)}</select></label>
+          <label>FACTIONS / TAGS<input value={factionsInput} onChange={e => setFactionsInput(e.target.value)} placeholder="e.g. Empire, Sith, Imperial Trooper"/><small>Separate multiple tags with commas. These tags power the team character filters.</small></label>
           <label className="check-field"><input type="checkbox" checked={!!characterForm.galacticLegend} onChange={e => setCharacterForm({...characterForm, galacticLegend:e.target.checked})}/> GALACTIC LEGEND</label>
           <button className="save-button" onClick={saveCharacter}><Plus size={16}/>{editingId ? "SAVE CHARACTER" : "ADD CHARACTER"}</button>
         </div>}
@@ -108,7 +125,14 @@ export default function AdminPanel({ characters, teams, counters, onSave, onBack
           <label>TEAM NAME<input value={teamForm.name} onChange={e => setTeamForm({...teamForm, name:e.target.value})} placeholder="e.g. Galactic Republic"/></label>
           <label>GAME MODE<select value={teamForm.mode} onChange={e => setTeamForm({...teamForm, mode:e.target.value as GameMode, format:e.target.value === "TW" ? "5v5" : teamForm.format})}><option value="GAC">Grand Arena (GAC)</option><option value="TW">Territory Wars (TW)</option></select></label>
           {teamForm.mode === "GAC" && <label>FORMAT<select value={teamForm.format} onChange={e => setTeamForm({...teamForm, format:e.target.value as Team["format"], characterIds:e.target.value === "3v3" ? teamForm.characterIds.slice(0,3) : teamForm.characterIds})}><option value="3v3">3v3</option><option value="5v5">5v5</option></select></label>}
-          <div className="member-picker"><span>CHARACTERS · SELECT IN LEADER-FIRST ORDER</span><p>The first selected character becomes the leader. Select 3 to 5 characters.</p><div>{characters.map(c=><label key={c.id} className="member-option"><input type="checkbox" checked={teamForm.characterIds.includes(c.id)} onChange={()=>toggleMember(c.id)}/>{c.name}</label>)}</div><small>{teamForm.characterIds.length} / {teamForm.format === "3v3" ? "3" : "5"} selected</small></div>
+          <div className="member-picker"><span>CHARACTERS · SELECT IN LEADER-FIRST ORDER</span><p>The first selected character becomes the leader. Select 3 to 5 characters.</p>
+            <div className="member-filters">
+              <label className="member-search"><Search size={14}/><input value={characterSearch} onChange={e=>setCharacterSearch(e.target.value)} placeholder="Search characters..."/></label>
+              <select aria-label="Filter characters by faction" value={factionFilter} onChange={e=>setFactionFilter(e.target.value)}><option value="All">All factions</option>{factionOptions.map(faction=><option key={faction} value={faction}>{faction}</option>)}</select>
+            </div>
+            <div className="member-results">{filteredCharacters.map(c=><label key={c.id} className="member-option"><input type="checkbox" checked={teamForm.characterIds.includes(c.id)} onChange={()=>toggleMember(c.id)}/><span>{c.name}<small>{(c.factions ?? []).join(" · ") || "No faction tags"}</small></span></label>)}
+            {filteredCharacters.length===0 && <p className="admin-empty">No characters match these filters. Add faction tags in the Characters tab.</p>}</div>
+            <small>{teamForm.characterIds.length} / {teamForm.format === "3v3" ? "3" : "5"} selected</small></div>
           <button className="save-button" disabled={teamForm.characterIds.length < 3 || teamForm.characterIds.length > 5} onClick={saveTeam}><Plus size={16}/>{editingId ? "SAVE TEAM" : "ADD TEAM"}</button>
         </div>}
         {tab === "counters" && <div className="form-fields">
