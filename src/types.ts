@@ -8,6 +8,7 @@ export interface Character {
   id: string;
   name: string;
   short: string;
+  image?: string;
   alignment: Alignment;
   role: Role;
   galacticLegend?: boolean;
