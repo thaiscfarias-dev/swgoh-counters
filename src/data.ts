@@ -4,7 +4,7 @@ import { catalogCharacters, ships } from "./catalog";
 export const characters: Character[] = [
   { id: "padme", name: "Padmé Amidala", short: "PA", alignment: "light", role: "Support", factions: ["Galactic Republic"] },
   { id: "anakin", name: "Jedi Knight Anakin", short: "JA", alignment: "light", role: "Attacker", factions: ["Jedi","Galactic Republic"] },
-  { id: "ahsoka", name: "Ahsoka Tano", short: "AT", alignment: "light", role: "Attacker", factions: ["Jedi","Galactic Republic"] },
+  { id: "ahsoka", name: "Ahsoka Tano (Snips)", short: "AT", alignment: "light", role: "Attacker", factions: ["Jedi","Galactic Republic"] },
   { id: "kenobi", name: "General Kenobi", short: "GK", alignment: "light", role: "Tank", factions: ["Jedi","Galactic Republic"] },
   { id: "c3po", name: "C-3PO", short: "3P", alignment: "light", role: "Support", factions: ["Galactic Republic"] },
   { id: "barriss", name: "Barriss Offee", short: "BO", alignment: "light", role: "Healer", factions: ["Jedi","Galactic Republic"] },
