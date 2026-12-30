@@ -44,6 +44,7 @@ function App() {
   const [mode, setMode] = useState<"All" | "GAC" | "TW">("All");
   const [format, setFormat] = useState<"All" | "3v3" | "5v5">("All");
   const [selectedTeamId, setSelectedTeamId] = useState(initialTeams[0]?.id ?? "");
+  const [visibleCount, setVisibleCount] = useState(8);
   const teamsById = useMemo(() => Object.fromEntries(teams.map(team => [team.id, team])), [teams]);
 
   const results = useMemo(() => teams.filter(team => {
@@ -54,6 +55,7 @@ function App() {
     });
     return matchesName && (mode === "All" || team.mode === mode) && (format === "All" || team.format === format);
   }), [teams, characters, query, mode, format]);
+  const visibleResults = results.slice(0, visibleCount);
   const selectedTeam = results.find(team => team.id === selectedTeamId) ?? results[0];
   const selectedCounters = selectedTeam ? counters.filter(counter => counter.defensiveTeamId === selectedTeam.id) : [];
   const recommendedCounters = selectedCounters.filter(counter => counter.category === "Recommended");
@@ -70,14 +72,14 @@ function App() {
       <div className="hero-kicker"><span/> TACTICAL DATABASE <span className="hero-line"/></div>
       <h1>Find your next<br/><em>winning counter.</em></h1>
       <p>Search a character. Explore registered squads. Plan your next battle.</p>
-      <div className="search-panel"><Search size={20}/><input aria-label="Search characters" value={query} onChange={event=>{setQuery(event.target.value);setSelectedTeamId("");}} placeholder="Search a character, e.g. Padmé..."/>{query && <button className="clear-search" type="button" onClick={()=>setQuery("")} aria-label="Clear search"><X size={16}/></button>}<kbd>SEARCH</kbd></div>
-      <div className="search-hint">TRY: <button type="button" onClick={()=>setQuery("Padme")}>PADMÉ</button><button type="button" onClick={()=>setQuery("Rey")}>REY</button><button type="button" onClick={()=>setQuery("General Kenobi")}>GENERAL KENOBI</button></div>
+      <div className="search-panel"><Search size={20}/><input aria-label="Search characters" value={query} onChange={event=>{setQuery(event.target.value);setSelectedTeamId("");setVisibleCount(8);}} placeholder="Search a character, e.g. Padmé..."/>{query && <button className="clear-search" type="button" onClick={()=>{setQuery("");setVisibleCount(8);}} aria-label="Clear search"><X size={16}/></button>}<kbd>SEARCH</kbd></div>
+      <div className="search-hint">TRY: <button type="button" onClick={()=>{setQuery("Padme");setVisibleCount(8);setSelectedTeamId("");}}>PADMÉ</button><button type="button" onClick={()=>{setQuery("Rey");setVisibleCount(8);setSelectedTeamId("");}}>REY</button><button type="button" onClick={()=>{setQuery("General Kenobi");setVisibleCount(8);setSelectedTeamId("");}}>GENERAL KENOBI</button></div>
     </section>
     <section className="workspace">
       <div className="section-heading"><div><span className="eyebrow">01 / SQUAD SEARCH</span><h2>Registered squads</h2></div><span className="result-count">{results.length} SQUADS FOUND</span></div>
-      <div className="filters"><div className="filter-label"><SlidersHorizontal size={15}/> FILTERS</div><div className="filter-group"><span>GAME MODE</span>{(["All","GAC","TW"] as const).map(item=><button key={item} className={mode===item?"filter active":"filter"} onClick={()=>{setMode(item);if(item==="TW")setFormat("All");}}>{item==="All"?"ALL MODES":item}</button>)}</div>{mode!=="TW"&&<div className="filter-group"><span>FORMAT</span>{(["All","3v3","5v5"] as const).map(item=><button key={item} className={format===item?"filter active":"filter"} onClick={()=>setFormat(item)}>{item==="All"?"ALL":item}</button>)}</div>}</div>
+      <div className="filters"><div className="filter-label"><SlidersHorizontal size={15}/> FILTERS</div><div className="filter-group"><span>GAME MODE</span>{(["All","GAC","TW"] as const).map(item=><button key={item} className={mode===item?"filter active":"filter"} onClick={()=>{setMode(item);setVisibleCount(8);if(item==="TW")setFormat("All");}}>{item==="All"?"ALL MODES":item}</button>)}</div>{mode!=="TW"&&<div className="filter-group"><span>FORMAT</span>{(["All","3v3","5v5"] as const).map(item=><button key={item} className={format===item?"filter active":"filter"} onClick={()=>{setFormat(item);setVisibleCount(8);}}>{item==="All"?"ALL":item}</button>)}</div>}</div>
       <div className="content-grid">
-        <section className="squad-list">{results.length===0?<div className="empty-state"><Search size={28}/><strong>No squads found</strong><span>Try another character name or remove a filter.</span></div>:results.map(team=><button key={team.id} className={`squad-card ${selectedTeam?.id===team.id?"selected":""}`} onClick={()=>setSelectedTeamId(team.id)}><div className="squad-card-top"><span className="mode-tag">{team.mode} / {team.format}</span></div><TeamStrip team={team} characters={characters}/></button>)}</section>
+        <section className="squad-list">{results.length===0?<div className="empty-state"><Search size={28}/><strong>No squads found</strong><span>Try another character name or remove a filter.</span></div>:<>{visibleResults.map(team=><button key={team.id} className={`squad-card ${selectedTeam?.id===team.id?"selected":""}`} onClick={()=>setSelectedTeamId(team.id)}><div className="squad-card-top"><span className="mode-tag">{team.mode} / {team.format}</span></div><TeamStrip team={team} characters={characters}/></button>)}{visibleCount<results.length&&<button className="filter load-more" type="button" onClick={()=>setVisibleCount(count=>count+8)}>LOAD MORE · {Math.min(8,results.length-visibleCount)} MORE OF {results.length-visibleCount} SQUADS</button>}</>}</section>
         <aside className="counter-panel">{selectedTeam?<><div className="panel-top"><div><span className="eyebrow">02 / COUNTER INTELLIGENCE</span><h3>Counter options</h3></div><span className="selected-mode">{selectedTeam.mode} · {selectedTeam.format}</span></div><div className="selected-squad"><span className="mini-label">SELECTED DEFENDING SQUAD</span><TeamStrip team={selectedTeam} characters={characters}/></div><CounterSection title="Recommended" subtitle="SUGGESTED MATCHUPS" icon={<Shield size={16}/>} counterRecords={recommendedCounters} teamsById={teamsById} characters={characters}/><CounterSection title="Avoid" subtitle="UNFAVOURABLE MATCHUPS" icon={<Crosshair size={16}/>} counterRecords={avoidedCounters} teamsById={teamsById} characters={characters}/><p className="demo-note">Preview data only. Matchup classifications are manually curated and are not guarantees of victory.</p></>:<div className="empty-state panel-empty"><Database size={28}/><strong>Select a squad</strong><span>Choose a registered squad to inspect its counter options.</span></div>}</aside>
       </div>
     </section>
