@@ -34,7 +34,7 @@ function FactionMultiSelect({ options, value, onChange, hint }: { options: strin
   </div>;
 }
 const makeId = (prefix: string) => `${prefix}-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`;
-const factionPresets = ["Bounty Hunter", "Clone Trooper", "Droid", "Empire", "First Order", "Galactic Republic", "Geonosian", "Jedi", "Mandalorian", "Nightsister", "Rebel", "Resistance", "Scoundrel", "Separatist", "Sith"];
+const factionPresets = ["501st", "Bad Batch", "Bounty Hunter", "Clone Trooper", "Constable", "Droid", "Empire", "Ewok", "First Order", "Galactic Republic", "Geonosian", "Gungan", "Hutt Cartel", "Imperial Remnant", "Imperial Trooper", "Inquisitorius", "ISB", "Jawa", "Jedi", "Jedi Vanguard", "Mandalorian", "Mercenary", "New Republic", "Nightsister", "Old Republic", "Phoenix", "Pirate", "Rebel", "Rebel Fighter", "Resistance", "Rogue One", "Scoundrel", "Separatist", "Sith", "Sith Empire", "Smuggler", "Spectre", "Tusken", "Unaligned Force User", "Wookiee", "Galactic Legend"];
 const normalizeSearch = (value: string) => value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
 
 export default function AdminPanel({ characters, ships, teams, counters, onSave, onBack }: Props) {
