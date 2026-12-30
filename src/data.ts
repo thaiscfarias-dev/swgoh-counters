@@ -23,24 +23,10 @@ export const characters: Character[] = [
 characters.push(...catalogCharacters);
 export { ships };
 
-export const teams: Team[] = [
-  { id: "padme-5", name: "Padmé Galactic Republic", mode: "GAC", format: "5v5", characterIds: ["padme", "anakin", "ahsoka", "kenobi", "c3po"] },
-  { id: "padme-4", name: "Padmé - 4 characters", mode: "GAC", format: "5v5", characterIds: ["padme", "anakin", "kenobi", "barriss"] },
-  { id: "padme-3", name: "Padmé Trio", mode: "GAC", format: "3v3", characterIds: ["padme", "anakin", "ahsoka"] },
-  { id: "padme-tw", name: "Padmé Territory War", mode: "TW", format: "5v5", characterIds: ["padme", "anakin", "ahsoka", "mace", "barriss"] },
-  { id: "rey-5", name: "Rey Resistance", mode: "GAC", format: "5v5", characterIds: ["rey", "ben", "finn", "kenobi", "c3po"] },
-  { id: "empire-5", name: "Empire", mode: "GAC", format: "5v5", characterIds: ["vader", "palp", "mara", "thrawn", "kru"] },
-  { id: "first-order-5", name: "First Order", mode: "GAC", format: "5v5", characterIds: ["kru", "hux", "thrawn", "vader", "palp"] },
-];
-
-characters.push(...catalogCharacters);
-export { ships };
-
-/** GAC 5v5 squads from the visible SWGOH.gg Season 86 records. */
+/** GAC 5v5 squads from visible SWGOH.gg Season 86 records. */
 export const teams: Team[] = [
   {
-    "id": "def-hondo",
-    "name": "Pirate King Hondo Ohnaka",
+    "id": "team-swgoh-glhondo-swgoh-brutus-swgoh-captainsilvo-swgoh-sm33-swgoh-vane",
     "mode": "GAC",
     "format": "5v5",
     "characterIds": [
@@ -52,8 +38,7 @@ export const teams: Team[] = [
     ]
   },
   {
-    "id": "def-lord-vader",
-    "name": "Lord Vader",
+    "id": "team-swgoh-lordvader-swgoh-appo-swgoh-disguisedclonetrooper-swgoh-operative-swgoh-scorch",
     "mode": "GAC",
     "format": "5v5",
     "characterIds": [
@@ -65,8 +50,7 @@ export const teams: Team[] = [
     ]
   },
   {
-    "id": "def-gl-ahsoka",
-    "name": "Ahsoka Tano (Galactic Legend)",
+    "id": "team-swgoh-glahsokatano-swgoh-ezraexile-swgoh-generalsyndulla-swgoh-huyang-swgoh-padawansabine",
     "mode": "GAC",
     "format": "5v5",
     "characterIds": [
@@ -78,8 +62,7 @@ export const teams: Team[] = [
     ]
   },
   {
-    "id": "def-jabba",
-    "name": "Jabba the Hutt",
+    "id": "team-swgoh-jabbathehutt-swgoh-bobafett-swgoh-boushh-swgoh-krrsantan-swgoh-undercoverlando",
     "mode": "GAC",
     "format": "5v5",
     "characterIds": [
@@ -91,8 +74,7 @@ export const teams: Team[] = [
     ]
   },
   {
-    "id": "def-mando-grogu",
-    "name": "The Mandalorian and Grogu",
+    "id": "team-swgoh-glmandogrogu-swgoh-bishop-swgoh-caradune-swgoh-gopherants-swgoh-rangerzeb",
     "mode": "GAC",
     "format": "5v5",
     "characterIds": [
@@ -104,8 +86,7 @@ export const teams: Team[] = [
     ]
   },
   {
-    "id": "def-leia",
-    "name": "Leia Organa",
+    "id": "team-swgoh-glleia-swgoh-admiralraddus-swgoh-captaindrogan-swgoh-jynerso-swgoh-r2d2_legendary",
     "mode": "GAC",
     "format": "5v5",
     "characterIds": [
@@ -117,8 +98,7 @@ export const teams: Team[] = [
     ]
   },
   {
-    "id": "def-finn",
-    "name": "Finn",
+    "id": "team-finn-swgoh-epixfinn-swgoh-epixpoe-swgoh-rosetico-swgoh-zoriibliss_v2",
     "mode": "GAC",
     "format": "5v5",
     "characterIds": [
@@ -130,8 +110,7 @@ export const teams: Team[] = [
     ]
   },
   {
-    "id": "def-great-mothers",
-    "name": "Great Mothers",
+    "id": "team-swgoh-greatmothers-swgoh-deathtrooperperidea-swgoh-morganelsbeth-swgoh-nightsisterspirit-swgoh-nighttrooper",
     "mode": "GAC",
     "format": "5v5",
     "characterIds": [
@@ -143,8 +122,7 @@ export const teams: Team[] = [
     ]
   },
   {
-    "id": "atk-hondo-stranger",
-    "name": "The Stranger + Starkiller",
+    "id": "team-swgoh-stranger-swgoh-maulhatefueled-swgoh-plokoon-swgoh-starkiller-swgoh-visasmarr",
     "mode": "GAC",
     "format": "5v5",
     "characterIds": [
@@ -156,8 +134,7 @@ export const teams: Team[] = [
     ]
   },
   {
-    "id": "atk-hondo-cere",
-    "name": "Cere Junda",
+    "id": "team-swgoh-cerejunda-kru-swgoh-calkestis-swgoh-mauls7-swgoh-taronmalicos",
     "mode": "GAC",
     "format": "5v5",
     "characterIds": [
@@ -169,8 +146,7 @@ export const teams: Team[] = [
     ]
   },
   {
-    "id": "atk-lv-leia1",
-    "name": "Leia Organa + Threepio",
+    "id": "team-swgoh-glleia-swgoh-c3pochewbacca-swgoh-captaindrogan-swgoh-captainrex-swgoh-r2d2_legendary",
     "mode": "GAC",
     "format": "5v5",
     "characterIds": [
@@ -182,8 +158,7 @@ export const teams: Team[] = [
     ]
   },
   {
-    "id": "atk-lv-mando",
-    "name": "The Mandalorian and Grogu",
+    "id": "team-swgoh-glmandogrogu-swgoh-bishop-swgoh-gopherants-swgoh-r5d4-swgoh-rangerzeb",
     "mode": "GAC",
     "format": "5v5",
     "characterIds": [
@@ -195,8 +170,7 @@ export const teams: Team[] = [
     ]
   },
   {
-    "id": "atk-ahsoka-stranger",
-    "name": "The Stranger + Starkiller",
+    "id": "team-swgoh-stranger-swgoh-generalskywalker-swgoh-maulhatefueled-swgoh-starkiller-swgoh-visasmarr",
     "mode": "GAC",
     "format": "5v5",
     "characterIds": [
@@ -209,54 +183,53 @@ export const teams: Team[] = [
   }
 ];
 
-/** Visible counters above 90%, plus the lowest visible Hondo counter as Avoid. */
 export const counters: Counter[] = [
   {
-    "id": "counter-atk-hondo-stranger-recommended",
-    "defensiveTeamId": "def-hondo",
-    "attackingTeamId": "atk-hondo-stranger",
+    "id": "counter-team-swgoh-glhondo-swgoh-brutus-swgoh-captainsilvo-swgoh-sm33-swgoh-vane-vs-team-swgoh-stranger-swgoh-maulhatefueled-swgoh-plokoon-swgoh-starkiller-swgoh-visasmarr-recommended",
+    "defensiveTeamId": "team-swgoh-glhondo-swgoh-brutus-swgoh-captainsilvo-swgoh-sm33-swgoh-vane",
+    "attackingTeamId": "team-swgoh-stranger-swgoh-maulhatefueled-swgoh-plokoon-swgoh-starkiller-swgoh-visasmarr",
     "category": "Recommended"
   },
   {
-    "id": "counter-atk-hondo-cere-recommended",
-    "defensiveTeamId": "def-hondo",
-    "attackingTeamId": "atk-hondo-cere",
+    "id": "counter-team-swgoh-glhondo-swgoh-brutus-swgoh-captainsilvo-swgoh-sm33-swgoh-vane-vs-team-swgoh-cerejunda-kru-swgoh-calkestis-swgoh-mauls7-swgoh-taronmalicos-recommended",
+    "defensiveTeamId": "team-swgoh-glhondo-swgoh-brutus-swgoh-captainsilvo-swgoh-sm33-swgoh-vane",
+    "attackingTeamId": "team-swgoh-cerejunda-kru-swgoh-calkestis-swgoh-mauls7-swgoh-taronmalicos",
     "category": "Recommended"
   },
   {
-    "id": "counter-atk-lv-leia1-recommended",
-    "defensiveTeamId": "def-lord-vader",
-    "attackingTeamId": "atk-lv-leia1",
+    "id": "counter-team-swgoh-lordvader-swgoh-appo-swgoh-disguisedclonetrooper-swgoh-operative-swgoh-scorch-vs-team-swgoh-glleia-swgoh-c3pochewbacca-swgoh-captaindrogan-swgoh-captainrex-swgoh-r2d2_legendary-recommended",
+    "defensiveTeamId": "team-swgoh-lordvader-swgoh-appo-swgoh-disguisedclonetrooper-swgoh-operative-swgoh-scorch",
+    "attackingTeamId": "team-swgoh-glleia-swgoh-c3pochewbacca-swgoh-captaindrogan-swgoh-captainrex-swgoh-r2d2_legendary",
     "category": "Recommended"
   },
   {
-    "id": "counter-atk-lv-mando-recommended",
-    "defensiveTeamId": "def-lord-vader",
-    "attackingTeamId": "atk-lv-mando",
+    "id": "counter-team-swgoh-lordvader-swgoh-appo-swgoh-disguisedclonetrooper-swgoh-operative-swgoh-scorch-vs-team-swgoh-glmandogrogu-swgoh-bishop-swgoh-gopherants-swgoh-r5d4-swgoh-rangerzeb-recommended",
+    "defensiveTeamId": "team-swgoh-lordvader-swgoh-appo-swgoh-disguisedclonetrooper-swgoh-operative-swgoh-scorch",
+    "attackingTeamId": "team-swgoh-glmandogrogu-swgoh-bishop-swgoh-gopherants-swgoh-r5d4-swgoh-rangerzeb",
     "category": "Recommended"
   },
   {
-    "id": "counter-atk-ahsoka-stranger-recommended",
-    "defensiveTeamId": "def-gl-ahsoka",
-    "attackingTeamId": "atk-ahsoka-stranger",
+    "id": "counter-team-swgoh-glahsokatano-swgoh-ezraexile-swgoh-generalsyndulla-swgoh-huyang-swgoh-padawansabine-vs-team-swgoh-stranger-swgoh-generalskywalker-swgoh-maulhatefueled-swgoh-starkiller-swgoh-visasmarr-recommended",
+    "defensiveTeamId": "team-swgoh-glahsokatano-swgoh-ezraexile-swgoh-generalsyndulla-swgoh-huyang-swgoh-padawansabine",
+    "attackingTeamId": "team-swgoh-stranger-swgoh-generalskywalker-swgoh-maulhatefueled-swgoh-starkiller-swgoh-visasmarr",
     "category": "Recommended"
   },
   {
-    "id": "counter-def-leia-recommended",
-    "defensiveTeamId": "def-gl-ahsoka",
-    "attackingTeamId": "def-leia",
+    "id": "counter-team-swgoh-glahsokatano-swgoh-ezraexile-swgoh-generalsyndulla-swgoh-huyang-swgoh-padawansabine-vs-team-swgoh-glleia-swgoh-admiralraddus-swgoh-captaindrogan-swgoh-jynerso-swgoh-r2d2_legendary-recommended",
+    "defensiveTeamId": "team-swgoh-glahsokatano-swgoh-ezraexile-swgoh-generalsyndulla-swgoh-huyang-swgoh-padawansabine",
+    "attackingTeamId": "team-swgoh-glleia-swgoh-admiralraddus-swgoh-captaindrogan-swgoh-jynerso-swgoh-r2d2_legendary",
     "category": "Recommended"
   },
   {
-    "id": "counter-def-gl-ahsoka-recommended",
-    "defensiveTeamId": "def-jabba",
-    "attackingTeamId": "def-gl-ahsoka",
+    "id": "counter-team-swgoh-jabbathehutt-swgoh-bobafett-swgoh-boushh-swgoh-krrsantan-swgoh-undercoverlando-vs-team-swgoh-glahsokatano-swgoh-ezraexile-swgoh-generalsyndulla-swgoh-huyang-swgoh-padawansabine-recommended",
+    "defensiveTeamId": "team-swgoh-jabbathehutt-swgoh-bobafett-swgoh-boushh-swgoh-krrsantan-swgoh-undercoverlando",
+    "attackingTeamId": "team-swgoh-glahsokatano-swgoh-ezraexile-swgoh-generalsyndulla-swgoh-huyang-swgoh-padawansabine",
     "category": "Recommended"
   },
   {
-    "id": "counter-def-leia-avoid",
-    "defensiveTeamId": "def-hondo",
-    "attackingTeamId": "def-leia",
+    "id": "counter-team-swgoh-glhondo-swgoh-brutus-swgoh-captainsilvo-swgoh-sm33-swgoh-vane-vs-team-swgoh-glleia-swgoh-admiralraddus-swgoh-captaindrogan-swgoh-jynerso-swgoh-r2d2_legendary-avoid",
+    "defensiveTeamId": "team-swgoh-glhondo-swgoh-brutus-swgoh-captainsilvo-swgoh-sm33-swgoh-vane",
+    "attackingTeamId": "team-swgoh-glleia-swgoh-admiralraddus-swgoh-captaindrogan-swgoh-jynerso-swgoh-r2d2_legendary",
     "category": "Avoid"
   }
 ];
