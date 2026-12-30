@@ -13,7 +13,7 @@ type Props = {
 type Tab = "characters" | "teams" | "counters";
 const makeId = (prefix: string) => `${prefix}-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`;
 const factionPresets = ["Bounty Hunter", "Clone Trooper", "Droid", "Empire", "First Order", "Galactic Republic", "Geonosian", "Jedi", "Mandalorian", "Nightsister", "Rebel", "Resistance", "Scoundrel", "Separatist", "Sith"];
-const normalizeSearch = (value: string) => value.normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
+const normalizeSearch = (value: string) => value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
 
 export default function AdminPanel({ characters, teams, counters, onSave, onBack }: Props) {
   const [tab, setTab] = useState<Tab>("characters");
