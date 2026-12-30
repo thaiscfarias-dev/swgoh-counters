@@ -253,8 +253,9 @@ footer b { color: var(--red); }
 
 /* Admin unit thumbnails */
 .admin-record-info { flex: 1; min-width: 0; }
-.admin-portrait { width: 42px; height: 42px; flex: 0 0 42px; display: grid; place-items: center; overflow: hidden; border: 1px solid #59636b; background: #20262b; color: #dce1e4; font: 9px 'DM Mono', monospace; }
-.admin-portrait img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.admin-portrait { position: relative; width: 42px; height: 42px; flex: 0 0 42px; display: grid; place-items: center; overflow: hidden; border: 1px solid #59636b; background: #20262b; color: #dce1e4; font: 9px 'DM Mono', monospace; }
+.admin-portrait-fallback { position: absolute; inset: 0; display: grid; place-items: center; }
+.admin-portrait img { position: relative; z-index: 1; display: block; width: 100%; height: 100%; object-fit: cover; }
 .admin-portrait.leader { border-color: #d6ad48; box-shadow: inset 0 0 0 1px #d6ad48; }
 .admin-team-portraits { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 7px; }
 .admin-team-portraits .admin-portrait { width: 34px; height: 34px; flex-basis: 34px; }
