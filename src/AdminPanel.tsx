@@ -48,12 +48,19 @@ function AdminPortrait({ name, short, image, role, alignment = "unknown", factio
     <span className="admin-portrait-name">{name}</span>
     {role && <span className="admin-portrait-role">{role}</span>}
     <div className="character-tooltip" role="tooltip">
-      <span className="tooltip-kicker">{leader ? "SQUAD LEADER" : "UNIT INTEL"}</span>
-      <strong className="tooltip-name">{name}</strong>
-      <span className="tooltip-role">{role ?? "Unclassified"}</span>
-      <div className="tooltip-meta">
-        <span className={`tooltip-alignment ${alignment}`}>{alignmentLabel}</span>
-        {galacticLegend && <span className="tooltip-legend">GALACTIC LEGEND</span>}
+      <div className="tooltip-main">
+        <div className={`tooltip-portrait ${galacticLegend ? "legend" : alignment}`}>
+          {image ? <img src={image} alt="" loading="lazy" onError={event => { event.currentTarget.remove(); }} /> : <span>{short}</span>}
+        </div>
+        <div className="tooltip-unit-info">
+          <span className="tooltip-kicker">{leader ? "SQUAD LEADER" : "UNIT INTEL"}</span>
+          <strong className="tooltip-name">{name}</strong>
+          <span className="tooltip-role">{role ?? "Unclassified"}</span>
+          <div className="tooltip-meta">
+            <span className={`tooltip-alignment ${alignment}`}>{alignmentLabel}</span>
+            {galacticLegend && <span className="tooltip-legend">GALACTIC LEGEND</span>}
+          </div>
+        </div>
       </div>
       {!!factions.length && <div className="tooltip-factions">{factions.map(faction => <span key={faction}>{faction}</span>)}</div>}
     </div>
