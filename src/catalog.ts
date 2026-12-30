@@ -178,7 +178,7 @@ export const catalogCharacters: Character[] = [
     "id": "swgoh-batchers3",
     "name": "Batcher",
     "short": "BAT",
-    "alignment": "unknown",
+    "alignment": "light",
     "role": "Unclassified",
     "factions": [],
     "image": "tex.charui_batcher"
@@ -187,7 +187,7 @@ export const catalogCharacters: Character[] = [
     "id": "swgoh-baylanskoll",
     "name": "Baylan Skoll",
     "short": "BS",
-    "alignment": "unknown",
+    "alignment": "dark",
     "role": "Unclassified",
     "factions": [],
     "image": "tex.charui_baylanskoll"
@@ -349,7 +349,7 @@ export const catalogCharacters: Character[] = [
     "id": "swgoh-carsonteva",
     "name": "Captain Carson Teva",
     "short": "CCT",
-    "alignment": "unknown",
+    "alignment": "light",
     "role": "Unclassified",
     "factions": [],
     "image": "tex.charui_carsonteva"
@@ -466,7 +466,7 @@ export const catalogCharacters: Character[] = [
     "id": "swgoh-appo",
     "name": "CC-1119 \"Appo\"",
     "short": "C1A",
-    "alignment": "unknown",
+    "alignment": "dark",
     "role": "Unclassified",
     "factions": [],
     "image": "tex.charui_appo"
@@ -538,7 +538,7 @@ export const catalogCharacters: Character[] = [
     "id": "swgoh-cinta",
     "name": "Cinta Kaz",
     "short": "CK",
-    "alignment": "unknown",
+    "alignment": "light",
     "role": "Unclassified",
     "factions": [],
     "image": "tex.charui_cinta"
@@ -673,7 +673,7 @@ export const catalogCharacters: Character[] = [
     "id": "swgoh-operative",
     "name": "CX-2",
     "short": "C2",
-    "alignment": "unknown",
+    "alignment": "dark",
     "role": "Unclassified",
     "factions": [],
     "image": "tex.charui_operative"
@@ -1159,7 +1159,7 @@ export const catalogCharacters: Character[] = [
     "id": "swgoh-greatmothers",
     "name": "Great Mothers",
     "short": "GM",
-    "alignment": "unknown",
+    "alignment": "dark",
     "role": "Unclassified",
     "factions": [],
     "image": "tex.charui_greatmothers"
@@ -1393,7 +1393,7 @@ export const catalogCharacters: Character[] = [
     "id": "swgoh-inquisitorbarriss",
     "name": "Inquisitor Barriss",
     "short": "IB",
-    "alignment": "unknown",
+    "alignment": "dark",
     "role": "Unclassified",
     "factions": [],
     "image": "tex.charui_inquisitorbarriss"
@@ -2297,7 +2297,7 @@ export const catalogCharacters: Character[] = [
     "id": "swgoh-sateleshan",
     "name": "Satele Shan",
     "short": "SS",
-    "alignment": "unknown",
+    "alignment": "light",
     "role": "Unclassified",
     "factions": [],
     "image": "tex.charui_sateleshan"
@@ -2736,7 +2736,7 @@ export const catalogCharacters: Character[] = [
     "id": "swgoh-vel",
     "name": "Vel Sartha",
     "short": "VS",
-    "alignment": "unknown",
+    "alignment": "light",
     "role": "Unclassified",
     "factions": [],
     "image": "tex.charui_vel"
