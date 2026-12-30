@@ -4,7 +4,6 @@ import { Search, Shield, Crosshair, Database, SlidersHorizontal, Swords, X } fro
 import { characters as initialCharacters, counters as initialCounters, teams as initialTeams } from "./data";
 import type { Character, Counter, Team } from "./types";
 import AdminPanel from "./AdminPanel";
-import "./styles.css";
 
 function getTeamCharacters(team: Team, characters: Character[]): Character[] {
   const byId = Object.fromEntries(characters.map(character => [character.id, character]));
