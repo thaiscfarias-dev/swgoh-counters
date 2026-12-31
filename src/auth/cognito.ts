@@ -1,10 +1,10 @@
 import { UserManager, WebStorageStateStore, type User } from "oidc-client-ts";
 
 const env = (import.meta as unknown as { env: Record<string, string | undefined> }).env;
-const region = env.VITE_AWS_REGION ?? "";
-const userPoolId = env.VITE_COGNITO_USER_POOL_ID ?? "";
-const clientId = env.VITE_COGNITO_CLIENT_ID ?? "";
-const cognitoDomain = (env.VITE_COGNITO_DOMAIN ?? "").replace(/^https?:\/\//, "").replace(/\/$/, "");
+const region = env.VITE_AWS_REGION ?? "sa-east-1";
+const userPoolId = env.VITE_COGNITO_USER_POOL_ID ?? "sa-east-1_VNykibb9T";
+const clientId = env.VITE_COGNITO_CLIENT_ID ?? "4jj07lh6hbs1a6urt3umvgad3g";
+const cognitoDomain = (env.VITE_COGNITO_DOMAIN ?? "sa-east-1vnykibb9t.auth.sa-east-1.amazoncognito.com").replace(/^https?:\/\//, "").replace(/\/$/, "");
 
 export const isCognitoConfigured = Boolean(region && userPoolId && clientId && cognitoDomain);
 
