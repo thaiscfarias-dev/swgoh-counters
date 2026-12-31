@@ -6,19 +6,7 @@ import { characters as initialCharacters, ships as initialShips } from "./catalo
 import type { Character, Counter, Team, Ship } from "./types";
 import AdminPanel from "./AdminPanel";
 import CharacterTooltip from "./components/CharacterTooltip";
-
-function normalizeSearch(value: string): string {
-  return value
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLocaleLowerCase()
-    .replace(/[^a-z0-9]/g, "");
-}
-
-function getTeamCharacters(team: Team, characters: Character[]): Character[] {
-  const byId = Object.fromEntries(characters.map(character => [character.id, character]));
-  return team.characterIds.map(id => byId[id]).filter((item): item is Character => Boolean(item));
-}
+import { getTeamCharacters, normalizeSearch, readTeamAccessCounts, TEAM_ACCESS_STORAGE_KEY, type TeamAccessCounts } from "./utils";
 
 function Portrait({ character, leader = false }: { character: Character; leader?: boolean }) {
   const border = character.galacticLegend ? "legend" : character.alignment;
@@ -34,22 +22,6 @@ function Portrait({ character, leader = false }: { character: Character; leader?
 }
 function TeamStrip({ team, characters }: { team: Team; characters: Character[] }) {
   return <div className="team-strip">{getTeamCharacters(team, characters).map((character, index) => <Portrait key={character.id} character={character} leader={index === 0}/>)}</div>;
-}
-
-const TEAM_ACCESS_STORAGE_KEY = "swgoh-counter-intel-team-access-v1";
-
-type TeamAccessCounts = Record<string, number>;
-
-function readTeamAccessCounts(): TeamAccessCounts {
-  try {
-    const stored = window.localStorage.getItem(TEAM_ACCESS_STORAGE_KEY);
-    if (!stored) return {};
-    const parsed: unknown = JSON.parse(stored);
-    if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) return {};
-    return Object.fromEntries(Object.entries(parsed).filter(([, count]) => typeof count === "number" && Number.isFinite(count) && count > 0)) as TeamAccessCounts;
-  } catch {
-    return {};
-  }
 }
 
 function App() {
