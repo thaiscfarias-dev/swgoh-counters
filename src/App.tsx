@@ -41,10 +41,7 @@ function App() {
 
   const results = useMemo(() => teams.filter(team => {
     const normalizedQuery = normalizeSearch(query);
-    const matchesName = team.characterIds.some(id => {
-      const character = characters.find(c => c.id === id);
-      return character ? normalizeSearch(character.name).includes(normalizedQuery) : false;
-    });
+    const matchesName = getTeamCharacters(team, characters).some(character => normalizeSearch(character.name).includes(normalizedQuery));
     return matchesName && (mode === "All" || counters.some(counter => counter.defensiveTeamId === team.id && counter.mode === mode)) && (format === "All" || team.format === format);
   }), [teams, characters, counters, query, mode, format]);
   const popularResults = useMemo(() => results
