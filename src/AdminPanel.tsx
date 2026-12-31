@@ -44,7 +44,7 @@ function AdminPortrait({ name, short, image, role, alignment = "unknown", factio
   const character: Character = { id: name, name, short, image, role: (role as Character["role"]) ?? "Unclassified", alignment, factions, galacticLegend };
   return <CharacterTooltip character={character} leader={leader} interactive={false} className={`admin-portrait-wrap ${className} ${leader ? "tooltip-leader" : ""}`}>
     <span className={`admin-portrait ${galacticLegend ? "legend" : alignment}`}>
-      <UnitImage image={image} short={short} fallbackClassName="admin-portrait-fallback" />}
+      <UnitImage image={image} short={short} fallbackClassName="admin-portrait-fallback" />
     </span>
     <span className="admin-portrait-name">{name}</span>
     {role && <span className="admin-portrait-role">{role}</span>}
