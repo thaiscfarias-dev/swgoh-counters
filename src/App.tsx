@@ -62,7 +62,8 @@ function App() {
   const [mode, setMode] = useState<"All" | "GAC" | "TW">("All");
   const [format, setFormat] = useState<"All" | "3v3" | "5v5">("All");
   const [selectedTeamId, setSelectedTeamId] = useState(initialTeams[0]?.id ?? "");
-  const [visibleCount, setVisibleCount] = useState(8);\n  const [teamAccessCounts, setTeamAccessCounts] = useState<TeamAccessCounts>(readTeamAccessCounts);
+  const [visibleCount, setVisibleCount] = useState(8);
+  const [teamAccessCounts, setTeamAccessCounts] = useState<TeamAccessCounts>(readTeamAccessCounts);
   const teamsById = useMemo(() => Object.fromEntries(teams.map(team => [team.id, team])), [teams]);
 
   const results = useMemo(() => teams.filter(team => {
