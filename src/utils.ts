@@ -4,7 +4,7 @@ export type TeamAccessCounts = Record<string, number>;
 export const TEAM_ACCESS_STORAGE_KEY = "swgoh-counter-intel-team-access-v1";
 
 export function normalizeSearch(value: string): string {
-  return value.normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
+  return value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
 }
 
 export function readTeamAccessCounts(): TeamAccessCounts {
