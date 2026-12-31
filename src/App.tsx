@@ -36,6 +36,22 @@ function TeamStrip({ team, characters }: { team: Team; characters: Character[] }
   return <div className="team-strip">{getTeamCharacters(team, characters).map((character, index) => <Portrait key={character.id} character={character} leader={index === 0}/>)}</div>;
 }
 
+const TEAM_ACCESS_STORAGE_KEY = "swgoh-counter-intel-team-access-v1";
+
+type TeamAccessCounts = Record<string, number>;
+
+function readTeamAccessCounts(): TeamAccessCounts {
+  try {
+    const stored = window.localStorage.getItem(TEAM_ACCESS_STORAGE_KEY);
+    if (!stored) return {};
+    const parsed: unknown = JSON.parse(stored);
+    if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) return {};
+    return Object.fromEntries(Object.entries(parsed).filter(([, count]) => typeof count === "number" && Number.isFinite(count) && count > 0)) as TeamAccessCounts;
+  } catch {
+    return {};
+  }
+}
+
 function App() {
   const [characters, setCharacters] = useState<Character[]>(initialCharacters);
   const [teams, setTeams] = useState<Team[]>(initialTeams);
@@ -46,7 +62,7 @@ function App() {
   const [mode, setMode] = useState<"All" | "GAC" | "TW">("All");
   const [format, setFormat] = useState<"All" | "3v3" | "5v5">("All");
   const [selectedTeamId, setSelectedTeamId] = useState(initialTeams[0]?.id ?? "");
-  const [visibleCount, setVisibleCount] = useState(8);
+  const [visibleCount, setVisibleCount] = useState(8);\n  const [teamAccessCounts, setTeamAccessCounts] = useState<TeamAccessCounts>(readTeamAccessCounts);
   const teamsById = useMemo(() => Object.fromEntries(teams.map(team => [team.id, team])), [teams]);
 
   const results = useMemo(() => teams.filter(team => {
@@ -57,7 +73,22 @@ function App() {
     });
     return matchesName && (mode === "All" || team.mode === mode) && (format === "All" || team.format === format);
   }), [teams, characters, query, mode, format]);
-  const visibleResults = results.slice(0, visibleCount);
+  const popularResults = useMemo(() => results
+    .map((team, index) => ({ team, index }))
+    .sort((a, b) => (teamAccessCounts[b.team.id] ?? 0) - (teamAccessCounts[a.team.id] ?? 0) || a.index - b.index)
+    .map(item => item.team), [results, teamAccessCounts]);
+  const visibleResults = popularResults.slice(0, visibleCount);
+  const recordTeamAccess = (teamId: string) => {
+    setTeamAccessCounts(current => {
+      const updated = { ...current, [teamId]: (current[teamId] ?? 0) + 1 };
+      try {
+        window.localStorage.setItem(TEAM_ACCESS_STORAGE_KEY, JSON.stringify(updated));
+      } catch {
+        // Keep the in-memory count even when browser storage is unavailable.
+      }
+      return updated;
+    });
+  };
   const selectedTeam = results.find(team => team.id === selectedTeamId) ?? results[0];
   const selectedCounters = selectedTeam ? counters.filter(counter => counter.defensiveTeamId === selectedTeam.id) : [];
   const recommendedCounters = selectedCounters.filter(counter => counter.category === "Recommended");
@@ -81,7 +112,7 @@ function App() {
       <div className="section-heading"><div><span className="eyebrow">01 / SQUAD SEARCH</span><h2>Registered squads</h2></div><span className="result-count">{results.length} SQUADS FOUND</span></div>
       <div className="filters"><div className="filter-label"><SlidersHorizontal size={15}/> FILTERS</div><div className="filter-group"><span>GAME MODE</span>{(["All","GAC","TW"] as const).map(item=><button key={item} className={mode===item?"filter active":"filter"} onClick={()=>{setMode(item);setVisibleCount(8);if(item==="TW")setFormat("All");}}>{item==="All"?"ALL MODES":item}</button>)}</div>{mode!=="TW"&&<div className="filter-group"><span>FORMAT</span>{(["All","3v3","5v5"] as const).map(item=><button key={item} className={format===item?"filter active":"filter"} onClick={()=>{setFormat(item);setVisibleCount(8);}}>{item==="All"?"ALL":item}</button>)}</div>}</div>
       <div className="content-grid">
-        <section className="squad-list">{results.length===0?<div className="empty-state"><Search size={28}/><strong>No squads found</strong><span>Try another character name or remove a filter.</span></div>:<>{visibleResults.map(team=><button key={team.id} className={`squad-card ${selectedTeam?.id===team.id?"selected":""}`} onClick={()=>setSelectedTeamId(team.id)}><div className="squad-card-top"><span className="mode-tag">{team.mode} / {team.format}</span></div><TeamStrip team={team} characters={characters}/></button>)}{visibleCount<results.length&&<button className="filter load-more" type="button" onClick={()=>setVisibleCount(count=>count+8)}>LOAD MORE · {Math.min(8,results.length-visibleCount)} MORE OF {results.length-visibleCount} SQUADS</button>}</>}</section>
+        <section className="squad-list">{results.length===0?<div className="empty-state"><Search size={28}/><strong>No squads found</strong><span>Try another character name or remove a filter.</span></div>:<>{visibleResults.map(team=><button key={team.id} className={`squad-card ${selectedTeam?.id===team.id?"selected":""}`} onClick={()=>{setSelectedTeamId(team.id);recordTeamAccess(team.id);}}><div className="squad-card-top"><span className="mode-tag">{team.mode} / {team.format}</span></div><TeamStrip team={team} characters={characters}/></button>)}{visibleCount<results.length&&<button className="filter load-more" type="button" onClick={()=>setVisibleCount(count=>count+8)}>LOAD MORE · {Math.min(8,results.length-visibleCount)} MORE OF {results.length-visibleCount} SQUADS</button>}</>}</section>
         <aside className="counter-panel">{selectedTeam?<><div className="panel-top"><div><span className="eyebrow">02 / COUNTER INTELLIGENCE</span><h3>Counter options</h3></div><span className="selected-mode">{selectedTeam.mode} · {selectedTeam.format}</span></div><div className="selected-squad"><span className="mini-label">SELECTED DEFENDING SQUAD</span><TeamStrip team={selectedTeam} characters={characters}/></div><CounterSection title="Recommended" subtitle="SUGGESTED MATCHUPS" icon={<Shield size={16}/>} counterRecords={recommendedCounters} teamsById={teamsById} characters={characters}/><CounterSection title="Avoid" subtitle="UNFAVOURABLE MATCHUPS" icon={<Crosshair size={16}/>} counterRecords={avoidedCounters} teamsById={teamsById} characters={characters}/><p className="demo-note">Preview data only. Matchup classifications are manually curated and are not guarantees of victory.</p></>:<div className="empty-state panel-empty"><Database size={28}/><strong>Select a squad</strong><span>Choose a registered squad to inspect its counter options.</span></div>}</aside>
       </div>
     </section>
