@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import type { ReactNode } from "react";
 import { Search, Shield, Crosshair, Database, SlidersHorizontal, Swords, X } from "lucide-react";
 import { counters as initialCounters, teams as initialTeams } from "./data";
@@ -6,7 +6,7 @@ import { characters as initialCharacters, ships as initialShips } from "./catalo
 import type { Character, Counter, Team, Ship } from "./types";
 import AdminPanel from "./AdminPanel";
 import AdminLogin from "./AdminLogin";
-import { getAdminSession, signOut, type AdminSession } from "./auth/cognito";
+import { initializeAuth, signOut, type AdminSession } from "./auth/cognito";
 import CharacterTooltip from "./components/CharacterTooltip";
 import UnitImage from "./components/UnitImage";
 import { getTeamCharacters, normalizeSearch, readTeamAccessCounts, TEAM_ACCESS_STORAGE_KEY, type TeamAccessCounts } from "./utils";
@@ -33,7 +33,7 @@ function App() {
   const [counters, setCounters] = useState<Counter[]>(initialCounters);
   const [ships, setShips] = useState<Ship[]>(initialShips);
   const [adminOpen, setAdminOpen] = useState(false);
-  const [adminSession, setAdminSession] = useState<AdminSession | null>(() => getAdminSession());
+  const [adminSession, setAdminSession] = useState<AdminSession | null>(null);\n  const [authReady, setAuthReady] = useState(false);\n  const [authError, setAuthError] = useState("");
   const [query, setQuery] = useState("");
   const [mode, setMode] = useState<"All" | "GAC" | "TW">("All");
   const [format, setFormat] = useState<"All" | "3v3" | "5v5">("All");
@@ -41,6 +41,23 @@ function App() {
   const [visibleCount, setVisibleCount] = useState(8);
   const [teamAccessCounts, setTeamAccessCounts] = useState<TeamAccessCounts>(readTeamAccessCounts);
   const teamsById = useMemo(() => Object.fromEntries(teams.map(team => [team.id, team])), [teams]);
+
+  useEffect(() => {
+    let active = true;
+    initializeAuth()
+      .then(session => {
+        if (!active) return;
+        setAdminSession(session);
+        setAuthReady(true);
+      })
+      .catch(error => {
+        if (!active) return;
+        setAuthError(error instanceof Error ? error.message : "Unable to complete Cognito authentication.");
+        setAdminSession(null);
+        setAuthReady(true);
+      });
+    return () => { active = false; };
+  }, []);
 
   const results = useMemo(() => teams.filter(team => {
     const normalizedQuery = normalizeSearch(query);
@@ -67,8 +84,19 @@ function App() {
   const avoidedCounters = selectedCounters.filter(counter => counter.category === "Avoid");
 
   if (adminOpen) {
-    if (!adminSession) return <AdminLogin onBack={() => setAdminOpen(false)} onAuthenticated={setAdminSession} />;
-    return <AdminPanel characters={characters} ships={ships} teams={teams} counters={counters} onBack={() => setAdminOpen(false)} onLogout={() => { signOut(); setAdminSession(null); setAdminOpen(false); }} onSave={data => { setCharacters(data.characters); setTeams(data.teams); setCounters(data.counters); setShips(data.ships); }}/>;
+    if (!authReady) return <AdminLogin onBack={() => setAdminOpen(false)} loading />;
+    if (!adminSession || !adminSession.groups.includes("Admins")) {
+      const accessError = adminSession
+        ? "Your account is signed in, but it is not a member of the Cognito Admins group."
+        : authError;
+      return <AdminLogin
+        onBack={() => setAdminOpen(false)}
+        error={accessError}
+        authenticated={Boolean(adminSession)}
+        onSignOut={() => { void signOut(); setAdminSession(null); }}
+      />;
+    }
+    return <AdminPanel characters={characters} ships={ships} teams={teams} counters={counters} onBack={() => setAdminOpen(false)} onLogout={() => { void signOut(); setAdminSession(null); setAdminOpen(false); }} onSave={data => { setCharacters(data.characters); setTeams(data.teams); setCounters(data.counters); setShips(data.ships); }}/>;
   }
 
   return <main className="app-shell">
