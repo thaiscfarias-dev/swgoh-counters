@@ -5,6 +5,8 @@ interface CharacterTooltipProps {
   character: Character;
   leader?: boolean;
   children: ReactNode;
+  interactive?: boolean;
+  className?: string;
 }
 
 const alignmentLabels: Record<Character["alignment"], string> = {
@@ -14,7 +16,7 @@ const alignmentLabels: Record<Character["alignment"], string> = {
   unknown: "UNKNOWN ALIGNMENT",
 };
 
-export default function CharacterTooltip({ character, leader = false, children }: CharacterTooltipProps) {
+export default function CharacterTooltip({ character, leader = false, children, interactive = true, className = "" }: CharacterTooltipProps) {
   const [pinned, setPinned] = useState(false);
   const image = character.image;
 
@@ -28,20 +30,20 @@ export default function CharacterTooltip({ character, leader = false, children }
 
   return (
     <div
-      className={`portrait-wrap character-tooltip-anchor ${leader ? "leader-wrap" : ""} ${pinned ? "tooltip-pinned" : ""}`}
-      role="button"
-      tabIndex={0}
+      className={`portrait-wrap character-tooltip-anchor ${leader ? "leader-wrap" : ""} ${pinned ? "tooltip-pinned" : ""} ${className}`}
+      role={interactive ? "button" : undefined}
+      tabIndex={interactive ? 0 : 0}
       aria-label={`${character.name}, ${character.role ?? "Unclassified"}`}
-      aria-expanded={pinned}
-      onClick={() => setPinned(value => !value)}
-      onKeyDown={handleKeyDown}
-      onBlur={() => setPinned(false)}
+      aria-expanded={interactive ? pinned : undefined}
+      onClick={interactive ? () => setPinned(value => !value) : undefined}
+      onKeyDown={interactive ? handleKeyDown : undefined}
+      onBlur={interactive ? () => setPinned(false) : undefined}
     >
       {children}
       <div className="character-tooltip" role="tooltip">
         <div className="tooltip-main">
           <div className={`tooltip-portrait ${character.galacticLegend ? "legend" : character.alignment}`}>
-            {image ? <img src={image} alt="" loading="lazy" /> : <span>{character.short}</span>}
+            {image ? <img src={image} alt="" loading="lazy" onError={event => { event.currentTarget.remove(); }} /> : <span>{character.short}</span>}
           </div>
           <div className="tooltip-unit-info">
             <span className="tooltip-kicker">{leader ? "SQUAD LEADER" : "CHARACTER INTEL"}</span>
