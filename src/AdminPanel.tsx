@@ -63,6 +63,7 @@ export default function AdminPanel({ characters, ships, teams, counters, onSave,
   const [catalogAlignmentFilter, setCatalogAlignmentFilter] = useState<"All" | Alignment>("All");
   const [catalogRoleFilter, setCatalogRoleFilter] = useState<"All" | Role>("All");
   const [catalogLegendFilter, setCatalogLegendFilter] = useState<"All" | "Yes" | "No">("All");
+  const [catalogCapitalShipFilter, setCatalogCapitalShipFilter] = useState<"All" | "Yes" | "No">("All");
   const [catalogFactionFilter, setCatalogFactionFilter] = useState("All");
   const [teamSearch, setTeamSearch] = useState("");
   const [counterSearch, setCounterSearch] = useState("");
@@ -84,6 +85,7 @@ export default function AdminPanel({ characters, ships, teams, counters, onSave,
     setCatalogAlignmentFilter("All");
     setCatalogRoleFilter("All");
     setCatalogLegendFilter("All");
+    setCatalogCapitalShipFilter("All");
     setCatalogFactionFilter("All");
     setTeamSearch("");
     setCounterSearch("");
@@ -187,7 +189,8 @@ export default function AdminPanel({ characters, ships, teams, counters, onSave,
   );
   const filteredShips = ships.filter(ship =>
     (!shipSearch.trim() || normalizeSearch(ship.name).includes(normalizeSearch(shipSearch))) &&
-    matchesCatalogFilters(ship)
+    matchesCatalogFilters(ship) &&
+    (catalogCapitalShipFilter === "All" || (catalogCapitalShipFilter === "Yes" ? ship.capitalShip : !ship.capitalShip))
   );
   const filteredTeams = teams.filter(team => !teamSearch.trim() || normalizeSearch(`${teamMembers(team)} ${team.format}`).includes(normalizeSearch(teamSearch))).map((team, index) => ({ team, index })).sort((a, b) => (teamAccessCounts[b.team.id] ?? 0) - (teamAccessCounts[a.team.id] ?? 0) || a.index - b.index).map(item => item.team);
   const filteredCounters = counters.filter(counter => !counterSearch.trim() || normalizeSearch(`${teamMembers(teams.find(team => team.id === counter.attackingTeamId) ?? { characterIds: [] } as Team)} ${teamMembers(teams.find(team => team.id === counter.defensiveTeamId) ?? { characterIds: [] } as Team)} ${counter.mode} ${counter.category}`).includes(normalizeSearch(counterSearch)));
@@ -230,6 +233,7 @@ export default function AdminPanel({ characters, ships, teams, counters, onSave,
           <div className="member-filters catalog-filters">
             <select aria-label="Filter ships by alignment" value={catalogAlignmentFilter} onChange={e => { setCatalogAlignmentFilter(e.target.value as "All" | Alignment); setVisibleAdminCount(8); }}><option value="All">All alignments</option><option value="light">Light Side</option><option value="dark">Dark Side</option><option value="neutral">Neutral</option><option value="unknown">Unclassified</option></select>
             <select aria-label="Filter ships by role" value={catalogRoleFilter} onChange={e => { setCatalogRoleFilter(e.target.value as "All" | Role); setVisibleAdminCount(8); }}><option value="All">All roles</option>{(["Support","Tank","Attacker","Healer","Unclassified"] as Role[]).map(role => <option key={role} value={role}>{role}</option>)}</select>
+            <select aria-label="Filter ships by capital ship" value={catalogCapitalShipFilter} onChange={e => { setCatalogCapitalShipFilter(e.target.value as "All" | "Yes" | "No"); setVisibleAdminCount(8); }}><option value="All">All ship types</option><option value="Yes">Capital Ships</option><option value="No">Fighters</option></select>
             <select aria-label="Filter ships by faction" value={catalogFactionFilter} onChange={e => { setCatalogFactionFilter(e.target.value); setVisibleAdminCount(8); }}><option value="All">All factions</option>{catalogFactionOptions(ships).map(faction => <option key={faction} value={faction}>{faction}</option>)}</select>
           </div>
         </>}
