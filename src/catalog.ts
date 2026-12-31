@@ -658,7 +658,7 @@ export const catalogCharacters: Character[] = [
       "Clone Trooper",
       "Galactic Republic"
     ],
-    "image": "/images/icons/65px-Unit-Character-CC-2224_"Cody"-portrait.png"
+    "image": "/images/icons/65px-Unit-Character-CC-2224_Cody-portrait.png"
   },
   {
     "id": "swgoh-cerejunda",
@@ -889,7 +889,7 @@ export const catalogCharacters: Character[] = [
       "Clone Trooper",
       "Galactic Republic"
     ],
-    "image": "/images/icons/65px-Unit-Character-CT-21-0408_"Echo"-portrait.png"
+    "image": "/images/icons/65px-Unit-Character-CT-21-0408_Echo-portrait.png"
   },
   {
     "id": "swgoh-ct5555",
@@ -902,7 +902,7 @@ export const catalogCharacters: Character[] = [
       "Clone Trooper",
       "Galactic Republic"
     ],
-    "image": "/images/icons/65px-Unit-Character-CT-5555_"Fives"-portrait.png"
+    "image": "/images/icons/65px-Unit-Character-CT-5555_Fives-portrait.png"
   },
   {
     "id": "swgoh-ct7567",
@@ -915,7 +915,7 @@ export const catalogCharacters: Character[] = [
       "Clone Trooper",
       "Galactic Republic"
     ],
-    "image": "/images/icons/65px-Unit-Character-CT-7567_"Rex"-portrait.png"
+    "image": "/images/icons/65px-Unit-Character-CT-7567_Rex-portrait.png"
   },
   {
     "id": "swgoh-operative",
@@ -1445,7 +1445,7 @@ export const catalogCharacters: Character[] = [
       "Rebel",
       "Phoenix"
     ],
-    "image": "/images/icons/65px-Unit-Character-Garazeb_"Zeb"_Orrelios-portrait.png"
+    "image": "/images/icons/65px-Unit-Character-Garazeb_Zeb_Orrelios-portrait.png"
   },
   {
     "id": "swgoh-grievous",
