@@ -39,16 +39,18 @@ export default function AdminLogin({
       {!isCognitoConfigured && <div className="admin-login-config">COGNITO SETUP REQUIRED. Configure VITE_AWS_REGION, VITE_COGNITO_USER_POOL_ID, VITE_COGNITO_CLIENT_ID, and VITE_COGNITO_DOMAIN in your local .env file.</div>}
       {(error || signInError) && <div className="admin-login-error" role="alert">{error || signInError}</div>}
       {loading && <p role="status">CHECKING ADMINISTRATOR SESSION...</p>}
-      {authenticated ? (
-        <button className="admin-login-submit" type="button" onClick={onSignOut}>
-          <LogOut size={14} /> SIGN OUT
-        </button>
-      ) : (
-        <button className="admin-login-submit" type="button" onClick={handleSignIn} disabled={!isCognitoConfigured || redirecting || loading}>
-          <LockKeyhole size={14} /> {redirecting ? "REDIRECTING..." : "CONTINUE WITH COGNITO"}
-        </button>
-      )}
-      <button className="back-button admin-login-back" type="button" onClick={onBack}><ArrowLeft size={15}/> BACK TO COUNTER LOOKUP</button>
+      <div className="admin-login-actions">
+        {authenticated ? (
+          <button className="admin-login-submit" type="button" onClick={onSignOut}>
+            <LogOut size={14} /> SIGN OUT
+          </button>
+        ) : (
+          <button className="admin-login-submit" type="button" onClick={handleSignIn} disabled={!isCognitoConfigured || redirecting || loading}>
+            <LockKeyhole size={14} /> {redirecting ? "REDIRECTING..." : "CONTINUE WITH COGNITO"}
+          </button>
+        )}
+        <button className="back-button admin-login-back" type="button" onClick={onBack}><ArrowLeft size={15}/> BACK TO COUNTER LOOKUP</button>
+      </div>
     </section>
   </main>;
 }
