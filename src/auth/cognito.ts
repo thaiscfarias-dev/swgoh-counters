@@ -4,7 +4,7 @@ const env = (import.meta as unknown as { env: Record<string, string | undefined>
 const region = env.VITE_AWS_REGION ?? "";
 const userPoolId = env.VITE_COGNITO_USER_POOL_ID ?? "";
 const clientId = env.VITE_COGNITO_CLIENT_ID ?? "";
-const cognitoDomain = (env.VITE_COGNITO_DOMAIN ?? "").replace(/^https?:\\/\\//, "").replace(/\\/$/, "");
+const cognitoDomain = (env.VITE_COGNITO_DOMAIN ?? "").replace(/^https?:\/\//, "").replace(/\/$/, "");
 
 export const isCognitoConfigured = Boolean(region && userPoolId && clientId && cognitoDomain);
 
