@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { ArrowLeft, Plus, Pencil, Trash2, Users, Shield, Swords, Search } from "lucide-react";
+import { ArrowLeft, Plus, Pencil, Trash2, Users, Shield, Swords, Search, LogOut } from "lucide-react";
 import type { Alignment, Character, Counter, CounterCategory, GameMode, Role, Team, Ship } from "./types";
 import CharacterTooltip from "./components/CharacterTooltip";
 import UnitImage from "./components/UnitImage";
@@ -12,6 +12,7 @@ type Props = {
   counters: Counter[];
   onSave: (data: { characters: Character[]; teams: Team[]; counters: Counter[]; ships: Ship[] }) => void;
   onBack: () => void;
+  onLogout: () => void;
 };
 
 type Tab = "characters" | "ships" | "teams" | "counters";
@@ -50,7 +51,7 @@ function AdminPortrait({ name, short, image, role, alignment = "unknown", factio
   </CharacterTooltip>;
 }
 
-export default function AdminPanel({ characters, ships, teams, counters, onSave, onBack }: Props) {
+export default function AdminPanel({ characters, ships, teams, counters, onSave, onBack, onLogout }: Props) {
   const [teamAccessCounts] = useState<TeamAccessCounts>(readTeamAccessCounts);
   const [visibleAdminCount, setVisibleAdminCount] = useState(8);
   const [tab, setTab] = useState<Tab>("characters");
@@ -217,7 +218,7 @@ export default function AdminPanel({ characters, ships, teams, counters, onSave,
 
   return <main className="admin-shell">
     <header className="admin-header">
-      <button className="back-button" onClick={onBack}><ArrowLeft size={16} /> BACK TO COUNTER LOOKUP</button>
+      <div className="admin-header-actions"><button className="back-button" onClick={onBack}><ArrowLeft size={16} /> BACK TO COUNTER LOOKUP</button><button className="back-button" onClick={onLogout}><LogOut size={15} /> SIGN OUT</button></div>
       <div className="admin-title"><span className="eyebrow">COUNTER INTEL / CONTROL ROOM</span><h1>Admin <em>panel.</em></h1><p>Manage the character database, squads and counter recommendations.</p></div>
       <div className="admin-warning">LOCAL PREVIEW · CHANGES ARE NOT SAVED TO A SERVER</div>
     </header>
