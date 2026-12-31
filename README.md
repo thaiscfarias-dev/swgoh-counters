@@ -6,7 +6,7 @@ The project is designed to make counter research faster: search for a character,
 
 The interface is in English and uses a tactical visual identity inspired by the charcoal, grey, red, and white palette of **Star Wars: The Bad Batch**.
 
- > **Project status:** The frontend, initial data model, and Cognito sign-in flow are implemented in the codebase. AWS User Pool configuration, persistent storage, API integration, and deployment are still pending. The current team and counter records are illustrative preview data.
+> **Project status:** The frontend, initial data model, and Cognito sign-in flow are implemented in the codebase. AWS User Pool configuration, persistent storage, API integration, and deployment are still pending. The current team and counter records are illustrative preview data.
 
 ## Product scope
 
@@ -37,7 +37,7 @@ This is a counter reference, not a battle tracker. It does not calculate win pro
 
 ### Planned AWS architecture
 
-The target deployment is serverless and uses managed AWS services. No virtual machines or always-on application servers are planned. A Lambda Function URL is preferred over API Gateway for the initial low-traffic API because the URL itself has no additional endpoint fee; Lambda invocation and execution charges still apply outside applicable free allowances.
+The target deployment is serverless and uses managed AWS services. No virtual machines or always-on application servers are planned. A Lambda Function URL is preferred over API Gateway for the initial low-traffic API because the URL itself has no additional endpoint fee; Lambda invocation and execution charges still apply outside applicable free allowances. The intended routing is a single CloudFront distribution: static requests go to the private S3 origin, while `/api/*` requests go to the Lambda Function URL. The Lambda origin will accept requests only when they arrive through the configured CloudFront origin header, and the handler will separately validate Cognito access tokens for administrator operations.
 
 | Layer | Planned service | Responsibility |
 | --- | --- | --- |
@@ -167,8 +167,8 @@ npm run preview
 The AWS implementation will be designed around low and irregular traffic:
 
 - Prefer managed services that scale to zero or have predictable free allowances.
-- Evaluate CloudFront's $0 flat-rate Free plan for the frontend delivery layer; it currently includes a defined monthly allowance and does not charge overages within that plan. Confirm its availability and S3 origin compatibility before selecting it.
-- Keep the S3 bucket private and serve assets through CloudFront Origin Access Control.
+- Use CloudFront's $0 flat-rate Free plan if it is available for the account: the published allowance is 1 million requests, 100 GB transfer, 5 GB of S3 Standard storage credits, and five WAF rules, with no overage charges for the plan. Confirm the plan selection in the console before creating resources.
+- Keep the S3 bucket private and serve assets through CloudFront Origin Access Control. S3 storage credits do not mean every S3 API request is included, so keep deployment and origin requests low.
 - Use Cognito User Pools Lite with password-based authentication, subject to its current free-tier terms.
 - Use Lambda Function URLs for the initial API to avoid a separate API Gateway request charge; validate Cognito JWTs in the Lambda handler before any write operation.
 - Use DynamoDB provisioned capacity only within the applicable always-free allowance (25 RCUs, 25 WCUs, and 25 GB per account/Region). Start with the minimum practical capacity (for example, 1 RCU and 1 WCU), and do not enable auto scaling or optional paid features.
