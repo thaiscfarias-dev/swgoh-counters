@@ -57,6 +57,7 @@ h2, h3 { margin: 6px 0 0; font: 700 30px 'Barlow Condensed', sans-serif; text-tr
 .filter-group > span { margin-right: 5px; color: #777f86; }
 .filter { border: 1px solid #3b4248; padding: 7px 10px; color: #aeb4b9; background: transparent; font: 9px 'DM Mono', monospace; }
 .filter.active { border-color: var(--red); color: white; background: #752c31; }
+.load-more { width: 100%; min-height: 38px; margin-top: 2px; padding: 10px 14px; text-align: center; }
 .content-grid { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(360px, .95fr); gap: 20px; align-items: start; }
 .squad-list { display: grid; gap: 10px; }
 .squad-card { width: 100%; padding: 16px 17px 13px; text-align: left; color: inherit; background: #1a1d20; border: 1px solid #343a40; transition: border-color .15s, background .15s; }
