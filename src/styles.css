@@ -320,3 +320,22 @@ footer b { color: var(--red); }
 .catalog-filters select { width: 100%; min-width: 0; min-height: 36px; padding: 7px; border: 1px solid #414950; color: #e9ebec; background: #22272b; font: 10px Inter, sans-serif; }
 .catalog-filters select:focus { outline: 0; border-color: var(--red); }
 .catalog-filters select option { background: #22272b; }
+
+
+/* Cognito administrator sign-in */
+.admin-login-shell { min-height: 100vh; display: grid; place-items: center; padding: 28px 16px; }
+.admin-login-card { width: min(100%, 440px); padding: 30px; background: #1a1d20; border: 1px solid #414950; border-top: 3px solid var(--red); box-shadow: 0 18px 55px #0007; }
+.admin-login-brand { color: #c94b50; font: 9px 'DM Mono', monospace; letter-spacing: 1.7px; }
+.admin-login-card h1 { margin: 16px 0 8px; font-size: 48px; }
+.admin-login-card > p { color: #a7adb2; font-size: 12px; line-height: 1.6; }
+.admin-login-form { display: grid; gap: 13px; margin-top: 24px; }
+.admin-login-form label { display: grid; gap: 7px; color: #92999f; font: 9px 'DM Mono', monospace; letter-spacing: .8px; }
+.admin-login-form input { width: 100%; min-height: 42px; padding: 10px 12px; border: 1px solid #414950; outline: 0; color: #f0f1f2; background: #22272b; font: 12px Inter, sans-serif; }
+.admin-login-form input:focus { border-color: var(--red); }
+.admin-login-submit { min-height: 44px; margin-top: 5px; border: 0; color: white; background: #a9363c; font: 10px 'DM Mono', monospace; letter-spacing: 1px; }
+.admin-login-submit:disabled { cursor: not-allowed; opacity: .45; }
+.admin-login-error, .admin-login-config { margin-top: 15px; padding: 11px 12px; border: 1px solid #795e2a; color: #e5bd4d; font: 10px/1.6 'DM Mono', monospace; overflow-wrap: anywhere; }
+.admin-login-error { border-color: #8a3d42; color: #f08b8f; }
+.admin-login-back { margin-top: 20px; }
+.admin-header-actions { display: flex; align-items: center; justify-content: space-between; gap: 14px; }
+@media (max-width: 600px) { .admin-login-card { padding: 22px; } .admin-header-actions { align-items: flex-start; flex-direction: column; gap: 4px; } }
