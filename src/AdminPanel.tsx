@@ -14,6 +14,21 @@ type Props = {
 
 type Tab = "characters" | "ships" | "teams" | "counters";
 
+const TEAM_ACCESS_STORAGE_KEY = "swgoh-counter-intel-team-access-v1";
+type TeamAccessCounts = Record<string, number>;
+
+function readTeamAccessCounts(): TeamAccessCounts {
+  try {
+    const stored = window.localStorage.getItem(TEAM_ACCESS_STORAGE_KEY);
+    if (!stored) return {};
+    const parsed: unknown = JSON.parse(stored);
+    if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) return {};
+    return Object.fromEntries(Object.entries(parsed).filter(([, count]) => typeof count === "number" && Number.isFinite(count) && count > 0)) as TeamAccessCounts;
+  } catch {
+    return {};
+  }
+}
+
 function FactionMultiSelect({ options, value, onChange, hint }: { options: string[]; value: string[]; onChange: (value: string[]) => void; hint: string }) {
   const [search, setSearch] = useState("");
   const filtered = options.filter(option => normalizeSearch(option).includes(normalizeSearch(search)));
@@ -68,6 +83,7 @@ function AdminPortrait({ name, short, image, role, alignment = "unknown", factio
 }
 
 export default function AdminPanel({ characters, ships, teams, counters, onSave, onBack }: Props) {
+  const [teamAccessCounts] = useState<TeamAccessCounts>(readTeamAccessCounts);
   const [tab, setTab] = useState<Tab>("characters");
   const [editingId, setEditingId] = useState("");
   const [characterForm, setCharacterForm] = useState<Character>({ id: "", name: "", short: "", alignment: "light", role: "Attacker" });
@@ -186,7 +202,7 @@ export default function AdminPanel({ characters, ships, teams, counters, onSave,
   const factionOptions = [...new Set([...factionPresets, ...characters.flatMap(character => character.factions ?? []), ...ships.flatMap(ship => ship.factions ?? [])])].sort();
   const filteredCatalogCharacters = catalogCharacterSearch.trim() ? characters.filter(character => normalizeSearch(character.name).includes(normalizeSearch(catalogCharacterSearch))) : [];
   const filteredShips = shipSearch.trim() ? ships.filter(ship => normalizeSearch(ship.name).includes(normalizeSearch(shipSearch))) : [];
-  const filteredTeams = teamSearch.trim() ? teams.filter(team => normalizeSearch(`${teamMembers(team)} ${team.mode} ${team.format}`).includes(normalizeSearch(teamSearch))) : [];
+  const filteredTeams = (teamSearch.trim() ? teams.filter(team => normalizeSearch(`${teamMembers(team)} ${team.mode} ${team.format}`).includes(normalizeSearch(teamSearch))) : []).map((team, index) => ({ team, index })).sort((a, b) => (teamAccessCounts[b.team.id] ?? 0) - (teamAccessCounts[a.team.id] ?? 0) || a.index - b.index).map(item => item.team);
   const filteredCounters = counterSearch.trim() ? counters.filter(counter => normalizeSearch(`${teamMembers(teams.find(team => team.id === counter.attackingTeamId) ?? { characterIds: [] } as Team)} ${teamMembers(teams.find(team => team.id === counter.defensiveTeamId) ?? { characterIds: [] } as Team)} ${counter.category}`).includes(normalizeSearch(counterSearch))) : [];
   const filteredDefendingTeams = teams.filter(team => normalizeSearch(`${teamMembers(team)} ${team.mode} ${team.format}`).includes(normalizeSearch(defendingTeamSearch)));
   const filteredAttackingTeams = teams.filter(team => normalizeSearch(`${teamMembers(team)} ${team.mode} ${team.format}`).includes(normalizeSearch(attackingTeamSearch)));
