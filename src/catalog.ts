@@ -719,7 +719,7 @@ export const catalogCharacters: Character[] = [
       "Rebel Fighter",
       "Rogue One"
     ],
-    "image": ""
+    "image": "/images/icons/65px-Unit-Character-Chirrut_Imwe-portrait.png"
   },
   {
     "id": "swgoh-choppers3",
@@ -4067,7 +4067,7 @@ export const ships: Ship[] = [
     "id": "swgoh-capitalexecutor",
     "name": "Executor",
     "short": "EXE",
-    "image": "",
+    "image": "/images/icons/50px-Tex.charui_executor.png",
     "capitalShip": true,
     "alignment": "dark",
     "factions": []
@@ -4544,7 +4544,7 @@ export const ships: Ship[] = [
     "id": "swgoh-tieinterceptor",
     "name": "TIE/IN Interceptor Prototype",
     "short": "TII",
-    "image": "",
+    "image": "/images/icons/50px-Unit-Ship-TIE-IN_Interceptor_Prototype-portrait.png",
     "capitalShip": false,
     "alignment": "dark",
     "factions": []
