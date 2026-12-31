@@ -266,8 +266,8 @@ footer b { color: var(--red); }
 .admin-portrait.unknown { border-color: #92999f; border-style: dashed; }
 .admin-portrait.legend { border-color: var(--yellow); box-shadow: 0 0 0 1px #e5bd4d55, 0 0 12px #e5bd4d35; }
 .admin-portrait-wrap.leader .admin-portrait { box-shadow: inset 0 0 0 1px #d6ad48; }
-.admin-portrait-name, .admin-portrait-role { display: block; width: 100%; overflow: hidden; color: #c5c9cc; font-size: 8px; line-height: 1.25; text-align: center; text-overflow: ellipsis; white-space: nowrap; }
-.admin-portrait-role { color: #92999f; font: 7px 'DM Mono', monospace; }
+.admin-portrait-name, .admin-portrait-role { display: block; width: 100%; overflow: visible; color: #d5d9dc; font-size: 10px; line-height: 1.2; text-align: center; text-overflow: clip; white-space: normal; overflow-wrap: anywhere; }
+.admin-portrait-role { color: #aeb6bc; font: 9px/1.25 'DM Mono', monospace; }
 .admin-team-portraits { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 7px 4px; margin-top: 7px; }
 .admin-team-portraits .admin-portrait-wrap { width: 56px; flex-basis: 56px; }
 .admin-team-portraits .admin-portrait { width: 42px; height: 42px; flex-basis: 42px; }
