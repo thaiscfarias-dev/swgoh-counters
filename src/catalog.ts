@@ -2,7 +2,7 @@
 // Role, alignment and faction tags are left unclassified where the source snapshot does not expose them.
 import type { Character, Ship } from "./types";
 
-export const catalogCharacters: Character[] = [
+export const characters: Character[] = [
   {
     "id": "swgoh-triplezero",
     "name": "0-0-0",
@@ -3933,6 +3933,179 @@ export const catalogCharacters: Character[] = [
       "Unaligned Force User",
       "Droid Destruction Raid"
     ]
+  }
+,
+  {
+    "id": "swgoh-padmeamidala",
+    "name": "Padmé Amidala",
+    "short": "PA",
+    "alignment": "light",
+    "role": "Support",
+    "factions": [
+      "Galactic Republic"
+    ],
+    "image": "/images/icons/65px-Unit-Character-Padmé_Amidala-portrait.png"
+  },
+  {
+    "id": "swgoh-jediknightanakin",
+    "name": "Jedi Knight Anakin",
+    "short": "JA",
+    "alignment": "light",
+    "role": "Attacker",
+    "factions": [
+      "Jedi",
+      "Galactic Republic"
+    ],
+    "image": "/images/icons/65px-Unit-Character-Jedi_Knight_Anakin-portrait.png"
+  },
+  {
+    "id": "swgoh-generalkenobi",
+    "name": "General Kenobi",
+    "short": "GK",
+    "alignment": "light",
+    "role": "Tank",
+    "factions": [
+      "Jedi",
+      "Galactic Republic"
+    ],
+    "image": "/images/icons/65px-Unit-Character-General_Kenobi-portrait.png"
+  },
+  {
+    "id": "swgoh-c3po",
+    "name": "C-3PO",
+    "short": "3P",
+    "alignment": "light",
+    "role": "Support",
+    "factions": [
+      "Galactic Republic"
+    ],
+    "image": "/images/icons/65px-Unit-Character-C-3PO-portrait.png"
+  },
+  {
+    "id": "swgoh-barrissoffee",
+    "name": "Barriss Offee",
+    "short": "BO",
+    "alignment": "light",
+    "role": "Healer",
+    "factions": [
+      "Jedi",
+      "Galactic Republic"
+    ],
+    "image": "/images/icons/65px-Unit-Character-Barriss_Offee-portrait.png"
+  },
+  {
+    "id": "swgoh-macewindu",
+    "name": "Mace Windu",
+    "short": "MW",
+    "alignment": "light",
+    "role": "Tank",
+    "factions": [
+      "Jedi",
+      "Galactic Republic"
+    ],
+    "image": "/images/icons/65px-Unit-Character-Mace_Windu-portrait.png"
+  },
+  {
+    "id": "swgoh-rey",
+    "name": "Rey",
+    "short": "REY",
+    "alignment": "light",
+    "role": "Attacker",
+    "galacticLegend": true,
+    "factions": [
+      "Resistance"
+    ],
+    "image": "/images/icons/65px-Unit-Character-Rey-portrait.png"
+  },
+  {
+    "id": "swgoh-bensolo",
+    "name": "Ben Solo",
+    "short": "BS",
+    "alignment": "light",
+    "role": "Attacker",
+    "factions": [
+      "Resistance"
+    ],
+    "image": "/images/icons/65px-Unit-Character-Ben_Solo-portrait.png"
+  },
+  {
+    "id": "swgoh-finn",
+    "name": "Finn",
+    "short": "FIN",
+    "alignment": "light",
+    "role": "Tank",
+    "factions": [
+      "Resistance"
+    ],
+    "image": "/images/icons/65px-Unit-Character-Finn-portrait.png"
+  },
+  {
+    "id": "swgoh-darthvader",
+    "name": "Darth Vader",
+    "short": "DV",
+    "alignment": "dark",
+    "role": "Attacker",
+    "factions": [
+      "Empire",
+      "Sith"
+    ],
+    "image": "/images/icons/65px-Unit-Character-Darth_Vader-portrait.png"
+  },
+  {
+    "id": "swgoh-emperorpalpatine",
+    "name": "Emperor Palpatine",
+    "short": "EP",
+    "alignment": "dark",
+    "role": "Support",
+    "factions": [
+      "Empire",
+      "Sith"
+    ],
+    "image": "/images/icons/65px-Unit-Character-Emperor_Palpatine-portrait.png"
+  },
+  {
+    "id": "swgoh-mar jade",
+    "name": "Mara Jade",
+    "short": "MJ",
+    "alignment": "dark",
+    "role": "Support",
+    "factions": [
+      "Empire"
+    ],
+    "image": ""
+  },
+  {
+    "id": "swgoh-grandadmiralthrawn",
+    "name": "Grand Admiral Thrawn",
+    "short": "GAT",
+    "alignment": "dark",
+    "role": "Support",
+    "factions": [
+      "Empire"
+    ],
+    "image": "/images/icons/65px-Unit-Character-Grand_Admiral_Thrawn-portrait.png"
+  },
+  {
+    "id": "swgoh-kylorenunmasked",
+    "name": "Kylo Ren (Unmasked)",
+    "short": "KRU",
+    "alignment": "dark",
+    "role": "Tank",
+    "factions": [
+      "First Order"
+    ],
+    "image": "/images/icons/65px-Unit-Character-Kylo_Ren_(Unmasked)-portrait.png"
+  },
+  {
+    "id": "swgoh-generalhux",
+    "name": "General Hux",
+    "short": "HUX",
+    "alignment": "dark",
+    "role": "Support",
+    "factions": [
+      "First Order"
+    ],
+    "image": "/images/icons/65px-Unit-Character-General_Hux-portrait.png"
   }
 ];
 
