@@ -33,7 +33,7 @@ export default function CharacterTooltip({ character, leader = false, children, 
     <div
       className={`portrait-wrap character-tooltip-anchor ${leader ? "leader-wrap" : ""} ${pinned ? "tooltip-pinned" : ""} ${className}`}
       role={interactive ? "button" : undefined}
-      tabIndex={interactive ? 0 : 0}
+      tabIndex={0}
       aria-label={`${character.name}, ${character.role ?? "Unclassified"}`}
       aria-expanded={interactive ? pinned : undefined}
       onClick={interactive ? () => setPinned(value => !value) : undefined}
