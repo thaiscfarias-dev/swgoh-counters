@@ -41,7 +41,7 @@ const normalizeSearch = (value: string) => value.normalize("NFD").replace(/[\u03
 function AdminPortrait({ name, short, image, role, alignment = "unknown", factions = [], galacticLegend = false, leader = false, className = "" }: { name: string; short: string; image?: string; role?: string; alignment?: Character["alignment"]; factions?: string[]; galacticLegend?: boolean; leader?: boolean; className?: string }) {
   const alignmentLabel = alignment === "light" ? "LIGHT SIDE" : alignment === "dark" ? "DARK SIDE" : alignment === "neutral" ? "NEUTRAL" : "UNKNOWN ALIGNMENT";
   return <div className={`admin-portrait-wrap character-tooltip-anchor ${className} ${leader ? "tooltip-leader" : ""}`} tabIndex={0} aria-label={`${name}, ${role ?? "Unclassified"}`}>
-    <span className="admin-portrait">
+    <span className={`admin-portrait ${galacticLegend ? "legend" : alignment}`}>
       <span className="admin-portrait-fallback">{short}</span>
       {image && <img src={image} alt="" loading="lazy" onError={event => { event.currentTarget.remove(); }} />}
     </span>
