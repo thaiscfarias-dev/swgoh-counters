@@ -133,7 +133,7 @@ footer b { color: var(--red); }
 .admin-record { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; border-top: 1px solid #30363b; }
 .admin-record strong { display: block; color: #e6e8e9; font-size: 11px; line-height: 1.5; }
 .admin-record small { display: block; margin-top: 4px; color: #92999f; font: 8px 'DM Mono', monospace; letter-spacing: .5px; }
-.record-arrow { color: var(--red); padding: 0 5px; }
+.record-arrow { align-self: center; flex: 0 0 auto; color: var(--red); padding: 0 5px; }
 .record-actions { display: flex; gap: 5px; flex-shrink: 0; }
 .record-actions button { width: 30px; height: 30px; display: grid; place-items: center; border: 1px solid #3b4248; color: #aeb4b9; background: transparent; }
 .record-actions button:hover { border-color: var(--red); color: white; }
