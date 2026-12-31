@@ -276,7 +276,7 @@ export default function AdminPanel({ characters, ships, teams, counters, onSave,
           <button className="save-button" onClick={saveCharacter}><Plus size={16}/>{editingId ? "SAVE CHARACTER" : "ADD CHARACTER"}</button>
         </div>}
         {tab === "teams" && <div className="form-fields">
-          <label>FORMAT<select value={teamForm.format} onChange={e => setTeamForm({...teamForm, format:e.target.value as Team["format"], characterIds:e.target.value === "3v3" ? teamForm.characterIds.slice(0,3) : teamForm.characterIds})}><option value="3v3">3v3</option><option value="5v5">5v5</option></select></label>}
+          <label>FORMAT<select value={teamForm.format} onChange={e => setTeamForm({...teamForm, format:e.target.value as Team["format"], characterIds:e.target.value === "3v3" ? teamForm.characterIds.slice(0,3) : teamForm.characterIds})}><option value="3v3">3v3</option><option value="5v5">5v5</option></select></label>
           <div className="member-picker"><span>CHARACTERS · SELECT IN LEADER-FIRST ORDER</span><p>The first selected character becomes the leader. Select 3 to 5 characters.</p>
             <div className="member-filters">
               <label className="member-search"><Search size={14}/><input value={characterSearch} onChange={e=>setCharacterSearch(e.target.value)} placeholder="Search characters..."/></label>
