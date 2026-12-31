@@ -27,7 +27,6 @@ export { ships };
 export const teams: Team[] = [
   {
     "id": "team-swgoh-glhondo-swgoh-brutus-swgoh-captainsilvo-swgoh-sm33-swgoh-vane",
-    "mode": "GAC",
     "format": "5v5",
     "characterIds": [
       "swgoh-glhondo",
@@ -39,7 +38,6 @@ export const teams: Team[] = [
   },
   {
     "id": "team-swgoh-lordvader-swgoh-appo-swgoh-disguisedclonetrooper-swgoh-operative-swgoh-scorch",
-    "mode": "GAC",
     "format": "5v5",
     "characterIds": [
       "swgoh-lordvader",
@@ -51,7 +49,6 @@ export const teams: Team[] = [
   },
   {
     "id": "team-swgoh-glahsokatano-swgoh-ezraexile-swgoh-generalsyndulla-swgoh-huyang-swgoh-padawansabine",
-    "mode": "GAC",
     "format": "5v5",
     "characterIds": [
       "swgoh-glahsokatano",
@@ -63,7 +60,6 @@ export const teams: Team[] = [
   },
   {
     "id": "team-swgoh-jabbathehutt-swgoh-bobafett-swgoh-boushh-swgoh-krrsantan-swgoh-undercoverlando",
-    "mode": "GAC",
     "format": "5v5",
     "characterIds": [
       "swgoh-jabbathehutt",
@@ -75,7 +71,6 @@ export const teams: Team[] = [
   },
   {
     "id": "team-swgoh-glmandogrogu-swgoh-bishop-swgoh-caradune-swgoh-gopherants-swgoh-rangerzeb",
-    "mode": "GAC",
     "format": "5v5",
     "characterIds": [
       "swgoh-glmandogrogu",
@@ -87,7 +82,6 @@ export const teams: Team[] = [
   },
   {
     "id": "team-swgoh-glleia-swgoh-admiralraddus-swgoh-captaindrogan-swgoh-jynerso-swgoh-r2d2_legendary",
-    "mode": "GAC",
     "format": "5v5",
     "characterIds": [
       "swgoh-glleia",
@@ -99,7 +93,6 @@ export const teams: Team[] = [
   },
   {
     "id": "team-finn-swgoh-epixfinn-swgoh-epixpoe-swgoh-rosetico-swgoh-zoriibliss_v2",
-    "mode": "GAC",
     "format": "5v5",
     "characterIds": [
       "finn",
@@ -111,7 +104,6 @@ export const teams: Team[] = [
   },
   {
     "id": "team-swgoh-greatmothers-swgoh-deathtrooperperidea-swgoh-morganelsbeth-swgoh-nightsisterspirit-swgoh-nighttrooper",
-    "mode": "GAC",
     "format": "5v5",
     "characterIds": [
       "swgoh-greatmothers",
@@ -123,7 +115,6 @@ export const teams: Team[] = [
   },
   {
     "id": "team-swgoh-stranger-swgoh-maulhatefueled-swgoh-plokoon-swgoh-starkiller-swgoh-visasmarr",
-    "mode": "GAC",
     "format": "5v5",
     "characterIds": [
       "swgoh-stranger",
@@ -135,7 +126,6 @@ export const teams: Team[] = [
   },
   {
     "id": "team-swgoh-cerejunda-kru-swgoh-calkestis-swgoh-mauls7-swgoh-taronmalicos",
-    "mode": "GAC",
     "format": "5v5",
     "characterIds": [
       "swgoh-cerejunda",
@@ -147,7 +137,6 @@ export const teams: Team[] = [
   },
   {
     "id": "team-swgoh-glleia-swgoh-c3pochewbacca-swgoh-captaindrogan-swgoh-captainrex-swgoh-r2d2_legendary",
-    "mode": "GAC",
     "format": "5v5",
     "characterIds": [
       "swgoh-glleia",
@@ -159,7 +148,6 @@ export const teams: Team[] = [
   },
   {
     "id": "team-swgoh-glmandogrogu-swgoh-bishop-swgoh-gopherants-swgoh-r5d4-swgoh-rangerzeb",
-    "mode": "GAC",
     "format": "5v5",
     "characterIds": [
       "swgoh-glmandogrogu",
@@ -171,7 +159,6 @@ export const teams: Team[] = [
   },
   {
     "id": "team-swgoh-stranger-swgoh-generalskywalker-swgoh-maulhatefueled-swgoh-starkiller-swgoh-visasmarr",
-    "mode": "GAC",
     "format": "5v5",
     "characterIds": [
       "swgoh-stranger",
@@ -183,7 +170,6 @@ export const teams: Team[] = [
   },
   {
     "id": "team-swgoh-jedimastermacewindu-swgoh-aaylasecura-swgoh-depabillaba-swgoh-jocastanu-swgoh-vanguardtempleguard",
-    "mode": "GAC",
     "format": "5v5",
     "characterIds": [
       "swgoh-jedimastermacewindu",
@@ -195,7 +181,6 @@ export const teams: Team[] = [
   },
   {
     "id": "team-swgoh-bossnass-swgoh-boomadier-swgoh-captaintarpals-swgoh-gunganphalanx-swgoh-jarjarbinks",
-    "mode": "GAC",
     "format": "5v5",
     "characterIds": [
       "swgoh-bossnass",
@@ -207,7 +192,6 @@ export const teams: Team[] = [
   },
   {
     "id": "team-swgoh-cassianundercover-swgoh-cinta-swgoh-kleya-swgoh-luthenrael-swgoh-vel",
-    "mode": "GAC",
     "format": "5v5",
     "characterIds": [
       "swgoh-cassianundercover",
@@ -219,7 +203,6 @@ export const teams: Team[] = [
   },
   {
     "id": "team-swgoh-thirdsister-swgoh-fifthbrother-swgoh-grandinquisitor-swgoh-inquisitorbarriss-swgoh-seventhsister",
-    "mode": "GAC",
     "format": "5v5",
     "characterIds": [
       "swgoh-thirdsister",
@@ -231,7 +214,6 @@ export const teams: Team[] = [
   },
   {
     "id": "team-swgoh-generalskywalker-swgoh-arctrooper501st-swgoh-ct210408-swgoh-ct5555-swgoh-ct7567",
-    "mode": "GAC",
     "format": "5v5",
     "characterIds": [
       "swgoh-generalskywalker",
@@ -243,7 +225,6 @@ export const teams: Team[] = [
   },
   {
     "id": "team-swgoh-captainenoch-swgoh-deathtrooperperidea-swgoh-nighttrooper-swgoh-scouttrooper_v3-swgoh-tiefighterpilot",
-    "mode": "GAC",
     "format": "5v5",
     "characterIds": [
       "swgoh-captainenoch",
@@ -255,7 +236,6 @@ export const teams: Team[] = [
   },
   {
     "id": "team-swgoh-generalsyndulla-swgoh-ezraexile-swgoh-glahsokatano-swgoh-huyang-swgoh-padawansabine",
-    "mode": "GAC",
     "format": "5v5",
     "characterIds": [
       "swgoh-generalsyndulla",
@@ -267,7 +247,6 @@ export const teams: Team[] = [
   },
   {
     "id": "team-swgoh-herasyndullas3-swgoh-captainrex-swgoh-choppers3-swgoh-kananjarruss3-swgoh-sabinewrens3",
-    "mode": "GAC",
     "format": "5v5",
     "characterIds": [
       "swgoh-herasyndullas3",
@@ -279,7 +258,6 @@ export const teams: Team[] = [
   },
   {
     "id": "team-swgoh-mazkanata-swgoh-hondo-swgoh-ithano-swgoh-kix-swgoh-quiggold",
-    "mode": "GAC",
     "format": "5v5",
     "characterIds": [
       "swgoh-mazkanata",
@@ -291,7 +269,6 @@ export const teams: Team[] = [
   },
   {
     "id": "team-swgoh-sateleshan-swgoh-bastilashan-swgoh-jediknightrevan-swgoh-joleebindo-swgoh-juhani",
-    "mode": "GAC",
     "format": "5v5",
     "characterIds": [
       "swgoh-sateleshan",
@@ -303,7 +280,6 @@ export const teams: Team[] = [
   },
   {
     "id": "team-swgoh-sawgerrera-swgoh-bazemalbus-swgoh-chirrutimwe-swgoh-kylekatarn-swgoh-luthenrael",
-    "mode": "GAC",
     "format": "5v5",
     "characterIds": [
       "swgoh-sawgerrera",
@@ -318,48 +294,56 @@ export const teams: Team[] = [
 export const counters: Counter[] = [
   {
     "id": "counter-team-swgoh-glhondo-swgoh-brutus-swgoh-captainsilvo-swgoh-sm33-swgoh-vane-vs-team-swgoh-stranger-swgoh-maulhatefueled-swgoh-plokoon-swgoh-starkiller-swgoh-visasmarr-recommended",
+    "mode": "GAC",
     "defensiveTeamId": "team-swgoh-glhondo-swgoh-brutus-swgoh-captainsilvo-swgoh-sm33-swgoh-vane",
     "attackingTeamId": "team-swgoh-stranger-swgoh-maulhatefueled-swgoh-plokoon-swgoh-starkiller-swgoh-visasmarr",
     "category": "Recommended"
   },
   {
     "id": "counter-team-swgoh-glhondo-swgoh-brutus-swgoh-captainsilvo-swgoh-sm33-swgoh-vane-vs-team-swgoh-cerejunda-kru-swgoh-calkestis-swgoh-mauls7-swgoh-taronmalicos-recommended",
+    "mode": "GAC",
     "defensiveTeamId": "team-swgoh-glhondo-swgoh-brutus-swgoh-captainsilvo-swgoh-sm33-swgoh-vane",
     "attackingTeamId": "team-swgoh-cerejunda-kru-swgoh-calkestis-swgoh-mauls7-swgoh-taronmalicos",
     "category": "Recommended"
   },
   {
     "id": "counter-team-swgoh-lordvader-swgoh-appo-swgoh-disguisedclonetrooper-swgoh-operative-swgoh-scorch-vs-team-swgoh-glleia-swgoh-c3pochewbacca-swgoh-captaindrogan-swgoh-captainrex-swgoh-r2d2_legendary-recommended",
+    "mode": "GAC",
     "defensiveTeamId": "team-swgoh-lordvader-swgoh-appo-swgoh-disguisedclonetrooper-swgoh-operative-swgoh-scorch",
     "attackingTeamId": "team-swgoh-glleia-swgoh-c3pochewbacca-swgoh-captaindrogan-swgoh-captainrex-swgoh-r2d2_legendary",
     "category": "Recommended"
   },
   {
     "id": "counter-team-swgoh-lordvader-swgoh-appo-swgoh-disguisedclonetrooper-swgoh-operative-swgoh-scorch-vs-team-swgoh-glmandogrogu-swgoh-bishop-swgoh-gopherants-swgoh-r5d4-swgoh-rangerzeb-recommended",
+    "mode": "GAC",
     "defensiveTeamId": "team-swgoh-lordvader-swgoh-appo-swgoh-disguisedclonetrooper-swgoh-operative-swgoh-scorch",
     "attackingTeamId": "team-swgoh-glmandogrogu-swgoh-bishop-swgoh-gopherants-swgoh-r5d4-swgoh-rangerzeb",
     "category": "Recommended"
   },
   {
     "id": "counter-team-swgoh-glahsokatano-swgoh-ezraexile-swgoh-generalsyndulla-swgoh-huyang-swgoh-padawansabine-vs-team-swgoh-stranger-swgoh-generalskywalker-swgoh-maulhatefueled-swgoh-starkiller-swgoh-visasmarr-recommended",
+    "mode": "GAC",
     "defensiveTeamId": "team-swgoh-glahsokatano-swgoh-ezraexile-swgoh-generalsyndulla-swgoh-huyang-swgoh-padawansabine",
     "attackingTeamId": "team-swgoh-stranger-swgoh-generalskywalker-swgoh-maulhatefueled-swgoh-starkiller-swgoh-visasmarr",
     "category": "Recommended"
   },
   {
     "id": "counter-team-swgoh-glahsokatano-swgoh-ezraexile-swgoh-generalsyndulla-swgoh-huyang-swgoh-padawansabine-vs-team-swgoh-glleia-swgoh-admiralraddus-swgoh-captaindrogan-swgoh-jynerso-swgoh-r2d2_legendary-recommended",
+    "mode": "GAC",
     "defensiveTeamId": "team-swgoh-glahsokatano-swgoh-ezraexile-swgoh-generalsyndulla-swgoh-huyang-swgoh-padawansabine",
     "attackingTeamId": "team-swgoh-glleia-swgoh-admiralraddus-swgoh-captaindrogan-swgoh-jynerso-swgoh-r2d2_legendary",
     "category": "Recommended"
   },
   {
     "id": "counter-team-swgoh-jabbathehutt-swgoh-bobafett-swgoh-boushh-swgoh-krrsantan-swgoh-undercoverlando-vs-team-swgoh-glahsokatano-swgoh-ezraexile-swgoh-generalsyndulla-swgoh-huyang-swgoh-padawansabine-recommended",
+    "mode": "GAC",
     "defensiveTeamId": "team-swgoh-jabbathehutt-swgoh-bobafett-swgoh-boushh-swgoh-krrsantan-swgoh-undercoverlando",
     "attackingTeamId": "team-swgoh-glahsokatano-swgoh-ezraexile-swgoh-generalsyndulla-swgoh-huyang-swgoh-padawansabine",
     "category": "Recommended"
   },
   {
     "id": "counter-team-swgoh-glhondo-swgoh-brutus-swgoh-captainsilvo-swgoh-sm33-swgoh-vane-vs-team-swgoh-glleia-swgoh-admiralraddus-swgoh-captaindrogan-swgoh-jynerso-swgoh-r2d2_legendary-avoid",
+    "mode": "GAC",
     "defensiveTeamId": "team-swgoh-glhondo-swgoh-brutus-swgoh-captainsilvo-swgoh-sm33-swgoh-vane",
     "attackingTeamId": "team-swgoh-glleia-swgoh-admiralraddus-swgoh-captaindrogan-swgoh-jynerso-swgoh-r2d2_legendary",
     "category": "Avoid"
