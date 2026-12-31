@@ -1,6 +1,8 @@
 import { useState } from "react";
 import { ArrowLeft, Plus, Pencil, Trash2, Users, Shield, Swords, Search } from "lucide-react";
 import type { Character, Counter, CounterCategory, GameMode, Role, Team, Ship } from "./types";
+import CharacterTooltip from "./components/CharacterTooltip";
+import { getTeamCharacters, normalizeSearch, readTeamAccessCounts, type TeamAccessCounts } from "./utils";
 
 type Props = {
   characters: Character[];
@@ -12,21 +14,6 @@ type Props = {
 };
 
 type Tab = "characters" | "ships" | "teams" | "counters";
-
-const TEAM_ACCESS_STORAGE_KEY = "swgoh-counter-intel-team-access-v1";
-type TeamAccessCounts = Record<string, number>;
-
-function readTeamAccessCounts(): TeamAccessCounts {
-  try {
-    const stored = window.localStorage.getItem(TEAM_ACCESS_STORAGE_KEY);
-    if (!stored) return {};
-    const parsed: unknown = JSON.parse(stored);
-    if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) return {};
-    return Object.fromEntries(Object.entries(parsed).filter(([, count]) => typeof count === "number" && Number.isFinite(count) && count > 0)) as TeamAccessCounts;
-  } catch {
-    return {};
-  }
-}
 
 function FactionMultiSelect({ options, value, onChange, hint }: { options: string[]; value: string[]; onChange: (value: string[]) => void; hint: string }) {
   const [search, setSearch] = useState("");
@@ -53,32 +40,15 @@ const factionPresets = ["Droid Destruction Raid", "501st", "Bad Batch", "Bounty 
 const normalizeSearch = (value: string) => value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
 
 function AdminPortrait({ name, short, image, role, alignment = "unknown", factions = [], galacticLegend = false, leader = false, className = "" }: { name: string; short: string; image?: string; role?: string; alignment?: Character["alignment"]; factions?: string[]; galacticLegend?: boolean; leader?: boolean; className?: string }) {
-  const alignmentLabel = alignment === "light" ? "LIGHT SIDE" : alignment === "dark" ? "DARK SIDE" : alignment === "neutral" ? "NEUTRAL" : "UNKNOWN ALIGNMENT";
-  return <div className={`admin-portrait-wrap character-tooltip-anchor ${className} ${leader ? "tooltip-leader" : ""}`} tabIndex={0} aria-label={`${name}, ${role ?? "Unclassified"}`}>
+  const character: Character = { id: name, name, short, image, role: (role as Character["role"]) ?? "Unclassified", alignment, factions, galacticLegend };
+  return <CharacterTooltip character={character} leader={leader} interactive={false} className={`admin-portrait-wrap ${className} ${leader ? "tooltip-leader" : ""}`}>
     <span className={`admin-portrait ${galacticLegend ? "legend" : alignment}`}>
       <span className="admin-portrait-fallback">{short}</span>
       {image && <img src={image} alt="" loading="lazy" onError={event => { event.currentTarget.remove(); }} />}
     </span>
     <span className="admin-portrait-name">{name}</span>
     {role && <span className="admin-portrait-role">{role}</span>}
-    <div className="character-tooltip" role="tooltip">
-      <div className="tooltip-main">
-        <div className={`tooltip-portrait ${galacticLegend ? "legend" : alignment}`}>
-          {image ? <img src={image} alt="" loading="lazy" onError={event => { event.currentTarget.remove(); }} /> : <span>{short}</span>}
-        </div>
-        <div className="tooltip-unit-info">
-          <span className="tooltip-kicker">{leader ? "SQUAD LEADER" : "UNIT INTEL"}</span>
-          <strong className="tooltip-name">{name}</strong>
-          <span className="tooltip-role">{role ?? "Unclassified"}</span>
-          <div className="tooltip-meta">
-            <span className={`tooltip-alignment ${alignment}`}>{alignmentLabel}</span>
-            {galacticLegend && <span className="tooltip-legend">GALACTIC LEGEND</span>}
-          </div>
-        </div>
-      </div>
-      {!!factions.length && <div className="tooltip-factions">{factions.map(faction => <span key={faction}>{faction}</span>)}</div>}
-    </div>
-  </div>;
+  </CharacterTooltip>;
 }
 
 export default function AdminPanel({ characters, ships, teams, counters, onSave, onBack }: Props) {
@@ -193,10 +163,7 @@ export default function AdminPanel({ characters, ships, teams, counters, onSave,
     if (editingId === id) resetForms();
   };
   const teamMembers = (team: Team) => team.characterIds.map(id => characters.find(character => character.id === id)?.name).filter((name): name is string => Boolean(name)).join(" · ");
-  const renderTeamPortraits = (team?: Team, extraClass = "") => team ? <div className={`admin-team-portraits ${extraClass}`}>{team.characterIds.map((id, index) => {
-    const character = characters.find(item => item.id === id);
-    return character ? <AdminPortrait key={id} name={character.name} short={character.short} image={character.image} role={character.role} alignment={character.alignment} factions={character.factions} galacticLegend={character.galacticLegend} leader={index === 0} className={index === 0 ? "leader" : ""}/> : null;
-  })}</div> : null;
+  const renderTeamPortraits = (team?: Team, extraClass = "") => team ? <div className={`admin-team-portraits ${extraClass}`}>{getTeamCharacters(team, characters).map((character, index) => <AdminPortrait key={character.id} name={character.name} short={character.short} image={character.image} role={character.role} alignment={character.alignment} factions={character.factions} galacticLegend={character.galacticLegend} leader={index === 0} className={index === 0 ? "leader" : ""}/>)}</div> : null;
 
   const factionOptions = [...new Set([...factionPresets, ...characters.flatMap(character => character.factions ?? []), ...ships.flatMap(ship => ship.factions ?? [])])].sort();
   const filteredCatalogCharacters = characters.filter(character => !catalogCharacterSearch.trim() || normalizeSearch(character.name).includes(normalizeSearch(catalogCharacterSearch)));
