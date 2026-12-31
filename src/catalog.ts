@@ -4006,7 +4006,7 @@ export const characters: Character[] = [
     "image": "/images/icons/65px-Unit-Character-Mace_Windu-portrait.png"
   },
   {
-    "id": "swgoh-rey",
+    "id": "swgoh-galacticlegendrey",
     "name": "Rey",
     "short": "REY",
     "alignment": "light",
