@@ -6,6 +6,7 @@ import { characters as initialCharacters, ships as initialShips } from "./catalo
 import type { Character, Counter, Team, Ship } from "./types";
 import AdminPanel from "./AdminPanel";
 import CharacterTooltip from "./components/CharacterTooltip";
+import UnitImage from "./components/UnitImage";
 import { getTeamCharacters, normalizeSearch, readTeamAccessCounts, TEAM_ACCESS_STORAGE_KEY, type TeamAccessCounts } from "./utils";
 
 function Portrait({ character, leader = false }: { character: Character; leader?: boolean }) {
@@ -13,7 +14,7 @@ function Portrait({ character, leader = false }: { character: Character; leader?
   const image = character.image;
   return <CharacterTooltip character={character} leader={leader}>
     <div className={`portrait ${border} ${leader ? "leader" : ""}`}>
-      {image ? <img src={image} alt="" loading="lazy" /> : <span>{character.short}</span>}
+      <UnitImage image={image} short={character.short} />
     </div>
     {leader && <span className="leader-tag">L</span>}
     <span className="portrait-name">{character.name}</span>
