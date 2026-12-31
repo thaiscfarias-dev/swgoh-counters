@@ -124,6 +124,8 @@ footer b { color: var(--red); }
 .admin-tabs button.active { border-bottom-color: var(--red); color: white; }
 .admin-content { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(320px, .95fr); gap: 18px; padding-top: 18px; align-items: start; }
 .admin-list, .admin-form { min-width: 0; padding: 18px; background: var(--panel); border: 1px solid var(--line); }
+.admin-list-column { min-width: 0; }
+.admin-list-column > .load-more { margin-top: 12px; }
 .admin-list-heading { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 16px; }
 .admin-list-heading h2 { margin-top: 4px; font-size: 25px; }
 .admin-list-heading > span { color: #92999f; font: 9px 'DM Mono', monospace; }
