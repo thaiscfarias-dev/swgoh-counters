@@ -1,92 +1,101 @@
-const SESSION_KEY = "swgoh-counter-intel-admin-session-v1";
+import { UserManager, WebStorageStateStore, type User } from "oidc-client-ts";
 
-type CognitoAuthResponse = {
-  AuthenticationResult?: {
-    AccessToken?: string;
-    IdToken?: string;
-    ExpiresIn?: number;
-  };
-  ChallengeName?: string;
-  message?: string;
-  Message?: string;
-  __type?: string;
-};
+const env = (import.meta as unknown as { env: Record<string, string | undefined> }).env;
+const region = env.VITE_AWS_REGION ?? "";
+const userPoolId = env.VITE_COGNITO_USER_POOL_ID ?? "";
+const clientId = env.VITE_COGNITO_CLIENT_ID ?? "";
+const cognitoDomain = (env.VITE_COGNITO_DOMAIN ?? "").replace(/^https?:\\/\\//, "").replace(/\\/$/, "");
+
+export const isCognitoConfigured = Boolean(region && userPoolId && clientId && cognitoDomain);
 
 export interface AdminSession {
   accessToken: string;
   idToken: string;
   expiresAt: number;
+  groups: string[];
 }
 
-const env = (import.meta as unknown as { env: Record<string, string | undefined> }).env;
-const userPoolId = env.VITE_COGNITO_USER_POOL_ID ?? "";
-const clientId = env.VITE_COGNITO_CLIENT_ID ?? "";
-const region = env.VITE_AWS_REGION || userPoolId.split("_")[0] || "";
+let userManager: UserManager | null = null;
+let initializationPromise: Promise<AdminSession | null> | null = null;
 
-export const isCognitoConfigured = Boolean(userPoolId && clientId && region);
-
-export function getAdminSession(): AdminSession | null {
-  if (typeof window === "undefined") return null;
-  try {
-    const raw = window.sessionStorage.getItem(SESSION_KEY);
-    if (!raw) return null;
-    const session = JSON.parse(raw) as AdminSession;
-    if (!session.accessToken || !session.idToken || !session.expiresAt || session.expiresAt <= Date.now()) {
-      window.sessionStorage.removeItem(SESSION_KEY);
-      return null;
-    }
-    return session;
-  } catch {
-    window.sessionStorage.removeItem(SESSION_KEY);
-    return null;
-  }
-}
-
-export async function signIn(username: string, password: string): Promise<AdminSession> {
+function getUserManager(): UserManager {
   if (!isCognitoConfigured) {
-    throw new Error("Amazon Cognito is not configured. Add the User Pool settings to your local .env file first.");
+    throw new Error("Amazon Cognito is not configured. Check the VITE_COGNITO_* values in your .env file.");
   }
 
-  const response = await fetch(`https://cognito-idp.${region}.amazonaws.com/`, {
-    method: "POST",
-    headers: {
-      "Content-Type": "application/x-amz-json-1.1",
-      "X-Amz-Target": "AWSCognitoIdentityProviderService.InitiateAuth",
-    },
-    body: JSON.stringify({
-      AuthFlow: "USER_PASSWORD_AUTH",
-      ClientId: clientId,
-      AuthParameters: { USERNAME: username, PASSWORD: password },
-    }),
-  });
-
-  const payload = await response.json() as CognitoAuthResponse;
-  if (!response.ok) {
-    const message = payload.message || payload.Message || payload.__type?.split("#").pop() || "Authentication failed.";
-    throw new Error(message);
+  if (!userManager) {
+    userManager = new UserManager({
+      authority: `https://cognito-idp.${region}.amazonaws.com/${userPoolId}`,
+      client_id: clientId,
+      redirect_uri: window.location.origin,
+      post_logout_redirect_uri: window.location.origin,
+      response_type: "code",
+      scope: "openid email",
+      userStore: new WebStorageStateStore({ store: window.sessionStorage }),
+      stateStore: new WebStorageStateStore({ store: window.sessionStorage }),
+      loadUserInfo: false,
+      automaticSilentRenew: false,
+      monitorSession: false,
+    });
   }
 
-  if (payload.ChallengeName) {
-    if (payload.ChallengeName === "NEW_PASSWORD_REQUIRED") {
-      throw new Error("This account requires a password change. Set a permanent password for the administrator in the Cognito console, then sign in again.");
-    }
-    throw new Error(`Cognito requires an additional authentication step (${payload.ChallengeName}). This sign-in flow has not been configured for that challenge yet.`);
-  }
-
-  const result = payload.AuthenticationResult;
-  if (!result?.AccessToken || !result.IdToken) {
-    throw new Error("Cognito did not return a valid sign-in session.");
-  }
-
-  const session: AdminSession = {
-    accessToken: result.AccessToken,
-    idToken: result.IdToken,
-    expiresAt: Date.now() + (result.ExpiresIn ?? 3600) * 1000,
-  };
-  window.sessionStorage.setItem(SESSION_KEY, JSON.stringify(session));
-  return session;
+  return userManager;
 }
 
-export function signOut(): void {
-  if (typeof window !== "undefined") window.sessionStorage.removeItem(SESSION_KEY);
+function toAdminSession(user: User | null): AdminSession | null {
+  if (!user || user.expired || !user.access_token || !user.id_token) return null;
+
+  const claims = user.profile as Record<string, unknown>;
+  const rawGroups = claims["cognito:groups"];
+  const groups = Array.isArray(rawGroups)
+    ? rawGroups.filter((group): group is string => typeof group === "string")
+    : typeof rawGroups === "string" ? [rawGroups] : [];
+
+  return {
+    accessToken: user.access_token,
+    idToken: user.id_token,
+    expiresAt: (user.expires_at ?? 0) * 1000,
+    groups,
+  };
+}
+
+export function initializeAuth(): Promise<AdminSession | null> {
+  if (!initializationPromise) {
+    initializationPromise = (async () => {
+      if (!isCognitoConfigured) return null;
+
+      const manager = getUserManager();
+      const hasAuthorizationResponse = new URLSearchParams(window.location.search).has("code")
+        || new URLSearchParams(window.location.search).has("error");
+
+      if (hasAuthorizationResponse) {
+        await manager.signinRedirectCallback();
+        window.history.replaceState({}, document.title, window.location.pathname + window.location.hash);
+      }
+
+      const user = await manager.getUser();
+      const session = toAdminSession(user);
+      if (!session) await manager.removeUser();
+      return session;
+    })().catch(error => {
+      initializationPromise = null;
+      throw error;
+    });
+  }
+
+  return initializationPromise;
+}
+
+export async function signIn(): Promise<void> {
+  await getUserManager().signinRedirect();
+}
+
+export async function signOut(): Promise<void> {
+  const manager = getUserManager();
+  await manager.removeUser();
+
+  const logoutUrl = new URL("/logout", `https://${cognitoDomain}`);
+  logoutUrl.searchParams.set("client_id", clientId);
+  logoutUrl.searchParams.set("logout_uri", window.location.origin);
+  window.location.assign(logoutUrl.toString());
 }
