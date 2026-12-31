@@ -4064,7 +4064,7 @@ export const characters: Character[] = [
     "image": "/images/icons/65px-Unit-Character-Emperor_Palpatine-portrait.png"
   },
   {
-    "id": "swgoh-mar jade",
+    "id": "swgoh-marjade",
     "name": "Mara Jade",
     "short": "MJ",
     "alignment": "dark",
