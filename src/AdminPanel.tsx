@@ -2,6 +2,7 @@ import { useState } from "react";
 import { ArrowLeft, Plus, Pencil, Trash2, Users, Shield, Swords, Search } from "lucide-react";
 import type { Character, Counter, CounterCategory, GameMode, Role, Team, Ship } from "./types";
 import CharacterTooltip from "./components/CharacterTooltip";
+import UnitImage from "./components/UnitImage";
 import { getTeamCharacters, normalizeSearch, readTeamAccessCounts, type TeamAccessCounts } from "./utils";
 
 type Props = {
@@ -43,8 +44,7 @@ function AdminPortrait({ name, short, image, role, alignment = "unknown", factio
   const character: Character = { id: name, name, short, image, role: (role as Character["role"]) ?? "Unclassified", alignment, factions, galacticLegend };
   return <CharacterTooltip character={character} leader={leader} interactive={false} className={`admin-portrait-wrap ${className} ${leader ? "tooltip-leader" : ""}`}>
     <span className={`admin-portrait ${galacticLegend ? "legend" : alignment}`}>
-      <span className="admin-portrait-fallback">{short}</span>
-      {image && <img src={image} alt="" loading="lazy" onError={event => { event.currentTarget.remove(); }} />}
+      <UnitImage image={image} short={short} fallbackClassName="admin-portrait-fallback" />}
     </span>
     <span className="admin-portrait-name">{name}</span>
     {role && <span className="admin-portrait-role">{role}</span>}
