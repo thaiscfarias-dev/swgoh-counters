@@ -6,7 +6,7 @@ The project is designed to make counter research faster: search for a character,
 
 The interface is in English and uses a tactical visual identity inspired by the charcoal, grey, red, and white palette of **Star Wars: The Bad Batch**.
 
-> **Project status:** The frontend and its initial data model are implemented. The current records are illustrative preview data. Authentication, persistent storage, API integration, and AWS deployment are planned implementation stages and are not yet active.
+ > **Project status:** The frontend, initial data model, and Cognito sign-in flow are implemented in the codebase. AWS User Pool configuration, persistent storage, API integration, and deployment are still pending. The current team and counter records are illustrative preview data.
 
 ## Product scope
 
@@ -31,6 +31,8 @@ This is a counter reference, not a battle tracker. It does not calculate win pro
 | Vite | Development server and frontend build |
 | CSS | Responsive interface and visual system |
 | lucide-react | Interface icons |
+| Amazon Cognito integration (native HTTPS API) | Administrator password sign-in; requires AWS User Pool configuration |
+| Browser Session Storage | Short-lived Cognito tokens for the current browser tab |
 | Browser Local Storage | Temporary client-side squad access counts |
 
 ### Planned AWS architecture
@@ -49,7 +51,7 @@ The target deployment is serverless and uses managed AWS services. No virtual ma
 
 **Security boundary:** the frontend will never contain an administrator password, AWS credentials, or other secrets. The browser will authenticate with Cognito and send its access token to the API. The backend will validate authorization before allowing administrative writes. The S3 origin will remain private.
 
-**Cost approach:** prioritize services with always-free allowances or applicable free usage, use on-demand/serverless configurations, avoid NAT Gateways, EC2, RDS, load balancers, provisioned database capacity, and unnecessary paid monitoring features. Free allowances and eligibility vary by service, account age, Region, and AWS Free Tier plan. They are not a universal spending cap. The CloudFront flat-rate Free plan is the exception for its own included usage, because it does not bill overages, but that does not cap separate services or optional features. Budgets, billing alerts, usage monitoring, and conservative service settings will be configured before production deployment. The project will not assume that a service is free simply because it is serverless.
+**Cost approach:** prioritize services with always-free allowances or a fixed $0 plan, use Lambda on demand, use the DynamoDB provisioned free allowance, and avoid NAT Gateways, EC2, RDS, load balancers, and unnecessary paid monitoring features. Free allowances and eligibility vary by service, account age, Region, and AWS Free Tier plan. They are not a universal spending cap. The CloudFront flat-rate Free plan is the exception for its own included usage, because it does not bill overages, but that does not cap separate services or optional features. Budgets, billing alerts, usage monitoring, and conservative service settings will be configured before production deployment. The project will not assume that a service is free simply because it is serverless.
 
 ## Repository structure
 
@@ -59,10 +61,10 @@ swgoh-counters/
 │   └── images/
 │       └── icons/             # Local character and ship portrait assets
 ├── src/
-│   ├── components/
+│   ├── auth/\n│   │   └── cognito.ts         # Cognito sign-in and browser session handling\n│   ├── components/
 │   │   ├── CharacterTooltip.tsx  # Shared character information tooltip
 │   │   └── UnitImage.tsx         # Shared image component with fallback
-│   ├── AdminPanel.tsx         # Admin catalog, team, and counter interface
+│   ├── AdminLogin.tsx         # Administrator sign-in screen\n│   ├── AdminPanel.tsx         # Admin catalog, team, and counter interface
 │   ├── App.tsx                # Public search and counter experience
 │   ├── catalog.ts             # Character and ship catalog data
 │   ├── data.ts                # Initial team and counter records
@@ -70,7 +72,7 @@ swgoh-counters/
 │   ├── styles.css             # Application and responsive styles
 │   ├── types.ts               # Shared domain types
 │   └── utils.ts               # Search normalization and shared helpers
-├── index.html
+├── .env.example              # Cognito configuration template (no secrets)\n├── index.html
 ├── package.json
 ├── tsconfig*.json
 └── vite.config.ts
@@ -84,9 +86,9 @@ swgoh-counters/
 - **Application data:** `src/data.ts` contains the initial team and counter records, separately from presentation code.
 - **Domain types:** `src/types.ts` defines the shared TypeScript contracts for characters, ships, teams, and counters.
 - **Public interface:** `src/App.tsx` handles search, filters, squad selection, and counter presentation.
-- **Administration interface:** `src/AdminPanel.tsx` provides the current management UI for catalog entries, teams, and counters.
+- **Administration interface:** `src/AdminPanel.tsx` provides the current management UI for catalog entries, teams, and counters. `src/AdminLogin.tsx` gates this interface behind Cognito sign-in.
 - **Reusable components:** `UnitImage` centralizes portrait rendering and fallback behavior; `CharacterTooltip` centralizes unit details.
-- **Utilities:** `src/utils.ts` contains accent-insensitive search normalization, team-member resolution, and local access-count helpers.
+- **Authentication:** `src/auth/cognito.ts` calls the Cognito User Pools HTTPS API and stores the short-lived access and ID tokens in browser session storage. The administrator password is sent to Cognito over HTTPS and is not saved by the application.\n- **Utilities:** `src/utils.ts` contains accent-insensitive search normalization, team-member resolution, and local access-count helpers.
 
 The catalog and domain types are shared across the public and administration interfaces to avoid duplicating character and ship definitions.
 
@@ -140,7 +142,7 @@ The project is being developed in stages:
 - The current admin interface is a frontend preview. Changes are held in React state and are not persisted to a backend or shared with other visitors.
 - Initial team and counter records are illustrative sample data, not verified gameplay recommendations.
 - Squad access counts are stored in the visitor's browser Local Storage. They are local to that browser and are not global analytics.
-- No authentication or production authorization is active yet.
+- The Cognito login UI and sign-in client are present, but authentication is not active until valid User Pool settings are supplied. The current client-side gate is not a substitute for backend authorization. Once writes are persisted, Lambda must validate Cognito access tokens and enforce administrator permissions on every mutation.
 
 ## Run locally
 
@@ -169,8 +171,8 @@ The AWS implementation will be designed around low and irregular traffic:
 - Keep the S3 bucket private and serve assets through CloudFront Origin Access Control.
 - Use Cognito User Pools Lite with password-based authentication, subject to its current free-tier terms.
 - Use Lambda Function URLs for the initial API to avoid a separate API Gateway request charge; validate Cognito JWTs in the Lambda handler before any write operation.
-- Use DynamoDB provisioned capacity only within the applicable always-free allowance (25 RCUs, 25 WCUs, and 25 GB per account/Region). Avoid enabling auto scaling or optional paid features.
-- Avoid NAT Gateway, EC2, RDS, Application Load Balancer, paid WAF, and unnecessary always-on resources.
+- Use DynamoDB provisioned capacity only within the applicable always-free allowance (25 RCUs, 25 WCUs, and 25 GB per account/Region). Start with the minimum practical capacity (for example, 1 RCU and 1 WCU), and do not enable auto scaling or optional paid features.
+- Avoid NAT Gateway, EC2, RDS, Application Load Balancer, separate paid WAF configurations, and unnecessary always-on resources.
 - Set AWS Budgets and billing alerts, and review Cost Explorer and Free Tier usage regularly.
 - Treat any free-tier quota as a limit to monitor, not a guarantee that the bill will be zero.
 
