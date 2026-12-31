@@ -79,15 +79,13 @@ function App() {
     .map(item => item.team), [results, teamAccessCounts]);
   const visibleResults = popularResults.slice(0, visibleCount);
   const recordTeamAccess = (teamId: string) => {
-    setTeamAccessCounts(current => {
-      const updated = { ...current, [teamId]: (current[teamId] ?? 0) + 1 };
-      try {
-        window.localStorage.setItem(TEAM_ACCESS_STORAGE_KEY, JSON.stringify(updated));
-      } catch {
-        // Keep the in-memory count even when browser storage is unavailable.
-      }
-      return updated;
-    });
+    const updated = { ...teamAccessCounts, [teamId]: (teamAccessCounts[teamId] ?? 0) + 1 };
+    setTeamAccessCounts(updated);
+    try {
+      window.localStorage.setItem(TEAM_ACCESS_STORAGE_KEY, JSON.stringify(updated));
+    } catch {
+      // Keep the in-memory count even when browser storage is unavailable.
+    }
   };
   const selectedTeam = results.find(team => team.id === selectedTeamId) ?? results[0];
   const selectedCounters = selectedTeam ? counters.filter(counter => counter.defensiveTeamId === selectedTeam.id) : [];
