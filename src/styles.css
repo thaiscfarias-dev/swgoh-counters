@@ -273,7 +273,7 @@ footer b { color: var(--red); }
 .admin-team-portraits .admin-portrait { width: 42px; height: 42px; flex-basis: 42px; }
 .admin-counter-teams { display: flex; align-items: flex-start; gap: 8px; flex-wrap: wrap; margin-top: 7px; }
 .admin-counter-teams > div { min-width: 0; }
-.admin-counter-teams > div > small { margin: 0 0 3px; color: #7f8990; font: 7px 'DM Mono', monospace; letter-spacing: .7px; }
+.admin-counter-teams > div > small { margin: 0 0 4px; color: #aeb6bc; font: 9px 'DM Mono', monospace; letter-spacing: .7px; }
 .admin-counter-teams .admin-team-portraits { margin-top: 0; }
 .admin-counter-teams .admin-team-portraits .admin-portrait-wrap { width: 48px; flex-basis: 48px; }
 .admin-counter-teams .admin-portrait { width: 34px; height: 34px; flex-basis: 34px; }
