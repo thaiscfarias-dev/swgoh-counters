@@ -50,6 +50,7 @@ function App() {
       .then(session => {
         if (!active) return;
         setAdminSession(session);
+        setAdminOpen(Boolean(session?.groups.includes("Admins")));
         setAuthReady(true);
       })
       .catch(error => {
