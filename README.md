@@ -35,22 +35,21 @@ This is a counter reference, not a battle tracker. It does not calculate win pro
 
 ### Planned AWS architecture
 
-The target deployment is serverless and uses managed AWS services. No virtual machines or always-on application servers are planned.
+The target deployment is serverless and uses managed AWS services. No virtual machines or always-on application servers are planned. A Lambda Function URL is preferred over API Gateway for the initial low-traffic API because the URL itself has no additional endpoint fee; Lambda invocation and execution charges still apply outside applicable free allowances.
 
 | Layer | Planned service | Responsibility |
 | --- | --- | --- |
 | Static frontend | Amazon S3 | Store the production build in a private bucket |
 | Content delivery | Amazon CloudFront | HTTPS delivery and caching, using Origin Access Control to reach the private S3 bucket |
 | Authentication | Amazon Cognito User Pools (Lite) | Administrator sign-in and token issuance |
-| API | Amazon API Gateway HTTP API | Expose application endpoints |
-| Compute | AWS Lambda (Python) | Execute API business logic on demand |
+| API and compute | AWS Lambda Function URL + AWS Lambda (Python) | Expose HTTPS endpoints and execute API business logic on demand, without a separate API Gateway charge |
 | Database | Amazon DynamoDB | Persist catalog, teams, and counter records |
 | Source control and CI/CD | GitHub + GitHub Actions | Version control, validation, and automated deployment |
 | Infrastructure as Code | AWS SAM or Terraform (to be selected) | Reproducible infrastructure definitions |
 
 **Security boundary:** the frontend will never contain an administrator password, AWS credentials, or other secrets. The browser will authenticate with Cognito and send its access token to the API. The backend will validate authorization before allowing administrative writes. The S3 origin will remain private.
 
-**Cost approach:** prioritize services with always-free allowances or applicable free usage, use on-demand/serverless configurations, avoid NAT Gateways, EC2, RDS, load balancers, provisioned database capacity, and unnecessary paid monitoring features. Free allowances and eligibility vary by service, account age, Region, and AWS Free Tier plan. They are not a spending cap. Budgets, billing alerts, usage monitoring, and conservative service settings will be configured before production deployment. The project will not assume that a service is free simply because it is serverless.
+**Cost approach:** prioritize services with always-free allowances or applicable free usage, use on-demand/serverless configurations, avoid NAT Gateways, EC2, RDS, load balancers, provisioned database capacity, and unnecessary paid monitoring features. Free allowances and eligibility vary by service, account age, Region, and AWS Free Tier plan. They are not a universal spending cap. The CloudFront flat-rate Free plan is the exception for its own included usage, because it does not bill overages, but that does not cap separate services or optional features. Budgets, billing alerts, usage monitoring, and conservative service settings will be configured before production deployment. The project will not assume that a service is free simply because it is serverless.
 
 ## Repository structure
 
@@ -165,11 +164,12 @@ npm run preview
 
 The AWS implementation will be designed around low and irregular traffic:
 
-- Prefer on-demand billing and managed services that scale to zero where possible.
-- Keep the S3 bucket private and serve assets through CloudFront.
-- Use Cognito's basic password-based authentication tier, subject to its current free-tier terms.
-- Use Lambda only for API requests; avoid continuously running compute.
-- Use DynamoDB on-demand initially only after checking its current free allowance and pricing in the selected Region.
+- Prefer managed services that scale to zero or have predictable free allowances.
+- Evaluate CloudFront's $0 flat-rate Free plan for the frontend delivery layer; it currently includes a defined monthly allowance and does not charge overages within that plan. Confirm its availability and S3 origin compatibility before selecting it.
+- Keep the S3 bucket private and serve assets through CloudFront Origin Access Control.
+- Use Cognito User Pools Lite with password-based authentication, subject to its current free-tier terms.
+- Use Lambda Function URLs for the initial API to avoid a separate API Gateway request charge; validate Cognito JWTs in the Lambda handler before any write operation.
+- Use DynamoDB provisioned capacity only within the applicable always-free allowance (25 RCUs, 25 WCUs, and 25 GB per account/Region). Avoid enabling auto scaling or optional paid features.
 - Avoid NAT Gateway, EC2, RDS, Application Load Balancer, paid WAF, and unnecessary always-on resources.
 - Set AWS Budgets and billing alerts, and review Cost Explorer and Free Tier usage regularly.
 - Treat any free-tier quota as a limit to monitor, not a guarantee that the bill will be zero.
