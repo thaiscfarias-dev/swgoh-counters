@@ -312,3 +312,10 @@ footer b { color: var(--red); }
   .character-tooltip .tooltip-portrait { width: 68px; height: 68px; min-width: 68px; flex-basis: 68px; }
   .character-tooltip .tooltip-name { font-size: 18px; }
 }
+
+
+/* Admin catalog filters */
+.catalog-filters { margin: 0 0 14px; }
+.catalog-filters select { width: 100%; min-width: 0; min-height: 36px; padding: 7px; border: 1px solid #414950; color: #e9ebec; background: #22272b; font: 10px Inter, sans-serif; }
+.catalog-filters select:focus { outline: 0; border-color: var(--red); }
+.catalog-filters select option { background: #22272b; }
