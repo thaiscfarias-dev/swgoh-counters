@@ -1,5 +1,6 @@
 import { useState, type KeyboardEvent, type ReactNode } from "react";
 import type { Character } from "../types";
+import UnitImage from "./UnitImage";
 
 interface CharacterTooltipProps {
   character: Character;
@@ -43,7 +44,7 @@ export default function CharacterTooltip({ character, leader = false, children, 
       <div className="character-tooltip" role="tooltip">
         <div className="tooltip-main">
           <div className={`tooltip-portrait ${character.galacticLegend ? "legend" : character.alignment}`}>
-            {image ? <img src={image} alt="" loading="lazy" onError={event => { event.currentTarget.remove(); }} /> : <span>{character.short}</span>}
+            <UnitImage image={image} short={character.short} />
           </div>
           <div className="tooltip-unit-info">
             <span className="tooltip-kicker">{leader ? "SQUAD LEADER" : "CHARACTER INTEL"}</span>
