@@ -162,7 +162,7 @@ export default function AdminPanel({ characters, ships, teams, counters, onSave,
     onSave({ characters, teams, counters: counters.filter(x => x.id !== id), ships });
     if (editingId === id) resetForms();
   };
-  const teamMembers = (team: Team) => team.characterIds.map(id => characters.find(character => character.id === id)?.name).filter((name): name is string => Boolean(name)).join(" · ");
+  const teamMembers = (team: Team) => getTeamCharacters(team, characters).map(character => character.name).join(" · ");
   const renderTeamPortraits = (team?: Team, extraClass = "") => team ? <div className={`admin-team-portraits ${extraClass}`}>{getTeamCharacters(team, characters).map((character, index) => <AdminPortrait key={character.id} name={character.name} short={character.short} image={character.image} role={character.role} alignment={character.alignment} factions={character.factions} galacticLegend={character.galacticLegend} leader={index === 0} className={index === 0 ? "leader" : ""}/>)}</div> : null;
 
   const factionOptions = [...new Set([...factionPresets, ...characters.flatMap(character => character.factions ?? []), ...ships.flatMap(ship => ship.factions ?? [])])].sort();
