@@ -18,7 +18,7 @@ export interface AdminSession {
   expiresAt: number;
 }
 
-const env = import.meta.env as unknown as Record<string, string | undefined>;
+const env = (import.meta as unknown as { env: Record<string, string | undefined> }).env;
 const userPoolId = env.VITE_COGNITO_USER_POOL_ID ?? "";
 const clientId = env.VITE_COGNITO_CLIENT_ID ?? "";
 const region = env.VITE_AWS_REGION || userPoolId.split("_")[0] || "";
