@@ -65,7 +65,7 @@ h2, h3 { margin: 6px 0 0; font: 700 30px 'Barlow Condensed', sans-serif; text-tr
 .squad-card.selected { box-shadow: inset 3px 0 var(--red); }
 .squad-card-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px; font-size: 12px; font-weight: 600; }
 .mode-tag { color: #a6adb2; font: 9px 'DM Mono', monospace; letter-spacing: .6px; }
-.team-strip { display: flex; align-items: center; gap: clamp(7px, 1.5vw, 15px); }
+.team-strip { display: flex; align-items: flex-start; gap: clamp(7px, 1.5vw, 15px); }
 .portrait-wrap { width: 55px; flex: 0 0 55px; position: relative; display: flex; flex-direction: column; align-items: center; gap: 5px; }
 .portrait { width: 51px; height: 51px; display: grid; place-items: center; border: 2px solid #fff; background: linear-gradient(145deg, #59616a, #252a2f 70%); color: #f3f4f5; font: 700 12px 'Barlow Condensed', sans-serif; letter-spacing: .4px; clip-path: polygon(15% 0,85% 0,100% 15%,100% 85%,85% 100%,15% 100%,0 85%,0 15%); }
 .portrait.light { border-color: var(--blue); }
