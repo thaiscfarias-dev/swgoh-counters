@@ -1,4 +1,4 @@
-import type { SyntheticEvent } from "react";
+import { useState, type SyntheticEvent } from "react";
 
 interface UnitImageProps {
   image?: string;
@@ -7,12 +7,15 @@ interface UnitImageProps {
 }
 
 export default function UnitImage({ image, short, fallbackClassName }: UnitImageProps) {
-  const hideBrokenImage = (event: SyntheticEvent<HTMLImageElement>) => {
-    event.currentTarget.style.display = "none";
+  const [imageFailed, setImageFailed] = useState(false);
+
+  const handleImageError = (_event: SyntheticEvent<HTMLImageElement>) => {
+    setImageFailed(true);
   };
 
-  return <>
-    <span className={fallbackClassName}>{short}</span>
-    {image && <img src={image} alt="" loading="lazy" onError={hideBrokenImage} />}
-  </>;
+  if (image && !imageFailed) {
+    return <img src={image} alt="" loading="lazy" onError={handleImageError} />;
+  }
+
+  return <span className={fallbackClassName}>{short}</span>;
 }
