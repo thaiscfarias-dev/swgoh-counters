@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { ArrowLeft, Plus, Pencil, Trash2, Users, Shield, Swords, Search } from "lucide-react";
-import type { Character, Counter, CounterCategory, GameMode, Role, Team, Ship } from "./types";
+import type { Alignment, Character, Counter, CounterCategory, GameMode, Role, Team, Ship } from "./types";
 import CharacterTooltip from "./components/CharacterTooltip";
 import UnitImage from "./components/UnitImage";
 import { getTeamCharacters, normalizeSearch, readTeamAccessCounts, type TeamAccessCounts } from "./utils";
@@ -60,6 +60,10 @@ export default function AdminPanel({ characters, ships, teams, counters, onSave,
   const [characterSearch, setCharacterSearch] = useState("");
   const [catalogCharacterSearch, setCatalogCharacterSearch] = useState("");
   const [shipSearch, setShipSearch] = useState("");
+  const [catalogAlignmentFilter, setCatalogAlignmentFilter] = useState<"All" | Alignment>("All");
+  const [catalogRoleFilter, setCatalogRoleFilter] = useState<"All" | Role>("All");
+  const [catalogLegendFilter, setCatalogLegendFilter] = useState<"All" | "Yes" | "No">("All");
+  const [catalogFactionFilter, setCatalogFactionFilter] = useState("All");
   const [teamSearch, setTeamSearch] = useState("");
   const [counterSearch, setCounterSearch] = useState("");
   const [defendingTeamSearch, setDefendingTeamSearch] = useState("");
@@ -77,6 +81,10 @@ export default function AdminPanel({ characters, ships, teams, counters, onSave,
     setCharacterSearch("");
     setCatalogCharacterSearch("");
     setShipSearch("");
+    setCatalogAlignmentFilter("All");
+    setCatalogRoleFilter("All");
+    setCatalogLegendFilter("All");
+    setCatalogFactionFilter("All");
     setTeamSearch("");
     setCounterSearch("");
     setDefendingTeamSearch("");
@@ -165,8 +173,22 @@ export default function AdminPanel({ characters, ships, teams, counters, onSave,
   const renderTeamPortraits = (team?: Team, extraClass = "") => team ? <div className={`admin-team-portraits ${extraClass}`}>{getTeamCharacters(team, characters).map((character, index) => <AdminPortrait key={character.id} name={character.name} short={character.short} image={character.image} role={character.role} alignment={character.alignment} factions={character.factions} galacticLegend={character.galacticLegend} leader={index === 0} className={index === 0 ? "leader" : ""}/>)}</div> : null;
 
   const factionOptions = [...new Set([...factionPresets, ...characters.flatMap(character => character.factions ?? []), ...ships.flatMap(ship => ship.factions ?? [])])].sort();
-  const filteredCatalogCharacters = characters.filter(character => !catalogCharacterSearch.trim() || normalizeSearch(character.name).includes(normalizeSearch(catalogCharacterSearch)));
-  const filteredShips = ships.filter(ship => !shipSearch.trim() || normalizeSearch(ship.name).includes(normalizeSearch(shipSearch)));
+  const catalogFactionOptions = (items: Array<{ factions?: string[] }>) => [...new Set(items.flatMap(item => item.factions ?? []))].sort();
+  const matchesCatalogFilters = (item: { alignment?: Alignment; role?: Role; factions?: string[] }, includeLegend = false, galacticLegend = false) => {
+    const matchesAlignment = catalogAlignmentFilter === "All" || (item.alignment ?? "unknown") === catalogAlignmentFilter;
+    const matchesRole = catalogRoleFilter === "All" || (item.role ?? "Unclassified") === catalogRoleFilter;
+    const matchesFaction = catalogFactionFilter === "All" || (item.factions ?? []).includes(catalogFactionFilter);
+    const matchesLegend = !includeLegend || catalogLegendFilter === "All" || (catalogLegendFilter === "Yes" ? galacticLegend : !galacticLegend);
+    return matchesAlignment && matchesRole && matchesFaction && matchesLegend;
+  };
+  const filteredCatalogCharacters = characters.filter(character =>
+    (!catalogCharacterSearch.trim() || normalizeSearch(character.name).includes(normalizeSearch(catalogCharacterSearch))) &&
+    matchesCatalogFilters(character, true, Boolean(character.galacticLegend))
+  );
+  const filteredShips = ships.filter(ship =>
+    (!shipSearch.trim() || normalizeSearch(ship.name).includes(normalizeSearch(shipSearch))) &&
+    matchesCatalogFilters(ship)
+  );
   const filteredTeams = teams.filter(team => !teamSearch.trim() || normalizeSearch(`${teamMembers(team)} ${team.format}`).includes(normalizeSearch(teamSearch))).map((team, index) => ({ team, index })).sort((a, b) => (teamAccessCounts[b.team.id] ?? 0) - (teamAccessCounts[a.team.id] ?? 0) || a.index - b.index).map(item => item.team);
   const filteredCounters = counters.filter(counter => !counterSearch.trim() || normalizeSearch(`${teamMembers(teams.find(team => team.id === counter.attackingTeamId) ?? { characterIds: [] } as Team)} ${teamMembers(teams.find(team => team.id === counter.defensiveTeamId) ?? { characterIds: [] } as Team)} ${counter.mode} ${counter.category}`).includes(normalizeSearch(counterSearch)));
   const filteredDefendingTeams = teams.filter(team => normalizeSearch(`${teamMembers(team)} ${team.format}`).includes(normalizeSearch(defendingTeamSearch)));
@@ -203,17 +225,32 @@ export default function AdminPanel({ characters, ships, teams, counters, onSave,
       <div className="admin-list-column">
       <section className="admin-list">
         <div className="admin-list-heading"><div><span className="eyebrow">DATABASE</span><h2>{tab}</h2></div><span>{tab === "characters" ? characters.length : tab === "ships" ? ships.length : tab === "teams" ? teams.length : counters.length} RECORDS</span></div>
-        {tab === "ships" && <label className="member-search catalog-search"><Search size={14}/><input value={shipSearch} onChange={e => { setShipSearch(e.target.value); setVisibleAdminCount(8); }} placeholder="Search ships by name..."/></label>}
+        {tab === "ships" && <>
+          <label className="member-search catalog-search"><Search size={14}/><input value={shipSearch} onChange={e => { setShipSearch(e.target.value); setVisibleAdminCount(8); }} placeholder="Search ships by name..."/></label>
+          <div className="member-filters catalog-filters">
+            <select aria-label="Filter ships by alignment" value={catalogAlignmentFilter} onChange={e => { setCatalogAlignmentFilter(e.target.value as "All" | Alignment); setVisibleAdminCount(8); }}><option value="All">All alignments</option><option value="light">Light Side</option><option value="dark">Dark Side</option><option value="neutral">Neutral</option><option value="unknown">Unclassified</option></select>
+            <select aria-label="Filter ships by role" value={catalogRoleFilter} onChange={e => { setCatalogRoleFilter(e.target.value as "All" | Role); setVisibleAdminCount(8); }}><option value="All">All roles</option>{(["Support","Tank","Attacker","Healer","Unclassified"] as Role[]).map(role => <option key={role} value={role}>{role}</option>)}</select>
+            <select aria-label="Filter ships by faction" value={catalogFactionFilter} onChange={e => { setCatalogFactionFilter(e.target.value); setVisibleAdminCount(8); }}><option value="All">All factions</option>{catalogFactionOptions(ships).map(faction => <option key={faction} value={faction}>{faction}</option>)}</select>
+          </div>
+        </>}
         {tab === "ships" && filteredShips.slice(0, visibleAdminCount).map(item => <article className="admin-record" key={item.id}><AdminPortrait name={item.name} short={item.short} image={item.image} role={item.role} alignment={item.alignment} factions={item.factions} /><div className="admin-record-info"><small>{item.capitalShip ? "CAPITAL SHIP" : "FIGHTER"} · {(item.alignment ?? "unknown") === "light" ? "LIGHT SIDE" : (item.alignment ?? "unknown") === "dark" ? "DARK SIDE" : (item.alignment ?? "unknown").toUpperCase()} · {(item.role ?? "Unclassified").toUpperCase()}{item.factions?.length ? ` · ${item.factions.join(" · ")}` : ""}</small></div><div className="record-actions"><button onClick={() => beginEditShip(item)} aria-label="Edit ship"><Pencil size={15}/></button><button onClick={() => deleteShip(item.id)} aria-label="Delete ship"><Trash2 size={15}/></button></div></article>)}
-        {tab === "characters" && <label className="member-search catalog-search"><Search size={14}/><input value={catalogCharacterSearch} onChange={e => { setCatalogCharacterSearch(e.target.value); setVisibleAdminCount(8); }} placeholder="Search characters by name..."/></label>}
+        {tab === "characters" && <>
+          <label className="member-search catalog-search"><Search size={14}/><input value={catalogCharacterSearch} onChange={e => { setCatalogCharacterSearch(e.target.value); setVisibleAdminCount(8); }} placeholder="Search characters by name..."/></label>
+          <div className="member-filters catalog-filters">
+            <select aria-label="Filter characters by alignment" value={catalogAlignmentFilter} onChange={e => { setCatalogAlignmentFilter(e.target.value as "All" | Alignment); setVisibleAdminCount(8); }}><option value="All">All alignments</option><option value="light">Light Side</option><option value="dark">Dark Side</option><option value="neutral">Neutral</option><option value="unknown">Unclassified</option></select>
+            <select aria-label="Filter characters by role" value={catalogRoleFilter} onChange={e => { setCatalogRoleFilter(e.target.value as "All" | Role); setVisibleAdminCount(8); }}><option value="All">All roles</option>{(["Support","Tank","Attacker","Healer","Unclassified"] as Role[]).map(role => <option key={role} value={role}>{role}</option>)}</select>
+            <select aria-label="Filter characters by galactic legend" value={catalogLegendFilter} onChange={e => { setCatalogLegendFilter(e.target.value as "All" | "Yes" | "No"); setVisibleAdminCount(8); }}><option value="All">All characters</option><option value="Yes">Galactic Legends</option><option value="No">Non-GL</option></select>
+            <select aria-label="Filter characters by faction" value={catalogFactionFilter} onChange={e => { setCatalogFactionFilter(e.target.value); setVisibleAdminCount(8); }}><option value="All">All factions</option>{catalogFactionOptions(characters).map(faction => <option key={faction} value={faction}>{faction}</option>)}</select>
+          </div>
+        </>}
         {tab === "characters" && filteredCatalogCharacters.slice(0, visibleAdminCount).map(item => <article className="admin-record" key={item.id}><AdminPortrait name={item.name} short={item.short} image={item.image} role={item.role} alignment={item.alignment} factions={item.factions} galacticLegend={item.galacticLegend} /><div className="admin-record-info"><small>{item.alignment === "light" ? "LIGHT SIDE" : item.alignment === "dark" ? "DARK SIDE" : item.alignment.toUpperCase()} · {item.role.toUpperCase()}{item.galacticLegend ? " · GALACTIC LEGEND" : ""}</small></div><div className="record-actions"><button onClick={() => beginEditCharacter(item)} aria-label="Edit character"><Pencil size={15}/></button><button onClick={() => deleteCharacter(item.id)} aria-label="Delete character"><Trash2 size={15}/></button></div></article>)}
         {tab === "teams" && <label className="member-search catalog-search"><Search size={14}/><input value={teamSearch} onChange={e => { setTeamSearch(e.target.value); setVisibleAdminCount(8); }} placeholder="Search teams by character or format..."/></label>}
         {tab === "teams" && filteredTeams.slice(0, visibleAdminCount).map(item => <article className="admin-record admin-record-team" key={item.id}><div className="admin-record-info">{renderTeamPortraits(item)}<small>{item.format} · {item.characterIds.length} CHARACTERS</small></div><div className="record-actions"><button onClick={() => beginEditTeam(item)} aria-label="Edit team"><Pencil size={15}/></button><button onClick={() => deleteTeam(item.id)} aria-label="Delete team"><Trash2 size={15}/></button></div></article>)}
         {tab === "counters" && <label className="member-search catalog-search"><Search size={14}/><input value={counterSearch} onChange={e => { setCounterSearch(e.target.value); setVisibleAdminCount(8); }} placeholder="Search counters by team or category..."/></label>}
         {tab === "counters" && filteredCounters.slice(0, visibleAdminCount).map(item => { const attacking = teams.find(team => team.id === item.attackingTeamId); const defending = teams.find(team => team.id === item.defensiveTeamId); return <article className="admin-record admin-record-counter" key={item.id}><div className="admin-record-info"><div className="admin-counter-teams"><div><small>ATTACK</small>{renderTeamPortraits(attacking)}</div><span className="record-arrow">→</span><div><small>DEFENSE</small>{renderTeamPortraits(defending)}</div></div><small>{item.mode} · {item.category.toUpperCase()}</small></div><div className="record-actions"><button onClick={() => beginEditCounter(item)} aria-label="Edit counter"><Pencil size={15}/></button><button onClick={() => deleteCounter(item.id)} aria-label="Delete counter"><Trash2 size={15}/></button></div></article>; })}
         {((tab === "characters" && !characters.length) || (tab === "ships" && !ships.length) || (tab === "teams" && !teams.length) || (tab === "counters" && !counters.length)) && <p className="admin-empty">No records yet. Add the first one using the form.</p>}
-        {tab === "characters" && characters.length > 0 && catalogCharacterSearch.trim() && filteredCatalogCharacters.length === 0 && <p className="admin-empty">No characters match this search.</p>}
-        {tab === "ships" && ships.length > 0 && shipSearch.trim() && filteredShips.length === 0 && <p className="admin-empty">No ships match this search.</p>}
+        {tab === "characters" && characters.length > 0 && filteredCatalogCharacters.length === 0 && <p className="admin-empty">No characters match the current search and filters.</p>}
+        {tab === "ships" && ships.length > 0 && filteredShips.length === 0 && <p className="admin-empty">No ships match the current search and filters.</p>}
         {tab === "teams" && teams.length > 0 && teamSearch.trim() && filteredTeams.length === 0 && <p className="admin-empty">No teams match this search.</p>}
         {tab === "counters" && counters.length > 0 && counterSearch.trim() && filteredCounters.length === 0 && <p className="admin-empty">No counters match this search.</p>}
       </section>
