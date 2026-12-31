@@ -38,7 +38,6 @@ function FactionMultiSelect({ options, value, onChange, hint }: { options: strin
 }
 const makeId = (prefix: string) => `${prefix}-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`;
 const factionPresets = ["Droid Destruction Raid", "501st", "Bad Batch", "Bounty Hunter", "Clone Trooper", "Constable", "Droid", "Empire", "Ewok", "First Order", "Galactic Republic", "Geonosian", "Gungan", "Hutt Cartel", "Imperial Remnant", "Imperial Trooper", "Inquisitorius", "ISB", "Jawa", "Jedi", "Jedi Vanguard", "Mandalorian", "Mercenary", "New Republic", "Nightsister", "Old Republic", "Phoenix", "Pirate", "Rebel", "Rebel Fighter", "Resistance", "Rogue One", "Scoundrel", "Separatist", "Sith", "Sith Empire", "Smuggler", "Spectre", "Tusken", "Unaligned Force User", "Wookiee", "Galactic Legend"];
-const normalizeSearch = (value: string) => value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
 
 function AdminPortrait({ name, short, image, role, alignment = "unknown", factions = [], galacticLegend = false, leader = false, className = "" }: { name: string; short: string; image?: string; role?: string; alignment?: Character["alignment"]; factions?: string[]; galacticLegend?: boolean; leader?: boolean; className?: string }) {
   const character: Character = { id: name, name, short, image, role: (role as Character["role"]) ?? "Unclassified", alignment, factions, galacticLegend };
