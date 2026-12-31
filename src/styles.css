@@ -89,13 +89,14 @@ h3 { font-size: 25px; }
 .counter-heading span { color: #8c949a; font: 8px 'DM Mono', monospace; letter-spacing: 1px; }
 .counter-heading b { margin-left: auto; color: #9da4a9; font: 11px 'DM Mono', monospace; }
 .counter-empty { margin: 14px 0 9px; color: #969ea4; font-size: 11px; line-height: 1.6; }
-.counter-row { margin-top: 13px; padding: 11px; background: #22272b; }
-.counter-row > span { display: block; margin-bottom: 10px; color: #d8dbdd; font-size: 10px; }
-.counter-portraits { display: flex; gap: 5px; }
-.counter-portraits .portrait-wrap { width: 43px; flex-basis: 43px; }
-.counter-portraits .portrait { width: 39px; height: 39px; font-size: 9px; }
-.counter-portraits .portrait.leader { width: 39px; height: 39px; }
-.counter-portraits .portrait-name { font-size: 7px; }
+.counter-row { display: flex; flex-direction: column; align-items: flex-start; gap: 11px; margin-top: 13px; padding: 13px; background: #22272b; }
+.counter-row > .mode-tag { display: inline-flex; align-items: center; min-height: 22px; margin: 0; padding: 4px 7px; border: 1px solid #454d54; color: #d8dbdd; font-size: 9px; }
+.counter-portraits { display: flex; width: 100%; min-width: 0; }
+.counter-portraits .team-strip { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 12px 9px; }
+.counter-portraits .portrait-wrap { width: 70px; flex: 0 0 70px; gap: 5px; }
+.counter-portraits .portrait, .counter-portraits .portrait.leader { width: 56px; height: 56px; font-size: 11px; }
+.counter-portraits .portrait-name { display: block; width: 100%; max-width: 70px; min-height: 2.4em; overflow: visible; color: #e0e3e5; font-size: 10px; line-height: 1.2; text-align: center; text-overflow: clip; white-space: normal; overflow-wrap: anywhere; }
+.counter-portraits .portrait-role { width: 100%; max-width: 70px; font-size: 9px; line-height: 1.25; white-space: normal; text-align: center; }
 .demo-note { margin: 17px 0 0; color: #777f86; font: 9px/1.6 'DM Mono', monospace; }
 .empty-state { min-height: 190px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; border: 1px dashed #454d54; color: #899198; text-align: center; padding: 24px; }
 .empty-state strong { color: #e5e7e8; font: 700 19px 'Barlow Condensed', sans-serif; text-transform: uppercase; }
