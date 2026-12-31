@@ -33,7 +33,9 @@ function App() {
   const [counters, setCounters] = useState<Counter[]>(initialCounters);
   const [ships, setShips] = useState<Ship[]>(initialShips);
   const [adminOpen, setAdminOpen] = useState(false);
-  const [adminSession, setAdminSession] = useState<AdminSession | null>(null);\n  const [authReady, setAuthReady] = useState(false);\n  const [authError, setAuthError] = useState("");
+  const [adminSession, setAdminSession] = useState<AdminSession | null>(null);
+  const [authReady, setAuthReady] = useState(false);
+  const [authError, setAuthError] = useState("");
   const [query, setQuery] = useState("");
   const [mode, setMode] = useState<"All" | "GAC" | "TW">("All");
   const [format, setFormat] = useState<"All" | "3v3" | "5v5">("All");
