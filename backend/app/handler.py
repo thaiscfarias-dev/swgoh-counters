@@ -46,17 +46,8 @@ def lambda_handler(event: dict[str, Any], context: Any) -> dict[str, Any]:
 
     try:
         settings = load_settings()
-        configured_origin = settings.allowed_origin
     except RuntimeError:
-        configured_origin = ""
         settings = None
-
-    request_origin = headers.get("origin", "")
-    cors_origin = (
-        configured_origin
-        if configured_origin and request_origin == configured_origin
-        else ""
-    )
 
     if method == "OPTIONS":
         return _response(204, {})
