@@ -13,6 +13,7 @@ class Settings:
     cognito_user_pool_id: str
     cognito_app_client_id: str
     allowed_origin: str
+    dynamodb_table: str
 
     @property
     def cognito_issuer(self) -> str:
@@ -43,4 +44,5 @@ def load_settings() -> Settings:
         cognito_user_pool_id=required["COGNITO_USER_POOL_ID"] or "",
         cognito_app_client_id=required["COGNITO_APP_CLIENT_ID"] or "",
         allowed_origin=os.getenv("ALLOWED_ORIGIN", ""),
+        dynamodb_table=os.getenv("DYNAMODB_TABLE", "swgoh-counters"),
     )
