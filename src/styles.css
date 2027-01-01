@@ -162,6 +162,9 @@ footer b { color: var(--red); }
 .catalog-search { margin-bottom: 12px; }
 .member-search { min-width: 0; min-height: 36px; display: flex; align-items: center; gap: 7px; padding: 0 9px; border: 1px solid #414950; color: #92999f; background: #22272b; }
 .member-search input { width: 100%; min-width: 0; border: 0 !important; outline: 0; color: #e9ebec; background: transparent !important; font: 10px Inter, sans-serif; }
+.member-search .search-clear { width: 24px; height: 24px; flex: 0 0 24px; display: grid; place-items: center; padding: 0; border: 0; color: #92999f; background: transparent; cursor: pointer; }
+.member-search .search-clear:hover { color: #f0f1f2; }
+.member-search .search-clear:focus-visible { outline: 1px solid var(--red); outline-offset: 1px; }
 .member-filters select { min-width: 0; min-height: 36px; padding: 7px; border: 1px solid #414950; color: #e9ebec; background: #22272b; font: 10px Inter, sans-serif; }
 .member-results { max-height: 260px; overflow-y: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding: 8px 0 12px; }
 .member-option { align-items: flex-start; }
