@@ -1,8 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import type { ReactNode } from "react";
 import { Search, Shield, Crosshair, Database, SlidersHorizontal, Swords, X } from "lucide-react";
-import { counters as initialCounters, teams as initialTeams } from "./data";
-import { characters as initialCharacters, ships as initialShips } from "./catalog";
+import { getCatalog, getTeams, getCounters } from "./api";
 import type { Character, Counter, Team, Ship } from "./types";
 import AdminPanel from "./AdminPanel";
 import AdminLogin from "./AdminLogin";
@@ -28,10 +27,12 @@ function TeamStrip({ team, characters }: { team: Team; characters: Character[] }
 }
 
 function App() {
-  const [characters, setCharacters] = useState<Character[]>(initialCharacters);
-  const [teams, setTeams] = useState<Team[]>(initialTeams);
-  const [counters, setCounters] = useState<Counter[]>(initialCounters);
-  const [ships, setShips] = useState<Ship[]>(initialShips);
+  const [characters, setCharacters] = useState<Character[]>([]);
+  const [teams, setTeams] = useState<Team[]>([]);
+  const [counters, setCounters] = useState<Counter[]>([]);
+  const [ships, setShips] = useState<Ship[]>([]);
+  const [dataLoading, setDataLoading] = useState(true);
+  const [dataError, setDataError] = useState("");
   const [adminOpen, setAdminOpen] = useState(false);
   const [adminSession, setAdminSession] = useState<AdminSession | null>(null);
   const [authReady, setAuthReady] = useState(false);
@@ -39,7 +40,7 @@ function App() {
   const [query, setQuery] = useState("");
   const [mode, setMode] = useState<"All" | "GAC" | "TW">("All");
   const [format, setFormat] = useState<"All" | "3v3" | "5v5">("All");
-  const [selectedTeamId, setSelectedTeamId] = useState(initialTeams[0]?.id ?? "");
+  const [selectedTeamId, setSelectedTeamId] = useState("");
   const [visibleCount, setVisibleCount] = useState(8);
   const [teamAccessCounts, setTeamAccessCounts] = useState<TeamAccessCounts>(readTeamAccessCounts);
   const teamsById = useMemo(() => Object.fromEntries(teams.map(team => [team.id, team])), [teams]);
@@ -59,6 +60,30 @@ function App() {
         setAdminSession(null);
         setAuthReady(true);
       });
+    return () => { active = false; };
+  }, []);
+
+  useEffect(() => {
+    let active = true;
+
+    Promise.all([getCatalog(), getTeams(), getCounters()])
+      .then(([catalog, teamData, counterData]) => {
+        if (!active) return;
+        setCharacters(catalog.characters);
+        setShips(catalog.ships);
+        setTeams(teamData.teams);
+        setCounters(counterData.counters);
+        setSelectedTeamId(teamData.teams[0]?.id ?? "");
+        setDataError("");
+      })
+      .catch(error => {
+        if (!active) return;
+        setDataError(error instanceof Error ? error.message : "Unable to load database data.");
+      })
+      .finally(() => {
+        if (active) setDataLoading(false);
+      });
+
     return () => { active = false; };
   }, []);
 
@@ -112,6 +137,8 @@ function App() {
       <h1>Find your next<br/><em>winning counter.</em></h1>
       <p>Search a character. Explore registered squads. Plan your next battle.</p>
       <div className="search-panel"><Search size={20}/><input aria-label="Search characters" value={query} onChange={event=>{setQuery(event.target.value);setSelectedTeamId("");setVisibleCount(8);}} placeholder="Search a character, e.g. Padmé..."/>{query && <button className="clear-search" type="button" onClick={()=>{setQuery("");setVisibleCount(8);}} aria-label="Clear search"><X size={16}/></button>}<kbd>SEARCH</kbd></div>
+      {dataLoading && <p className="demo-note" role="status">Loading database...</p>}
+      {dataError && <p className="demo-note" role="alert">Database unavailable: {dataError}</p>}
       <div className="search-hint">TRY: <button type="button" onClick={()=>{setQuery("Padme");setVisibleCount(8);setSelectedTeamId("");}}>PADMÉ</button><button type="button" onClick={()=>{setQuery("Rey");setVisibleCount(8);setSelectedTeamId("");}}>REY</button><button type="button" onClick={()=>{setQuery("General Kenobi");setVisibleCount(8);setSelectedTeamId("");}}>GENERAL KENOBI</button></div>
     </section>
     <section className="workspace">
