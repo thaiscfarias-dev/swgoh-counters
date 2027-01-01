@@ -1,0 +1,48 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: SWGOH Counters API
+
+Globals:
+  Function:
+    Runtime: python3.12
+    Timeout: 10
+    MemorySize: 128
+    Architectures:
+      - x86_64
+
+Resources:
+  SwgohCountersApi:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: swgoh-counters-api
+      CodeUri: backend/
+      Handler: app.handler.lambda_handler
+      Policies:
+        - DynamoDBReadPolicy:
+            TableName: swgoh-counters
+      Environment:
+        Variables:
+          COGNITO_REGION: sa-east-1
+          COGNITO_USER_POOL_ID: sa-east-1_VNykibb9T
+          COGNITO_APP_CLIENT_ID: 4jj07lh6hbs1a6urt3umvgad3g
+          DYNAMODB_TABLE: swgoh-counters
+          ALLOWED_ORIGIN: http://localhost:5173
+      FunctionUrlConfig:
+        AuthType: NONE
+        Cors:
+          AllowOrigins:
+            - http://localhost:5173
+          AllowMethods:
+            - GET
+            - POST
+            - PUT
+            - DELETE
+          AllowHeaders:
+            - authorization
+            - content-type
+          MaxAge: 600
+
+Outputs:
+  ApiFunctionUrl:
+    Description: SWGOH Counters API Function URL
+    Value: !GetAtt SwgohCountersApiUrl.FunctionUrl
