@@ -21,23 +21,13 @@ _MUTATION_PATH = re.compile(r"^/api/(characters|ships|teams|counters)(?:/[^/]+)?
 def _response(
     status_code: int,
     payload: dict[str, Any],
-    origin: str = "",
 ) -> dict[str, Any]:
-    headers = {
-        "content-type": "application/json; charset=utf-8",
-        "cache-control": "no-store",
-        "vary": "Origin",
-    }
-
-    if origin:
-        headers["access-control-allow-origin"] = origin
-        headers["access-control-allow-methods"] = "GET,POST,PUT,DELETE,OPTIONS"
-        headers["access-control-allow-headers"] = "authorization,content-type"
-        headers["access-control-max-age"] = "600"
-
     return {
         "statusCode": status_code,
-        "headers": headers,
+        "headers": {
+            "content-type": "application/json; charset=utf-8",
+            "cache-control": "no-store",
+        },
         "body": json.dumps(payload),
     }
 
@@ -69,18 +59,17 @@ def lambda_handler(event: dict[str, Any], context: Any) -> dict[str, Any]:
     )
 
     if method == "OPTIONS":
-        return _response(204, {}, cors_origin)
+        return _response(204, {})
 
     if path == "/api/health" and method == "GET":
         return _response(
             200,
             {"status": "ok", "service": "swgoh-counters-api"},
-            cors_origin,
         )
 
     if method == "GET" and path in _PUBLIC_GET_PATHS:
         if settings is None:
-            return _response(503, {"error": "configuration_error"}, cors_origin)
+            return _response(503, {"error": "configuration_error"})
 
         try:
             if path == "/api/catalog":
@@ -90,14 +79,12 @@ def lambda_handler(event: dict[str, Any], context: Any) -> dict[str, Any]:
                         "characters": repository.get_characters(),
                         "ships": repository.get_ships(),
                     },
-                    cors_origin,
                 )
 
             if path == "/api/teams":
                 return _response(
                     200,
                     {"teams": repository.get_teams()},
-                    cors_origin,
                 )
 
             if path == "/api/counters":
@@ -109,7 +96,6 @@ def lambda_handler(event: dict[str, Any], context: Any) -> dict[str, Any]:
                     return _response(
                         400,
                         {"error": "invalid_mode", "message": "Mode must be GAC or TW."},
-                        cors_origin,
                     )
 
                 return _response(
@@ -120,29 +106,28 @@ def lambda_handler(event: dict[str, Any], context: Any) -> dict[str, Any]:
                             mode=mode,
                         )
                     },
-                    cors_origin,
                 )
 
         except Exception:
             logger.exception("Public read request failed: %s", path)
-            return _response(500, {"error": "internal_server_error"}, cors_origin)
+            return _response(500, {"error": "internal_server_error"})
 
     if method in {"POST", "PUT", "DELETE"} and _MUTATION_PATH.fullmatch(path):
         if settings is None:
-            return _response(503, {"error": "configuration_error"}, cors_origin)
+            return _response(503, {"error": "configuration_error"})
 
         authorization = headers.get("authorization", "")
         scheme, _, token = authorization.partition(" ")
 
         if scheme.lower() != "bearer" or not token:
-            return _response(401, {"error": "unauthorized"}, cors_origin)
+            return _response(401, {"error": "unauthorized"})
 
         try:
             require_admin(token, settings)
         except AuthenticationError:
-            return _response(401, {"error": "unauthorized"}, cors_origin)
+            return _response(401, {"error": "unauthorized"})
         except AuthorizationError:
-            return _response(403, {"error": "forbidden"}, cors_origin)
+            return _response(403, {"error": "forbidden"})
 
         return _response(
             501,
@@ -150,7 +135,6 @@ def lambda_handler(event: dict[str, Any], context: Any) -> dict[str, Any]:
                 "error": "not_implemented",
                 "message": "Write operations are not enabled yet.",
             },
-            cors_origin,
         )
 
-    return _response(404, {"error": "not_found"}, cors_origin)
+    return _response(404, {"error": "not_found"})
